@@ -1,7 +1,7 @@
 # Kitsune
 
 [![status: experimental](https://img.shields.io/badge/status-experimental-orange)](docs/limitations.md)
-[![version 0.2.0](https://img.shields.io/badge/version-0.2.0-blue)](Cargo.toml)
+[![version 0.38](https://img.shields.io/badge/version-0.38-blue)](Cargo.toml)
 [![window: macOS](https://img.shields.io/badge/window-macOS-lightgrey)](#install-and-quick-start)
 [![engine: macOS and Linux](https://img.shields.io/badge/engine-macOS%20%7C%20Linux-brightgreen)](docs/hosting.md)
 [![built with Rust](https://img.shields.io/badge/built%20with-Rust%20stable-b7410e)](https://rustup.rs/)

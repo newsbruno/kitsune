@@ -1031,7 +1031,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "medium"
-version = "0.2.0"
+version = "0.38.0"
 dependencies = [
  "kurbo",
  "medium-kernel",
@@ -1044,7 +1044,7 @@ dependencies = [
 
 [[package]]
 name = "medium-kernel"
-version = "0.2.0"
+version = "0.38.0"
 dependencies = [
  "libc",
  "serde_json",
@@ -1054,7 +1054,7 @@ dependencies = [
 
 [[package]]
 name = "medium-quick"
-version = "0.2.0"
+version = "0.38.0"
 dependencies = [
  "medium-kernel",
  "serde_json",
@@ -1062,7 +1062,7 @@ dependencies = [
 
 [[package]]
 name = "medium-render"
-version = "0.2.0"
+version = "0.38.0"
 dependencies = [
  "kurbo",
  "medium-kernel",
@@ -1074,7 +1074,7 @@ dependencies = [
 
 [[package]]
 name = "medium-store"
-version = "0.2.0"
+version = "0.38.0"
 dependencies = [
  "calamine",
  "csv",
@@ -1090,7 +1090,7 @@ dependencies = [
 
 [[package]]
 name = "medium-view"
-version = "0.2.0"
+version = "0.38.0"
 dependencies = [
  "csv",
  "medium-kernel",

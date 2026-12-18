@@ -5,7 +5,7 @@ exclude = ["experiments", "legacy"]
 
 [workspace.package]
 edition = "2024"
-version = "0.2.0"
+version = "0.38.0"
 license = "Apache-2.0"
 # These are parts of one application, not libraries for crates.io.
 publish = false
