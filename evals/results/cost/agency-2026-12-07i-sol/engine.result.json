@@ -1,0 +1,100 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 19,
+  "advise": 1
+ },
+ "stopped_calls": 2,
+ "stopped_dollars_estimate": 0.09,
+ "by_model": {
+  "gpt-6-astra": {
+   "calls": 4,
+   "stopped": 0,
+   "input": 123924,
+   "cached": 63232,
+   "output": 6588,
+   "dollars": 1.0,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6.2-sol": {
+   "calls": 15,
+   "stopped": 2,
+   "input": 550288,
+   "cached": 216192,
+   "output": 26465,
+   "dollars": 0.95,
+   "stopped_dollars_estimate": 0.09
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "system_small",
+  "title": "Agency Desk",
+  "regions": 13,
+  "leaves": 9,
+  "screens": 4,
+  "workers": 1,
+  "agents": 20,
+  "builders": 14,
+  "built": 9,
+  "splits": 0,
+  "repairs": 3,
+  "stalls": 2,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 2,
+   "refused": 0,
+   "problems_before": 2,
+   "verdicts": [
+    "Core workflows appear covered, but two validation paths provide no feedback and several screens still feel sparse or cramped."
+   ]
+  },
+  "needs": 38,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 4,
+  "improved": [
+   {
+    "region": "r_overview",
+    "what": "Fill the daily desk with actionable overdue tasks, budget risks and outstanding invoices linked to their records; the idle brief leaves most of the dashboard empty."
+   },
+   {
+    "region": "r_clients",
+    "what": "Rework directory rows so full client names and contact emails remain readable alongside status, rather than truncating the information needed to identify clients."
+   },
+   {
+    "region": "r_invoice_detail",
+    "what": "Give the invoice a finished document hierarchy with clearly separated billing details, itemized hours, rates and totals instead of a single row floating in a large empty panel."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 58,
+  "controls_not_working": 0,
+  "plan_seconds": 98.0,
+  "build_seconds": 96.0,
+  "seconds": 338
+ },
+ "size": {
+  "files": 0,
+  "bytes": 140829,
+  "lines": 0,
+  "entities": 623
+ },
+ "seconds": 340.3,
+ "timed_out": false,
+ "peak_memory_mb": 2325,
+ "mean_cpu_percent": 12,
+ "tokens": {
+  "calls": 19,
+  "input": 674212,
+  "cached": 279424,
+  "output": 33053
+ },
+ "dollars": 1.95,
+ "brief": "agency"
+}

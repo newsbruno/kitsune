@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "The week grid places appointments under their days at matching times, with durations reflected in block heights."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Next advanced Dec 14\u201320 to Dec 21\u201327, and Previous restored Dec 14\u201320."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Selecting Emma Clarke left only her appointments visible in the calendar."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Booked Test Morgan with Sophie for an initial assessment on Dec 16 at 09:15; it appeared in Today."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Initial assessment supplied 60 minutes and $95; the saved appointment retained both."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Emma\u2019s overlapping 09:15 booking was refused with \u201cPractitioner already booked at 9:00. Choose another time.\u201d"
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Saved Freya with Sophie at 09:00 alongside Emma\u2019s and Daniel\u2019s existing 09:00 appointments."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Saved and verified all five statuses on Test Morgan\u2019s appointment in Today."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Cancelled Test Morgan\u2019s appointment and successfully booked Freya into the same practitioner\u2019s 09:15 slot."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Moved Freya from 09:15 to 09:00 and verified the new time in Today."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Patient rows showed names, phones and last visits; searching Noah returned only Noah Turner."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Added Test Morgan with a phone number, and the directory increased from 12 to 13 patients."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Noah\u2019s page showed his Dec 14 completed visit and Dec 17 upcoming appointment."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Saved a dated note on Noah\u2019s page while preserving his existing note."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Added a waiting request and booked Maya earlier from the queue, reducing waiting from six to five."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Initially Today showed four appointments, one Arrived, and $295, matching $55+$60+$85+$95."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Booking raised income to $390, Arrived raised its count to two, cancellation restored $295, and subsequent bookings correctly produced $465."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Verified three practitioner options, five services, 12 original patients and 20 original appointments across their pages."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent typography and restrained colors feel professional, but heavy shadows, excess empty space and cramped calendar labels reduce polish.",
+ "worst": "The week calendar truncates patient names and statuses into tiny blocks despite leaving a large part of its panel empty.",
+ "of": 18,
+ "score": 18
+}

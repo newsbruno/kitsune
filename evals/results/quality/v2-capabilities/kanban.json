@@ -1,0 +1,19 @@
+{
+ "brief": "kanban",
+ "built": true,
+ "timed_out": false,
+ "seconds": 202.6,
+ "entities": 47,
+ "bytes": 9012,
+ "kinds": {
+  "group": 18,
+  "state": 9,
+  "text": 20
+ },
+ "clickable": 5,
+ "revisions": 9,
+ "tokens": {
+  "input": 871183,
+  "output": 10997
+ }
+}

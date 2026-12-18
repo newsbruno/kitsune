@@ -1,0 +1,16 @@
+#!/bin/sh
+# Run from a Mac with the offline dependencies cached. Do not touch the user's database.
+set -eu
+cd "$(dirname "$0")/../.."
+if ! command -v cargo >/dev/null 2>&1 && command -v brew >/dev/null 2>&1; then
+  PATH="$(brew --prefix rustup)/bin:$PATH"
+fi
+fixtures=$(mktemp -d "${TMPDIR:-/tmp}/kitsune-pilot.XXXXXXXX")
+trap 'rm -rf "$fixtures"' EXIT
+cp demo/sales.csv "$fixtures/"
+printf '%s\n' 'Fictional sales brief' > "$fixtures/brief.txt"
+textutil -convert docx -output "$fixtures/brief.docx" "$fixtures/brief.txt"
+cupsfilter -m application/pdf "$fixtures/brief.txt" > "$fixtures/brief.pdf"
+./build --offline -j1
+KIT_FIXTURES="$fixtures" KIT_TEST_ENGINE="$PWD/target/release/medium" \
+  cargo test --release --offline --workspace -j1 -- --test-threads=1

@@ -1,0 +1,95 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 12,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6-astra": {
+   "calls": 3,
+   "stopped": 0,
+   "input": 92796,
+   "cached": 35456,
+   "output": 4068,
+   "dollars": 0.81,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6.2-sol": {
+   "calls": 11,
+   "stopped": 0,
+   "input": 411844,
+   "cached": 161280,
+   "output": 18339,
+   "dollars": 0.7,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "inventory_system",
+  "title": "Stockroom",
+  "regions": 10,
+  "leaves": 8,
+  "screens": 4,
+  "workers": 1,
+  "agents": 13,
+  "builders": 9,
+  "built": 8,
+  "splits": 0,
+  "repairs": 1,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 9,
+   "refused": 0,
+   "problems_before": 0,
+   "verdicts": [
+    "The supplied interface and audits support the functional checklist; heavy panel shadows, scattered transaction tabs and an oversized empty handover keep it from"
+   ]
+  },
+  "needs": 25,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "improved": [
+   {
+    "region": "r_review",
+    "what": "Replace the oversized idle handover area with a compact review section and a live low-stock queue showing shortages, related open orders and links to affected products."
+   },
+   {
+    "region": "r_product_detail",
+    "what": "Arrange History, Receipt and Issue in one horizontal tab bar, and give movement history clear date, reason and quantity columns beneath it."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 40,
+  "controls_not_working": 0,
+  "plan_seconds": 69.0,
+  "build_seconds": 184.0,
+  "seconds": 313
+ },
+ "size": {
+  "files": 0,
+  "bytes": 96527,
+  "lines": 0,
+  "entities": 472
+ },
+ "seconds": 314.6,
+ "timed_out": false,
+ "peak_memory_mb": 1034,
+ "mean_cpu_percent": 6,
+ "tokens": {
+  "calls": 14,
+  "input": 504640,
+  "cached": 196736,
+  "output": 22407
+ },
+ "dollars": 1.51,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "stock"
+}

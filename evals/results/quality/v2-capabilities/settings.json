@@ -1,0 +1,21 @@
+{
+ "brief": "settings",
+ "built": true,
+ "timed_out": false,
+ "seconds": 171.9,
+ "entities": 89,
+ "bytes": 15448,
+ "kinds": {
+  "ellipse": 4,
+  "group": 33,
+  "rect": 6,
+  "state": 19,
+  "text": 27
+ },
+ "clickable": 9,
+ "revisions": 11,
+ "tokens": {
+  "input": 599468,
+  "output": 10268
+ }
+}

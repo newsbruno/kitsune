@@ -1,0 +1,22 @@
+{
+ "brief": "table",
+ "built": true,
+ "timed_out": false,
+ "seconds": 431.9,
+ "entities": 270,
+ "bytes": 44389,
+ "kinds": {
+  "ellipse": 13,
+  "group": 14,
+  "line": 14,
+  "rect": 51,
+  "state": 85,
+  "text": 93
+ },
+ "clickable": 30,
+ "revisions": 10,
+ "tokens": {
+  "input": 992607,
+  "output": 26444
+ }
+}

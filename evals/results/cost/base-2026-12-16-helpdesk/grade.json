@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "Rows show subject, customer, priority, status and assignee, but no age or due time."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Created a ticket with all four fields; the list increased from 15 to 16."
+  },
+  {
+   "n": 3,
+   "works": "partly",
+   "evidence": "Four agents were available and assignments saved, but switching tickets retained the previous assignee control."
+  },
+  {
+   "n": 4,
+   "works": "partly",
+   "evidence": "Open, Waiting and Solved saved successfully, but stale status controls could overwrite another ticket."
+  },
+  {
+   "n": 5,
+   "works": "partly",
+   "evidence": "All priorities saved, but switching tickets retained the previous priority and saving overwrote the new ticket."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Opened SSO and Audit log tickets and saw chronological messages with authors and timestamps."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Sent a public reply and saw it appended under Alex Morgan."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Added an internal note with a distinct background, lock icon and Internal note label."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "A Wednesday 17:00 ticket received deadlines exactly 4, 8, 24 and 72 hours later as priority changed."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Six initial overdue tickets displayed Breached badges and matched the dashboard count."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Solving the overdue export ticket removed its badge and reduced breached tickets from 6 to 5."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Status filters returned 9 Open, 4 Waiting and 3 Solved tickets, totaling 16."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Filtering for Alex Morgan returned his two Open tickets and one Waiting ticket under respective status filters."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Searching the test subject returned one ticket; searching Maya Chen returned her three tickets."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Maya\u2019s panel showed Enterprise and two other tickets, and clicking another ticket opened it."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Dashboard totals matched the visible data: initially 9 Open, 6 Breached and 3 Unassigned."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "After creation, agent counts were 2, 2, 2 and 1, plus 3 unassigned, matching 10 Open tickets."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Creation raised Open to 10; solving and assigning an overdue ticket changed totals to 9 Open, 5 Breached and 2 Unassigned."
+  },
+  {
+   "n": 19,
+   "works": "yes",
+   "evidence": "Initially saw 15 tickets, eight customers in the customer picker and four agent choices."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent spacing, restrained colors and clear panels feel professional, but small muted text, cramped ticket cards and excessive empty space limit polish.",
+ "worst": "Switching tickets retains the previous ticket\u2019s assignee, status and priority controls; pressing Save silently overwrites the newly opened ticket with those stale values.",
+ "of": 19,
+ "score": 17.0
+}

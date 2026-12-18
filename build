@@ -1,0 +1,16 @@
+#!/bin/sh
+# Builds the engine, two jobs at a time (see .cargo/config.toml).
+cd "$(dirname "$0")" || exit 1
+if ! command -v cargo >/dev/null 2>&1; then
+    if command -v brew >/dev/null 2>&1 && [ -x "$(brew --prefix rustup 2>/dev/null)/bin/cargo" ]; then
+        PATH="$(brew --prefix rustup)/bin:$PATH"
+    else
+        echo 'Rust is required: install it from https://rustup.rs or with "brew install rustup".' >&2
+        exit 1
+    fi
+fi
+if [ -x /usr/libexec/PlistBuddy ] && [ -f packaging/macos/Info.plist ]; then
+    version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' packaging/macos/Info.plist)
+    export KITSUNE_TITLE="Kitsune $version"
+fi
+exec nice -n 15 cargo build --release -p medium -p medium-view "$@"

@@ -1,0 +1,62 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 12,
+  "advise": 1
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "crm_small",
+  "title": "Agency Desk",
+  "regions": 7,
+  "leaves": 6,
+  "screens": 2,
+  "workers": 1,
+  "agents": 13,
+  "builders": 9,
+  "built": 6,
+  "splits": 0,
+  "repairs": 1,
+  "stalls": 2,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 3,
+   "operations": 17,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "The core CRM looks polished; blank inputs and inconsistent stage colors need fixes. Assistant recommendations must remain empty until generated.",
+    "The main CRM looks polished; the empty assistant review needs a direct action, and hidden form text needs bounded wrapping.",
+    "The core interface looks polished; clarify the assistant\u2019s empty state and handle contacts without a last-contact date."
+   ]
+  },
+  "problems": 1,
+  "layout_problems": 0,
+  "controls": 32,
+  "controls_not_working": 0,
+  "plan_seconds": 50.0,
+  "build_seconds": 68.0,
+  "seconds": 223
+ },
+ "size": {
+  "files": 0,
+  "bytes": 56998,
+  "lines": 0,
+  "entities": 262
+ },
+ "seconds": 223.2,
+ "timed_out": false,
+ "peak_memory_mb": 1668,
+ "mean_cpu_percent": 9,
+ "tokens": {
+  "calls": 12,
+  "input": 725246,
+  "cached": 506368,
+  "output": 15561
+ },
+ "dollars": 3.47,
+ "brief": "crm"
+}

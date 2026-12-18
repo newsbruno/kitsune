@@ -1,0 +1,756 @@
+[
+  {
+    "brand": {
+      "kind": "text",
+      "in": "top",
+      "text": "Observatory",
+      "size": 13,
+      "weight": 600,
+      "color": [
+        "ink2"
+      ]
+    },
+    "workshop_door": {
+      "kind": "text",
+      "in": "top",
+      "text": "Workshop  ↗",
+      "size": 12,
+      "color": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "ink"
+        ],
+        [
+          "ink3"
+        ]
+      ],
+      "action": [
+        "go",
+        "workshop"
+      ],
+      "label": "where parts and the theme live"
+    },
+    "hero_space": {
+      "kind": "group",
+      "in": "hero",
+      "layout": "row",
+      "h": [
+        "max",
+        8,
+        [
+          "*",
+          0.06,
+          [
+            "window",
+            "h"
+          ]
+        ]
+      ],
+      "w": 10
+    },
+    "title": {
+      "kind": "text",
+      "in": "hero",
+      "text": "What do you want to build?",
+      "size": 44,
+      "weight": 400,
+      "color": [
+        "ink"
+      ],
+      "align": "center",
+      "font": "serif"
+    },
+    "lede": {
+      "kind": "text",
+      "in": "hero",
+      "text": "Describe it in a sentence, or drop a file to start from your own data. Agents build it here while you watch.",
+      "size": 14,
+      "color": [
+        "ink2"
+      ],
+      "align": "center"
+    },
+    "hero_gap": {
+      "kind": "group",
+      "in": "hero",
+      "layout": "row",
+      "h": 10,
+      "w": 10
+    },
+    "ask_box": {
+      "kind": "group",
+      "in": "hero",
+      "role": "ask",
+      "label": "",
+      "layout": "column",
+      "gap": 0,
+      "pad": 1,
+      "w": [
+        "min",
+        680,
+        [
+          "min",
+          1012,
+          [
+            "-",
+            [
+              "window",
+              "w"
+            ],
+            96
+          ]
+        ]
+      ],
+      "h": 152,
+      "radius": 6,
+      "fill": [
+        "bg"
+      ],
+      "color": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "ink3"
+        ],
+        [
+          "line"
+        ]
+      ],
+      "width": 1
+    },
+    "ask_text": {
+      "kind": "text",
+      "in": "ask_top",
+      "text": "Start by typing…",
+      "size": 15.5,
+      "color": [
+        "ink3"
+      ]
+    },
+    "ask_mode": {
+      "kind": "text",
+      "in": "ask_row",
+      "text": "New app",
+      "size": 13.5,
+      "color": [
+        "ink3"
+      ]
+    },
+    "ask_foot_t": {
+      "kind": "text",
+      "in": "ask_foot",
+      "text": "Builds a new app · or drop a file here",
+      "size": 12.5,
+      "color": [
+        "ink3"
+      ]
+    },
+    "ask_foot_k": {
+      "kind": "text",
+      "in": "ask_foot",
+      "text": "or press  /  anywhere",
+      "size": 12,
+      "color": [
+        "ink3"
+      ]
+    },
+    "ideas": {
+      "kind": "group",
+      "in": "hero",
+      "layout": "row",
+      "gap": 8,
+      "align": "center"
+    },
+    "idea0": {
+      "kind": "group",
+      "in": "ideas",
+      "role": "ask",
+      "label": "Build a habit tracker with streaks and a weekly view",
+      "layout": "row",
+      "pad": 8,
+      "radius": 4,
+      "fill": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "raised"
+        ],
+        "#00000000"
+      ],
+      "color": [
+        "line"
+      ],
+      "width": 1
+    },
+    "idea0_t": {
+      "kind": "text",
+      "in": "idea0",
+      "text": "A habit tracker",
+      "size": 12,
+      "color": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "ink"
+        ],
+        [
+          "ink2"
+        ]
+      ]
+    },
+    "idea1": {
+      "kind": "group",
+      "in": "ideas",
+      "role": "ask",
+      "label": "Build a CRM for a small studio: contacts, deals and follow-ups",
+      "layout": "row",
+      "pad": 8,
+      "radius": 4,
+      "fill": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "raised"
+        ],
+        "#00000000"
+      ],
+      "color": [
+        "line"
+      ],
+      "width": 1
+    },
+    "idea1_t": {
+      "kind": "text",
+      "in": "idea1",
+      "text": "A small CRM",
+      "size": 12,
+      "color": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "ink"
+        ],
+        [
+          "ink2"
+        ]
+      ]
+    },
+    "idea2": {
+      "kind": "group",
+      "in": "ideas",
+      "role": "ask",
+      "label": "Build a reading list with notes and an AI summary of each note",
+      "layout": "row",
+      "pad": 8,
+      "radius": 4,
+      "fill": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "raised"
+        ],
+        "#00000000"
+      ],
+      "color": [
+        "line"
+      ],
+      "width": 1
+    },
+    "idea2_t": {
+      "kind": "text",
+      "in": "idea2",
+      "text": "A reading list",
+      "size": 12,
+      "color": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "ink"
+        ],
+        [
+          "ink2"
+        ]
+      ]
+    },
+    "idea3": {
+      "kind": "group",
+      "in": "ideas",
+      "role": "ask",
+      "label": "Build a team chat workspace with AI replies",
+      "layout": "row",
+      "pad": 8,
+      "radius": 4,
+      "fill": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "raised"
+        ],
+        "#00000000"
+      ],
+      "color": [
+        "line"
+      ],
+      "width": 1
+    },
+    "idea3_t": {
+      "kind": "text",
+      "in": "idea3",
+      "text": "A team chat",
+      "size": 12,
+      "color": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "ink"
+        ],
+        [
+          "ink2"
+        ]
+      ]
+    },
+    "hero_end": {
+      "kind": "group",
+      "in": "hero",
+      "layout": "row",
+      "h": [
+        "max",
+        20,
+        [
+          "*",
+          0.05,
+          [
+            "window",
+            "h"
+          ]
+        ]
+      ],
+      "w": 10
+    },
+    "examples_title": {
+      "kind": "text",
+      "in": "examples_head",
+      "text": "Examples to open and change",
+      "size": 12,
+      "weight": 600,
+      "color": [
+        "ink3"
+      ]
+    },
+    "examples": {
+      "kind": "group",
+      "in": "home_in",
+      "layout": "grid",
+      "cols": [
+        "max",
+        1,
+        [
+          "floor",
+          [
+            "/",
+            [
+              "+",
+              [
+                "min",
+                1012,
+                [
+                  "-",
+                  [
+                    "window",
+                    "w"
+                  ],
+                  96
+                ]
+              ],
+              16
+            ],
+            252
+          ]
+        ]
+      ],
+      "gap": 16,
+      "w": [
+        "min",
+        1012,
+        [
+          "-",
+          [
+            "window",
+            "w"
+          ],
+          96
+        ]
+      ]
+    },
+    "plan_card": {
+      "kind": "group",
+      "in": "examples",
+      "layout": "column",
+      "gap": 9,
+      "pad": 10,
+      "w": 236,
+      "radius": 6,
+      "fill": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "raised"
+        ],
+        [
+          "surface"
+        ]
+      ],
+      "color": [
+        "line"
+      ],
+      "width": 1,
+      "action": [
+        "go",
+        "plan"
+      ],
+      "label": "open Capital"
+    },
+    "plan_desc": {
+      "kind": "text",
+      "in": "plan_card",
+      "text": "An operating model you can push around",
+      "size": 11.5,
+      "color": [
+        "ink3"
+      ],
+      "w": 216
+    },
+    "orbit_card": {
+      "kind": "group",
+      "in": "examples",
+      "layout": "column",
+      "gap": 9,
+      "pad": 10,
+      "w": 236,
+      "radius": 6,
+      "fill": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "raised"
+        ],
+        [
+          "surface"
+        ]
+      ],
+      "color": [
+        "line"
+      ],
+      "width": 1,
+      "action": [
+        "go",
+        "orbit"
+      ],
+      "label": "open Orbit"
+    },
+    "orbit_desc": {
+      "kind": "text",
+      "in": "orbit_card",
+      "text": "A curve you can reshape and set in motion",
+      "size": 11.5,
+      "color": [
+        "ink3"
+      ],
+      "w": 216
+    },
+    "studio_card": {
+      "kind": "group",
+      "in": "examples",
+      "layout": "column",
+      "gap": 9,
+      "pad": 10,
+      "w": 236,
+      "radius": 6,
+      "fill": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "raised"
+        ],
+        [
+          "surface"
+        ]
+      ],
+      "color": [
+        "line"
+      ],
+      "width": 1,
+      "action": [
+        "go",
+        "studio"
+      ],
+      "label": "open Studio"
+    },
+    "studio_desc": {
+      "kind": "text",
+      "in": "studio_card",
+      "text": "A checklist that keeps its state",
+      "size": 11.5,
+      "color": [
+        "ink3"
+      ],
+      "w": 216
+    }
+  },
+  {
+    "brand": {
+      "kind": "text",
+      "in": "top",
+      "text": "Kitsune   /   Observatory",
+      "size": 13,
+      "weight": 600,
+      "color": [
+        "accent"
+      ]
+    },
+    "hero": {
+      "kind": "group",
+      "in": "home_in",
+      "layout": "column",
+      "align": "center",
+      "gap": 6,
+      "pad": 0,
+      "w": [
+        "min",
+        1012,
+        [
+          "-",
+          [
+            "window",
+            "w"
+          ],
+          96
+        ]
+      ]
+    },
+    "hero_space": {
+      "kind": "group",
+      "in": "hero",
+      "layout": "row",
+      "h": 4,
+      "w": 10
+    },
+    "title": {
+      "kind": "text",
+      "in": "hero",
+      "text": [
+        "if",
+        [
+          "@",
+          "create_toggle",
+          "value"
+        ],
+        "What do you want to build?",
+        "Try a live example"
+      ],
+      "size": 36,
+      "weight": 400,
+      "color": [
+        "ink"
+      ],
+      "align": "center",
+      "font": "serif"
+    },
+    "lede": {
+      "kind": "text",
+      "in": "hero",
+      "text": [
+        "if",
+        [
+          "@",
+          "create_toggle",
+          "value"
+        ],
+        "Describe an app to your installed Codex or Claude agent.",
+        "Open a card below. Your changes stay on this Mac."
+      ],
+      "size": 14,
+      "color": [
+        "ink2"
+      ],
+      "align": "center"
+    },
+    "hero_gap": {
+      "kind": "group",
+      "in": "hero",
+      "layout": "row",
+      "h": 2,
+      "w": 10
+    },
+    "ask_box": {
+      "kind": "group",
+      "in": "hero",
+      "role": "ask",
+      "label": "",
+      "layout": "column",
+      "gap": 0,
+      "pad": 1,
+      "w": [
+        "min",
+        680,
+        [
+          "min",
+          1012,
+          [
+            "-",
+            [
+              "window",
+              "w"
+            ],
+            96
+          ]
+        ]
+      ],
+      "h": 152,
+      "radius": 6,
+      "fill": [
+        "bg"
+      ],
+      "color": [
+        "if",
+        [
+          "hover"
+        ],
+        [
+          "ink3"
+        ],
+        [
+          "line"
+        ]
+      ],
+      "width": 1,
+      "show": [
+        "@",
+        "create_toggle",
+        "value"
+      ]
+    },
+    "ideas": {
+      "kind": "group",
+      "in": "hero",
+      "layout": "row",
+      "gap": 8,
+      "align": "center",
+      "show": [
+        "@",
+        "create_toggle",
+        "value"
+      ]
+    },
+    "hero_end": {
+      "kind": "group",
+      "in": "hero",
+      "layout": "row",
+      "h": 2,
+      "w": 10
+    },
+    "examples_title": {
+      "kind": "text",
+      "in": "examples_head",
+      "text": "Works offline  ·  No account needed",
+      "size": 12,
+      "weight": 600,
+      "color": [
+        "ink3"
+      ]
+    },
+    "plan_desc": {
+      "kind": "text",
+      "in": "plan_card",
+      "text": "Move New hires to 12. How long will the cash last?",
+      "size": 11.5,
+      "color": [
+        "ink2"
+      ],
+      "w": 216
+    },
+    "orbit_desc": {
+      "kind": "text",
+      "in": "orbit_card",
+      "text": "Move the phase slider to reshape the curve.",
+      "size": 11.5,
+      "color": [
+        "ink2"
+      ],
+      "w": 216
+    },
+    "studio_desc": {
+      "kind": "text",
+      "in": "studio_card",
+      "text": "Click a checkpoint twice to mark it done.",
+      "size": 11.5,
+      "color": [
+        "ink2"
+      ],
+      "w": 216
+    },
+    "create_toggle": {
+      "kind": "state",
+      "value": false
+    },
+    "create_link": {
+      "kind": "text",
+      "in": "top",
+      "size": 13,
+      "color": [
+        "accent"
+      ],
+      "text": [
+        "if",
+        [
+          "@",
+          "create_toggle",
+          "value"
+        ],
+        "       Close builder",
+        "       Build with an agent ↗"
+      ],
+      "action": [
+        "set",
+        "create_toggle",
+        [
+          "if",
+          [
+            "@",
+            "create_toggle",
+            "value"
+          ],
+          false,
+          true
+        ]
+      ]
+    }
+  }
+]

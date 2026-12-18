@@ -1,0 +1,89 @@
+#!/bin/sh
+# Run ./build --offline -j1 first. Only --notarize submits a build to Apple.
+set -eu
+cd "$(dirname "$0")/../.."
+mode=${1:---preview}
+case "$mode" in
+  --preview|--pilot) ;;
+  --notarize)
+    : "${KITSUNE_SIGN_IDENTITY:?Set a Developer ID Application identity}"
+    : "${KITSUNE_NOTARY_PROFILE:?Set the existing notarytool Keychain profile name}"
+    [ "$KITSUNE_SIGN_IDENTITY" != "-" ] || exit 2
+    ;;
+  *) echo "Usage: packaging/macos/package [--preview|--pilot|--notarize]" >&2; exit 2 ;;
+esac
+version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' packaging/macos/Info.plist)
+printf '%s\n' "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || exit 2
+arch=$(uname -m)
+if ! command -v rustc >/dev/null && command -v brew >/dev/null; then PATH="$(brew --prefix rustup)/bin:$PATH"; fi
+out="target/$version"
+label="Kitsune-$version-$arch"
+if [ "$mode" = --notarize ]; then
+  out="$out/distribution"
+elif [ "$mode" = --pilot ]; then
+  out="$out/pilot"
+  label="$label-pilot"
+else
+  label="$label-preview"
+fi
+mkdir -p "$out"
+if [ -e "$out/Kitsune.app" ] || [ -e "$out/$label.zip" ]; then
+  echo "Build already exists in $out. Move it aside or bump the version." >&2
+  exit 1
+fi
+stage=$(mktemp -d "$out/stage.XXXXXXXX")
+trap 'rm -rf "$stage"' EXIT
+app="$stage/Kitsune.app"
+bin="$app/Contents/MacOS"
+mkdir -p "$bin" "$app/Contents/Resources"
+cp packaging/macos/Info.plist "$app/Contents/"
+cp worlds/initial.json "$app/Contents/Resources/starter.json"
+cp target/release/medium target/release/medium-view "$bin/"
+if [ "$mode" = --pilot ]; then
+  /usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier local.kitsune.pilot" "$app/Contents/Info.plist"
+  rustc --edition=2021 --cfg pilot packaging/macos/launcher.rs -o "$bin/Kitsune"
+else
+  rustc --edition=2021 packaging/macos/launcher.rs -o "$bin/Kitsune"
+fi
+for exe in medium medium-view Kitsune; do
+  lipo "$bin/$exe" -verify_arch "$arch"
+done
+for part in "$bin/medium" "$bin/medium-view" "$app"; do
+  if [ "$mode" = --notarize ]; then
+    codesign --force --options runtime --timestamp --sign "$KITSUNE_SIGN_IDENTITY" "$part"
+  else
+    codesign --force --sign - "$part"
+  fi
+done
+codesign --verify --deep --strict "$app"
+if [ "$mode" = --notarize ]; then
+  codesign -dv "$app" 2>&1 | grep -q '^Authority=Developer ID Application:'
+  ditto -c -k --norsrc --keepParent "$app" "$stage/submit.zip"
+  xcrun notarytool submit "$stage/submit.zip" --keychain-profile "$KITSUNE_NOTARY_PROFILE" --wait
+  xcrun stapler staple "$app"
+  xcrun stapler validate "$app"
+  codesign --verify --deep --strict "$app"
+  /usr/sbin/spctl --assess --type execute "$app"
+fi
+if [ "$mode" = --pilot ]; then
+  mkdir "$stage/pilot"
+  mv "$app" "$stage/pilot/Kitsune.app"
+  cp demo/repairs.csv packaging/macos/START-HERE.txt "$stage/pilot/"
+  ditto -c -k --norsrc "$stage/pilot" "$stage/$label.zip"
+  mv "$stage/pilot/Kitsune.app" "$app"
+else
+  ditto -c -k --norsrc --keepParent "$app" "$stage/$label.zip"
+fi
+unzip -tq "$stage/$label.zip"
+mkdir "$stage/check"
+ditto -x -k "$stage/$label.zip" "$stage/check"
+codesign --verify --deep --strict "$stage/check/Kitsune.app"
+if [ "$mode" = --pilot ]; then
+  cmp demo/repairs.csv "$stage/check/repairs.csv"
+  cmp packaging/macos/START-HERE.txt "$stage/check/START-HERE.txt"
+fi
+cmp worlds/initial.json "$stage/check/Kitsune.app/Contents/Resources/starter.json"
+if [ "$mode" = --notarize ]; then xcrun stapler validate "$stage/check/Kitsune.app"; fi
+(cd "$stage" && shasum -a 256 "$label.zip" > "$label.zip.sha256")
+mv "$app" "$stage/$label.zip" "$stage/$label.zip.sha256" "$out/"
+echo "$out/$label.zip"

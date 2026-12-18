@@ -1,0 +1,7 @@
+Invoice,Client,Amount,Status,Due date,Order
+INV-101,Northstar,4200,Paid,2026-10-10,0001
+INV-102,Cedar,6250,Paid,2026-11-20,0007
+INV-103,Juniper,1890,Paid,2026-11-26,0003
+INV-104,Daylight,3800,Open,2027-02-10,0009
+INV-106,Cedar,1250,Unpaid,2026-12-05,0013
+INV-107,Cedar,950,Unpaid,2026-12-05,0014

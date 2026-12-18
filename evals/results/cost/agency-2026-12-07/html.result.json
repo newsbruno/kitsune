@@ -1,0 +1,21 @@
+{
+ "target": "html",
+ "setup_seconds": 0.0,
+ "size": {
+  "files": 1,
+  "bytes": 96081,
+  "lines": 168
+ },
+ "seconds": 722.2,
+ "timed_out": false,
+ "peak_memory_mb": 698,
+ "mean_cpu_percent": 0,
+ "tokens": {
+  "calls": 1,
+  "input": 684743,
+  "cached": 663680,
+  "output": 43665
+ },
+ "dollars": 3.06,
+ "brief": "agency"
+}

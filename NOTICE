@@ -1,0 +1,6 @@
+Kitsune
+Copyright 2026 The Kitsune authors
+
+Third-party parts keep their own licenses: the fonts in crates/render/fonts and
+crates/medium/assets/fonts (SIL Open Font License 1.1), and the icons in
+crates/kernel/src (Lucide, ISC; Lineicons, MIT). See docs/dependencies.md.

@@ -1,0 +1,12 @@
+.medium/
+__pycache__/
+.DS_Store
+target/
+# The raw logs and worlds of these trials stay on the computer that ran them; the summaries, grades and
+# pictures beside them are the record.
+evals/results/cost/*-2026-12-16*/engine/
+evals/results/cost/*-2026-12-16*/grade.log
+evals/results/cost/*-2026-12-16*/engine.world.json
+
+# apps written for hosting (./medium host APP)
+hosting/*.medium.json

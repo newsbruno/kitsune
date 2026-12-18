@@ -1,0 +1,5 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a25217-d6b2-74e1-ba0a-77ba0c3e1d37"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"[{\"id\":\"invoices_new\",\"kind\":\"group\",\"in\":\"invoices_header\",\"layout\":\"row\",\"pad\":5,\"gap\":5,\"align\":\"center\",\"radius\":6,\"fill\":[\"if\",[\"hover\"],[\"raised\"],[\"tint\",[\"accent\"],0.17]],\"action\":[\"set\",\"ui\",[\"with\",[\"@\",\"ui\",\"value\"],\"ui.form\",\"invoice\"]]},{\"id\":\"invoices_row\",\"kind\":\"group\",\"in\":\"invoices_rows\",\"layout\":\"row\",\"gap\":10,\"pad\":3,\"align\":\"center\",\"radius\":6,\"fill\":[\"if\",[\"hover\"],[\"raised\"],[\"if\",[\"eq\",[\"@\",\"ui\",\"invoice_id\"],[\"get\",[\"item\"],\"invoices.id\"]],[\"tint\",[\"accent\"],0.17],[\"surface\"]]],\"action\":[\"set\",\"ui\",[\"with\",[\"with\",[\"@\",\"ui\",\"value\"],\"ui.invoice_id\",[\"get\",[\"item\"],\"invoices.id\"]],\"ui.form\",\"\"]]}]"}}
+{"type":"turn.completed","usage":{"input_tokens":37286,"cached_input_tokens":24448,"cache_write_input_tokens":0,"output_tokens":214,"reasoning_output_tokens":0}}

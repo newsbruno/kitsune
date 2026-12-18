@@ -1,0 +1,18 @@
+1 products list shows name, SKU, supplier, quantity on hand, reorder point and unit cost
+2 products at or below their reorder point are visibly marked as low
+3 a product can be added with a form
+4 stock can be received for a product: the quantity on hand goes up by the amount entered
+5 stock can be issued for a product: the quantity on hand goes down by the amount entered
+6 issuing more than is on hand is refused and says why, and the quantity does not change
+7 every receipt and issue is recorded as a movement with product, amount, date and reason
+8 a purchase order can be created for a supplier with a product and quantity
+9 a purchase order moves from Draft to Sent to Received
+10 receiving a purchase order adds its quantities to stock
+11 a purchase order already received cannot be received a second time
+12 suppliers show contact details and the products they supply
+13 the product list can be searched by name or SKU
+14 the product list can be filtered to low stock only
+15 dashboard: total stock value equals the sum of quantity times unit cost
+16 dashboard: number of low products and number of open purchase orders
+17 dashboard numbers follow the data after a change
+18 starts with twelve products, four suppliers, three purchase orders and recent movements

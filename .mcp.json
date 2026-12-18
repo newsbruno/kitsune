@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "medium": { "command": "./medium", "args": ["mcp"] }
+  }
+}

@@ -1,0 +1,5 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a2517c-752f-7260-baea-8ba515ba1a31"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"[{\"id\":\"project_detail_project_detail_s_warning\",\"kind\":\"text\",\"in\":\"project_detail_project_detail_s_bottom\",\"grow\":1,\"lines\":1,\"size\":11,\"weight\":600,\"align\":\"right\",\"color\":[\"if\",[\"gt\",[\"@\",\"project_detail_project_detail_s_cost\",\"value\"],[\"get\",[\"@\",\"project_detail_project_detail_s_project\",\"value\"],3]],[\"coral\"],[\"ink3\"]],\"text\":[\"if\",[\"gt\",[\"@\",\"project_detail_project_detail_s_cost\",\"value\"],[\"get\",[\"@\",\"project_detail_project_detail_s_project\",\"value\"],3]],[\"cat\",\"Over budget · \",[\"money\",[\"-\",[\"@\",\"project_detail_project_detail_s_cost\",\"value\"],[\"get\",[\"@\",\"project_detail_project_detail_s_project\",\"value\"],3]]]],\"All logged time included\"]}]"}}
+{"type":"turn.completed","usage":{"input_tokens":32539,"cached_input_tokens":19200,"cache_write_input_tokens":0,"output_tokens":184,"reasoning_output_tokens":10}}

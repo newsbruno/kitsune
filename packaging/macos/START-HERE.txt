@@ -1,0 +1,24 @@
+Kitsune 0.38  /  Apple Silicon pilot
+
+This preview is locally signed. macOS may block it on another Mac.
+Use a test company. Confirming a workflow saves records in the current
+company, even when you use the fictional sample. This pilot uses a separate
+local workspace. Earlier previews keep their own records.
+
+Try a repair shop's inspection queue
+
+1. Open Kitsune.app. Drag repairs.csv onto the home screen.
+2. Choose Review gaps. Three of six repairs have no inspection report.
+   Check RP-105, RP-107 and RP-109. Cancel if the field is optional.
+3. Enter a company name if asked. Choose Create workflow.
+4. Choose Link evidence on one repair. Enter a test reference such as
+   IR-105. Preview the change, review it and approve it.
+5. Quit and reopen Kitsune. In Settings, open Company, then Workflows
+   if needed. Open the repair rule. Two items still need evidence.
+
+Drop the same file again to see which IDs are already tracked. Only new
+IDs are added. Updating a spreadsheet does not approve evidence or
+remove existing work.
+
+This path runs locally without an AI account. The separate AI controls
+are optional. The original spreadsheet stays unchanged.

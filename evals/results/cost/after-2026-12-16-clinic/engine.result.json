@@ -1,0 +1,100 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 21,
+  "advise": 1
+ },
+ "stopped_calls": 5,
+ "stopped_dollars_estimate": 0.26,
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 12,
+   "stopped": 4,
+   "input": 190805,
+   "cached": 31365,
+   "output": 22033,
+   "dollars": 0.54,
+   "stopped_dollars_estimate": 0.11
+  },
+  "gpt-6-astra": {
+   "calls": 6,
+   "stopped": 1,
+   "input": 97400,
+   "cached": 9728,
+   "output": 13827,
+   "dollars": 1.58,
+   "stopped_dollars_estimate": 0.15
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "booking_system",
+  "title": "Clinic Schedule",
+  "regions": 7,
+  "leaves": 6,
+  "screens": 4,
+  "workers": 1,
+  "agents": 22,
+  "builders": 15,
+  "built": 6,
+  "splits": 0,
+  "repairs": 4,
+  "stalls": 3,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 2,
+   "operations": 6,
+   "refused": 0,
+   "problems_before": 6,
+   "verdicts": [
+    "Not finished: navigation needs repair, appointment cards are unreadable, and the patient directory has a duplicated footer."
+   ]
+  },
+  "needs": 24,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 4,
+  "improved": [
+   {
+    "region": "r_calendar",
+    "what": "Make the calendar fill its available width, with readable appointment names, times and practitioner labels; allocate lanes only where appointments overlap."
+   },
+   {
+    "region": "r_patients",
+    "what": "Remove the duplicated directory search footer and give the scrollable directory, patient history and note editor distinct, non-overlapping areas."
+   },
+   {
+    "region": "r_today",
+    "what": "Seed appointments around the current week so Today demonstrates a populated agenda, arrival states and expected income rather than opening on an empty day; display GBP consistently as \u00a3."
+   }
+  ],
+  "problems": 3,
+  "layout_problems": 0,
+  "controls": 52,
+  "controls_not_working": 3,
+  "plan_seconds": 85.0,
+  "build_seconds": 323.0,
+  "seconds": 629
+ },
+ "size": {
+  "files": 0,
+  "bytes": 120163,
+  "lines": 0,
+  "entities": 496
+ },
+ "seconds": 630.8,
+ "timed_out": false,
+ "peak_memory_mb": 580,
+ "mean_cpu_percent": 2,
+ "tokens": {
+  "calls": 18,
+  "input": 288205,
+  "cached": 41093,
+  "output": 35860
+ },
+ "dollars": 2.12,
+ "brief": "clinic"
+}

@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "The week grid places named appointments under their days at the correct time rows."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Next showed June 22\u201328, and Previous returned to June 15\u201321."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Selecting Emma Clarke reduced the count to five and showed only her appointments."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "I booked patient, practitioner, service, date and time, and the visits appeared in today's agenda."
+  },
+  {
+   "n": 5,
+   "works": "partly",
+   "evidence": "Changing service changed 60 minutes/$95 to 30 minutes/$55, but the saved charge appeared as \u00a355."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "A 09:15 booking overlapping Emma's 09:00 appointment was refused with the conflicting patient, time and duration."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Emma and Daniel both accepted 09:00 bookings, with two agenda entries and \u00a3110 income."
+  },
+  {
+   "n": 8,
+   "works": "partly",
+   "evidence": "James saved through all five statuses, but opening Olivia's appointment incorrectly loaded James's details and blocked her status change."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "After cancelling Daniel's 09:00 appointment, another booking at that same time succeeded."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "I moved James's replacement appointment from 09:00 to 10:30 and saw the agenda update."
+  },
+  {
+   "n": 11,
+   "works": "partly",
+   "evidence": "Names, phones and last visits display, but searches for Olivia and zzzz both left all twelve patients visible."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Saving Test Morgan with a phone number created the record and increased the directory to thirteen patients."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Olivia's Upcoming tab showed today's booking, while Past showed her three June appointments."
+  },
+  {
+   "n": 14,
+   "works": "no",
+   "evidence": "The notes section offered no reachable typing control, and pressing Add note changed nothing."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Booking Oliver earlier removed his waiting request, and submitting a new request added Olivia to the list."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Two \u00a355 bookings produced two appointments, zero arrived and \u00a3110 expected income."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Arrived increased to one, Completed returned it to zero, and No-show reduced income from \u00a3110 to \u00a355."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "I saw three practitioners, five services, twelve initial patients and twenty initial appointments across three June weeks."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent typography and restrained colors look professional, but heavy shadows, truncated calendar names and a largely empty sidebar reduce polish.",
+ "worst": "Opening Olivia's agenda entry loads James's details, making routine appointment edits unreliable.",
+ "of": 18,
+ "score": 15.5
+}

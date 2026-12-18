@@ -1,0 +1,92 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 12,
+  "advise": 1
+ },
+ "stopped_calls": 2,
+ "stopped_dollars_estimate": 0.04,
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 9,
+   "stopped": 2,
+   "input": 123840,
+   "cached": 25984,
+   "output": 18581,
+   "dollars": 0.38,
+   "stopped_dollars_estimate": 0.04
+  },
+  "gpt-6-astra": {
+   "calls": 3,
+   "stopped": 0,
+   "input": 50756,
+   "cached": 7168,
+   "output": 3354,
+   "dollars": 0.61,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "inventory_system",
+  "title": "Stockroom",
+  "regions": 5,
+  "leaves": 5,
+  "screens": 4,
+  "workers": 1,
+  "agents": 13,
+  "builders": 9,
+  "built": 5,
+  "splits": 0,
+  "repairs": 2,
+  "stalls": 2,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 2,
+   "refused": 0,
+   "problems_before": 0,
+   "verdicts": [
+    "Core workflows appear covered and pass the audits; the dashboard unnecessarily clips records despite ample available space, and the order register needs clearer"
+   ]
+  },
+  "needs": 22,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "improved": [
+   {
+    "region": "r_purchasing",
+    "what": "Make the register identifiable at a glance with order numbers, product names and separate created/received dates; give the detail editor enough width for comfortable ordering."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 37,
+  "controls_not_working": 0,
+  "plan_seconds": 65.0,
+  "build_seconds": 123.0,
+  "seconds": 239
+ },
+ "size": {
+  "files": 0,
+  "bytes": 90945,
+  "lines": 0,
+  "entities": 429
+ },
+ "seconds": 240.2,
+ "timed_out": false,
+ "peak_memory_mb": 573,
+ "mean_cpu_percent": 3,
+ "tokens": {
+  "calls": 12,
+  "input": 174596,
+  "cached": 33152,
+  "output": 21935
+ },
+ "dollars": 0.99,
+ "brief": "stock"
+}

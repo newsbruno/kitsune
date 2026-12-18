@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Agent and human entry point. Run ./medium discover first."""
+import argparse
+import json
+import sys
+import sqlite3
+from xml.etree.ElementTree import Element, SubElement, tostring
+from kernel import connect, commit, head, read, project, OPS, KINDS, FIELDS
+
+def svg(nodes):
+    root=Element('svg',xmlns='http://www.w3.org/2000/svg',viewBox='0 0 900 540')
+    SubElement(root,'rect',width='100%',height='100%',fill='#101614')
+    for i,n in project(nodes).items():
+        k=n['kind']
+        if k=='state':continue
+        x,y,w,h=[n.get(f,0) for f in ('x','y','w','h')]
+        color=n.get('color','#ffffff')
+        props={'id':i,'fill':color}
+        if k=='line':
+            props.update(x1=x,y1=y,x2=x+w,y2=y+h,stroke=color,**{'stroke-width':n.get('width',1)})
+        elif k=='ellipse':
+            props.update(cx=x+w/2,cy=y+h/2,rx=w/2,ry=h/2)
+        else:
+            props.update(x=x,y=y)
+            if k=='rect':props.update(width=w,height=h)
+            else:props.update({'font-family':'sans-serif','font-size':n.get('size',16),'dominant-baseline':'text-before-edge'})
+        e=SubElement(root,k,{a:str(b) for a,b in props.items()})
+        if k=='text':e.text=str(n.get('text',''))
+    return tostring(root,encoding='unicode')
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('command',choices=['open','discover','list','inspect','apply','history','export','world','near'])
+    p.add_argument('space',nargs='?',default='origin')
+    p.add_argument('id',nargs='?')
+    p.add_argument('--prefix',default='')
+    p.add_argument('--box',type=float,nargs=4,metavar=('X','Y','W','H'))
+    args=p.parse_args()
+    db=connect()
+    c=args.command
+    if c=='open':
+        from viewer import launch
+        return launch(db,args.space)
+    if c=='apply':
+        raw=sys.stdin.buffer.read(512001)
+        if len(raw)>512000:raise ValueError('batch exceeds 512 KB')
+        out={'revision':commit(db,json.loads(raw))}
+    elif c=='history':
+        out=list(db.execute('select rev,author,note from revisions order by rev desc'))
+    else:
+        r,w=read(db)
+        if c=='export':print(svg(w['spaces'][args.space]));return
+        if c=='world':out=w
+        elif c=='discover':
+            out={'protocol':1,'revision':r,'kinds':KINDS,'fields':sorted(FIELDS),'operators':list(OPS)+['@'],'permissions':['world.read','world.write'],'operations':{'space':['space'],'create':['space','id','node'],'patch':['space','id','fields'],'activate':['space','id'],'delete':['space','id'],'register':['space','name','description'],'use':['space','name'],'restore':['revision']},'spaces':list(w['spaces']),'library':{k:{p:v[p] for p in ('version','description')} for k,v in w['library'].items()},'example':{'base':r,'author':'codex','ops':[{'op':'create','space':'origin','id':'note','node':{'kind':'text','x':510,'y':489,'text':'Hello, Alex','color':'#81e5c3'}}]},'standards':'AGENTS.md'}
+        else:
+            nodes=w['spaces'][args.space]
+            if c=='near':
+                if not args.box:raise ValueError('near requires --box X Y W H')
+                x,y,width,height=args.box
+                if width<0 or height<0:raise ValueError('expected nonnegative bounds')
+                hits=[]
+                for key,row in project(nodes).items():
+                    if row['kind']=='state':continue
+                    a,b=row.get('x',0),row.get('y',0)
+                    end_x,end_y=a+row.get('w',0),b+row.get('h',0)
+                    if min(a,end_x)<=x+width and max(a,end_x)>=x and min(b,end_y)<=y+height and max(b,end_y)>=y:hits.append(key)
+                out={'revision':r,'ids':hits}
+            elif c=='list':out={'revision':r,'ids':[i for i in nodes if i.startswith(args.prefix)]}
+            else:
+                view=project(nodes)
+                keys=[args.id] if args.id else [i for i in nodes if i.startswith(args.prefix)]
+                out={'revision':r,'nodes':{i:{'source':nodes[i],'resolved':view[i]} for i in keys}}
+    print(json.dumps(out,ensure_ascii=False))
+if __name__=='__main__':
+    try:main()
+    except (ValueError,TypeError,LookupError,ArithmeticError,RecursionError,OSError,sqlite3.Error) as exc:
+        print(json.dumps({'error':str(exc),'recovery':'Run ./medium discover, inspect the affected object, then retry.'}),file=sys.stderr)
+        sys.exit(1)

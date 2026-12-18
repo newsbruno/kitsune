@@ -1,0 +1,99 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 27,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6-astra": {
+   "calls": 11,
+   "stopped": 0,
+   "input": 345110,
+   "cached": 192000,
+   "output": 12225,
+   "dollars": 2.33,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6-luna": {
+   "calls": 18,
+   "stopped": 0,
+   "input": 653327,
+   "cached": 344832,
+   "output": 14515,
+   "dollars": 0.04,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "system_small",
+  "title": "Agency OS",
+  "regions": 11,
+  "leaves": 8,
+  "screens": 4,
+  "workers": 1,
+  "agents": 28,
+  "builders": 22,
+  "built": 8,
+  "splits": 0,
+  "repairs": 13,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 5,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "Core workflows appear present, but one project link breaks navigation and the stretched lists and clipped invoice register prevent a finished commercial feel."
+   ]
+  },
+  "needs": 34,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 4,
+  "improved": [
+   {
+    "region": "r_clients",
+    "what": "Move the Clients heading, Add button and search above a compact scrolling directory; eliminate the oversized gaps between client rows and keep selection clearly highlighted."
+   },
+   {
+    "region": "r_project_detail",
+    "what": "Use compact task rows with distinct checked and unchecked boxes, readable owner and due-date columns, and clear overdue labels; the current stretched rows make three tasks consume the entire workspace."
+   },
+   {
+    "region": "r_billing",
+    "what": "Give the invoice register enough scrolling height to display complete rows, visibly separate invoice details, and show client, issue date and status in the selected invoice header."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 58,
+  "controls_not_working": 0,
+  "plan_seconds": 78.0,
+  "build_seconds": 161.0,
+  "seconds": 327
+ },
+ "size": {
+  "files": 0,
+  "bytes": 115322,
+  "lines": 0,
+  "entities": 539
+ },
+ "seconds": 330.4,
+ "timed_out": false,
+ "peak_memory_mb": 2141,
+ "mean_cpu_percent": 13,
+ "tokens": {
+  "calls": 29,
+  "input": 998437,
+  "cached": 536832,
+  "output": 26740
+ },
+ "dollars": 2.37,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "agency"
+}

@@ -1,0 +1,21 @@
+{
+ "target": "react",
+ "setup_seconds": 1.4,
+ "size": {
+  "files": 10,
+  "bytes": 152952,
+  "lines": 382
+ },
+ "seconds": 687.1,
+ "timed_out": false,
+ "peak_memory_mb": 928,
+ "mean_cpu_percent": 1,
+ "tokens": {
+  "calls": 1,
+  "input": 776276,
+  "cached": 753024,
+  "output": 45596
+ },
+ "dollars": 3.27,
+ "brief": "agency"
+}

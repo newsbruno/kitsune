@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="Gather — a thoughtful workspace for your agency's relationships.">
+  <title>Contacts · Gather</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Gather home"><img src="/favicon.svg" alt="" width="33" height="33">gather<span class="brand-period">.</span></a>
+    <div class="workspace"><span class="workspace-monogram">S<span>↗</span></span><div><strong>Studio North</strong><span>Agency workspace</span></div><span class="workspace-label">PRO</span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav aria-label="Main navigation">
+      <button class="nav-item active" data-view="contacts"><span data-icon="contacts"></span>Contacts<span class="nav-count" id="nav-total">—</span></button>
+      <button class="nav-item" data-view="pipeline"><span data-icon="pipeline"></span>Pipeline</button>
+      <button class="nav-item" data-view="followups"><span data-icon="clock"></span>Follow-ups<span class="nav-count followup-count" id="nav-overdue">—</span></button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-note"><div class="note-illustration" aria-hidden="true"><span></span><span></span><span></span><i>✦</i></div><h3>A little follow-up.<br>A lot of possibility.</h3><p>Great relationships grow<br>one conversation at a time.</p><button id="review-followups">Make a connection <span data-icon="arrow"></span></button></div>
+      <div class="local-status"><span class="status-dot"></span><div><strong>Your own little workspace</strong><span>Saved locally. Always yours.</span></div><span data-icon="lock"></span></div>
+      <div class="profile"><span class="profile-avatar">SN</span><div><strong>Studio North</strong><span>Small team, big ideas</span></div></div>
+    </div>
+  </aside>
+
+  <div class="app-shell">
+    <header class="topbar"><div class="breadcrumbs"><span>Workspace</span><span class="crumb-divider">/</span><strong id="breadcrumb">Contacts</strong></div><div class="topbar-right"><span class="saved-status" id="saved-status"><span class="status-dot"></span>All changes saved</span><span class="topbar-divider"></span><span class="topbar-avatar" title="Studio North">SN</span></div></header>
+    <main>
+      <section class="page-heading"><div><div class="eyebrow">A LITTLE ORGANIZATION. A LOT OF OPPORTUNITY.</div><h1 id="page-title">Good people. Great possibilities.</h1><p id="page-description">Keep your relationships close and your next big project closer.</p></div><button class="button primary" id="add-contact"><span data-icon="plus"></span>Add contact</button></section>
+
+      <section class="metrics" aria-label="Workspace summary">
+        <article class="metric"><div class="metric-top"><span>Open pipeline</span><span class="metric-icon warm" data-icon="trend"></span></div><div class="metric-value" id="metric-open">—</div><div class="metric-bottom"><span id="metric-open-caption">Loading your opportunities</span><span class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div></article>
+        <article class="metric"><div class="metric-top"><span>Deals won this month</span><span class="metric-icon green" data-icon="trophy"></span></div><div class="metric-value" id="metric-won">—</div><div class="metric-bottom"><span id="metric-won-caption">A little momentum goes a long way</span><span class="metric-tag" id="month-label">THIS MONTH</span></div></article>
+        <article class="metric followup-metric"><div class="metric-top"><span>Time to reconnect</span><span class="metric-icon lavender" data-icon="clock"></span></div><div class="metric-value" id="metric-overdue">—</div><div class="metric-bottom"><span>No contact in over 30 days</span><button class="text-link" id="metric-followups" aria-label="View contacts needing a follow-up">View contacts <span data-icon="arrow"></span></button></div></article>
+      </section>
+
+      <section class="data-panel" aria-label="Contacts and deals">
+        <div class="panel-tabs"><div class="tabs" role="tablist" aria-label="Workspace view"><button id="contacts-tab" class="tab active" role="tab" aria-selected="true" aria-controls="contacts-view" data-view="contacts"><span data-icon="contacts"></span>All contacts<span id="tab-count">0</span></button><button id="pipeline-tab" class="tab" role="tab" aria-selected="false" aria-controls="pipeline-view" data-view="pipeline"><span data-icon="pipeline"></span>Deal pipeline</button></div><span class="panel-hint"><span class="status-dot"></span>A little more connected</span></div>
+        <div class="toolbar"><label class="search-wrap"><span data-icon="search"></span><input id="search" type="search" placeholder="Search people, companies, or email…" aria-label="Search contacts" autocomplete="off"><kbd>/</kbd></label><div class="toolbar-filters"><label class="select-wrap"><span data-icon="filter"></span><select id="stage-filter" aria-label="Filter by stage"><option value="">All stages</option><option>Lead</option><option>Qualified</option><option>Proposal</option><option>Won</option></select><span data-icon="chevron"></span></label><label class="select-wrap sort-wrap"><span data-icon="sort"></span><select id="sort" aria-label="Sort contacts"><option value="name">Name A–Z</option><option value="value">Deal value</option><option value="recent">Last contact</option><option value="newest">Newest first</option></select><span data-icon="chevron"></span></label></div></div>
+        <div id="followup-banner" class="followup-banner" hidden><span data-icon="clock"></span><span>A fresh conversation starts here. These contacts are due for a check-in.</span><button id="clear-followups">Show everyone <span data-icon="x"></span></button></div>
+        <div id="load-error" class="load-error" role="alert" hidden><span id="load-error-text"></span><button class="button secondary" id="retry">Try again</button></div>
+        <div id="contacts-view" role="tabpanel" aria-labelledby="contacts-tab"><div class="table-scroll"><table><thead><tr><th scope="col" class="name-col">Name</th><th scope="col">Company</th><th scope="col" class="email-col">Email</th><th scope="col">Stage</th><th scope="col" class="value-col">Deal value</th><th scope="col">Last contact</th><th scope="col"><span class="sr-only">Open contact</span></th></tr></thead><tbody id="contacts-body"></tbody></table></div></div>
+        <div id="pipeline-view" role="tabpanel" aria-labelledby="pipeline-tab" hidden><div id="pipeline-board" class="pipeline-board"></div></div>
+        <div id="empty-state" class="empty-state" hidden><div class="empty-icon" data-icon="search"></div><h3>No contacts found</h3><p>Try another name, company, or stage.</p><button class="button secondary" id="clear-filters">Clear filters</button></div>
+        <div class="panel-footer"><span id="results-count" aria-live="polite">Loading your workspace…</span><span id="footer-hint">Every great project starts with a conversation.</span></div>
+      </section>
+      <footer class="page-footer"><span>Made for meaningful connections.</span><span><span class="small-logo">✦</span> Your next chapter starts here.</span></footer>
+    </main>
+  </div>
+
+  <dialog id="contact-dialog" class="drawer" aria-labelledby="detail-title"><div id="contact-detail"></div></dialog>
+  <dialog id="form-dialog" class="contact-modal" aria-labelledby="form-title">
+    <form id="contact-form"><div class="modal-header"><div><span class="eyebrow">MAKE ROOM FOR POSSIBILITY</span><h2 id="form-title">A new connection.</h2><p id="form-subtitle">Every good relationship starts with a hello.</p></div><button type="button" class="icon-button" id="close-form" aria-label="Close contact form"><span data-icon="x"></span></button></div>
+      <div class="form-fields"><div class="field"><label for="contact-name">Full name <span>*</span></label><input id="contact-name" name="name" required maxlength="120" placeholder="e.g. Alex Morgan" autocomplete="name"></div><div class="field"><label for="contact-company">Company <span>*</span></label><input id="contact-company" name="company" required maxlength="120" placeholder="e.g. Good Things Studio" autocomplete="organization"></div><div class="field full"><label for="contact-email">Email address <span>*</span></label><input id="contact-email" name="email" type="email" required maxlength="254" placeholder="alex@company.com" autocomplete="email"></div><div class="field"><label for="contact-stage">Deal stage</label><select id="contact-stage" name="stage"><option>Lead</option><option>Qualified</option><option>Proposal</option><option>Won</option></select></div><div class="field"><label for="contact-value">Deal value <span class="field-unit">USD</span></label><div class="currency-input"><span>$</span><input id="contact-value" name="deal_value" type="number" min="0" max="999999999.99" step="0.01" required placeholder="0.00" value="0"></div></div><div class="field full"><label for="contact-date">Last contact date <span class="optional">Optional</span></label><input id="contact-date" name="last_contact" type="date"><small>Leave blank if you haven’t connected yet.</small></div><div class="field full" id="initial-note-field"><label for="contact-note">A first note <span class="optional">Optional</span></label><textarea id="contact-note" name="note" maxlength="5000" rows="3" placeholder="How did you meet? What should you remember?"></textarea></div><p id="form-error" class="form-error full" role="alert" hidden></p></div>
+      <div class="modal-footer"><span><span data-icon="lock"></span>Just here, in your workspace.</span><div><button type="button" class="button secondary" id="cancel-form">Cancel</button><button type="submit" class="button primary" id="save-contact">Add contact <span data-icon="arrow"></span></button></div></div>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><div class="noscript">Please enable JavaScript to use your Gather workspace.</div></noscript>
+</body>
+</html>

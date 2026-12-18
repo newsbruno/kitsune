@@ -1,0 +1,1 @@
+[{"id":"project_detail_project_detail_a_composer_form","kind":"group","in":"project_detail_project_detail_a_composer_root","layout":"column","gap":6,"each":["list",1],"show":["gt",["len",["@","project_detail_project_detail_a_composer_project","value"]],0]}]

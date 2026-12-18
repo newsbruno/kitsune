@@ -1,0 +1,207 @@
+{
+ "trained_on": 40000,
+ "from_this_person": 0,
+ "seconds": {
+  "writing_the_sentences": 0.031,
+  "training": 0.28
+ },
+ "own_sentences_not_trained_on": {
+  "sentences": 4000,
+  "edit_read_right": 97.7,
+  "acted_on": 64.2,
+  "right_when_acted_on": 99.3,
+  "wrong_edits_per_100_sentences": 0.4,
+  "simple_edits_left_to_the_agent": 11.2,
+  "other_requests_left_to_the_agent": 99.8,
+  "amount_right_when_edit_right": 99.6,
+  "colour_right_when_edit_right": 97.9,
+  "by_edit": {
+   "move_left": 94.4,
+   "move_right": 95.5,
+   "move_up": 93.9,
+   "move_down": 92.5,
+   "wider": 97.9,
+   "narrower": 94.6,
+   "taller": 92.6,
+   "shorter": 98.5,
+   "bigger": 99.5,
+   "smaller": 99.5,
+   "colour": 100.0,
+   "text": 98.1,
+   "bolder": 98.0,
+   "lighter": 98.1,
+   "rounder": 98.1,
+   "sharper": 93.8,
+   "fainter": 77.5,
+   "solider": 86.6,
+   "pad_more": 96.8,
+   "pad_less": 99.1,
+   "gap_more": 100.0,
+   "gap_less": 99.2,
+   "align_left": 100.0,
+   "align_center": 100.0,
+   "align_right": 100.0,
+   "hide": 97.4,
+   "delete": 100.0,
+   "other": 99.7
+  }
+ },
+ "microseconds_a_sentence": 4.0,
+ "test_file": {
+  "sentences": 448,
+  "edit_read_right": 80.8,
+  "acted_on": 57.4,
+  "right_when_acted_on": 96.9,
+  "wrong_edits_per_100_sentences": 1.8,
+  "simple_edits_left_to_the_agent": 32.0,
+  "other_requests_left_to_the_agent": 100.0,
+  "amount_right_when_edit_right": 97.3,
+  "colour_right_when_edit_right": 92.9,
+  "wrong": [
+   {
+    "sentence": "set the height to 80 px",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.9200000166893005
+   },
+   {
+    "sentence": "make it much shorter vertically",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.9100000262260437
+   },
+   {
+    "sentence": "encurta um tiquinho na vertical",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.9800000190734863
+   },
+   {
+    "sentence": "set the font weight to 700",
+    "is": "bolder",
+    "read": "lighter",
+    "sure": 0.7099999785423279
+   },
+   {
+    "sentence": "make this much more see-through",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.7300000190734863
+   },
+   {
+    "sentence": "set opacity to 100%",
+    "is": "solider",
+    "read": "fainter",
+    "sure": 0.7300000190734863
+   },
+   {
+    "sentence": "set padding to 24 px",
+    "is": "pad_more",
+    "read": "pad_less",
+    "sure": 0.699999988079071
+   },
+   {
+    "sentence": "deixa o padding em 32px",
+    "is": "pad_more",
+    "read": "pad_less",
+    "sure": 0.8399999737739563
+   }
+  ]
+ },
+ "test_file_same_edit": {
+  "sentences": 448,
+  "edit_read_right": 82.6,
+  "acted_on": 57.4,
+  "right_when_acted_on": 98.8,
+  "wrong_edits_per_100_sentences": 0.7,
+  "simple_edits_left_to_the_agent": 32.0,
+  "other_requests_left_to_the_agent": 100.0,
+  "amount_right_when_edit_right": 97.4,
+  "colour_right_when_edit_right": 92.9,
+  "wrong": [
+   {
+    "sentence": "make it much shorter vertically",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.9100000262260437
+   },
+   {
+    "sentence": "encurta um tiquinho na vertical",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.9800000190734863
+   },
+   {
+    "sentence": "make this much more see-through",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.7300000190734863
+   }
+  ]
+ },
+ "by_threshold": [
+  {
+   "sure": 0.30000001192092896,
+   "acted_on": 74.1,
+   "right_when_acted_on": 91.6,
+   "wrong_edits_per_100_sentences": 6.3,
+   "simple_edits_left_to_the_agent": 13.0
+  },
+  {
+   "sure": 0.4000000059604645,
+   "acted_on": 72.3,
+   "right_when_acted_on": 93.2,
+   "wrong_edits_per_100_sentences": 4.9,
+   "simple_edits_left_to_the_agent": 14.8
+  },
+  {
+   "sure": 0.5,
+   "acted_on": 68.8,
+   "right_when_acted_on": 94.8,
+   "wrong_edits_per_100_sentences": 3.6,
+   "simple_edits_left_to_the_agent": 19.0
+  },
+  {
+   "sure": 0.550000011920929,
+   "acted_on": 66.5,
+   "right_when_acted_on": 95.6,
+   "wrong_edits_per_100_sentences": 2.9,
+   "simple_edits_left_to_the_agent": 21.7
+  },
+  {
+   "sure": 0.6000000238418579,
+   "acted_on": 63.4,
+   "right_when_acted_on": 96.5,
+   "wrong_edits_per_100_sentences": 2.2,
+   "simple_edits_left_to_the_agent": 25.1
+  },
+  {
+   "sure": 0.699999988079071,
+   "acted_on": 57.4,
+   "right_when_acted_on": 98.8,
+   "wrong_edits_per_100_sentences": 0.7,
+   "simple_edits_left_to_the_agent": 32.0
+  },
+  {
+   "sure": 0.800000011920929,
+   "acted_on": 49.6,
+   "right_when_acted_on": 99.1,
+   "wrong_edits_per_100_sentences": 0.4,
+   "simple_edits_left_to_the_agent": 41.3
+  },
+  {
+   "sure": 0.8999999761581421,
+   "acted_on": 35.9,
+   "right_when_acted_on": 98.8,
+   "wrong_edits_per_100_sentences": 0.4,
+   "simple_edits_left_to_the_agent": 57.4
+  }
+ ],
+ "while_typing": {
+  "letters": 10713,
+  "preview_right": 23.7,
+  "preview_wrong": 10.0,
+  "no_preview": 66.4,
+  "right_preview_first_appears_at_share_of_sentence_median": 0.65
+ }
+}

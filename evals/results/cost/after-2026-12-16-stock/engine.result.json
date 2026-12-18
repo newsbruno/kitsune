@@ -1,0 +1,92 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 13,
+  "advise": 1
+ },
+ "stopped_calls": 2,
+ "stopped_dollars_estimate": 0.05,
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 11,
+   "stopped": 2,
+   "input": 145055,
+   "cached": 22272,
+   "output": 19661,
+   "dollars": 0.44,
+   "stopped_dollars_estimate": 0.05
+  },
+  "gpt-6-astra": {
+   "calls": 2,
+   "stopped": 0,
+   "input": 30441,
+   "cached": 0,
+   "output": 3532,
+   "dollars": 0.48,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "inventory_system",
+  "title": "Stockroom",
+  "regions": 7,
+  "leaves": 6,
+  "screens": 4,
+  "workers": 1,
+  "agents": 14,
+  "builders": 11,
+  "built": 6,
+  "splits": 0,
+  "repairs": 3,
+  "stalls": 2,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 3,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "Core workflows appear covered; the review control needs repair, the product title is clipped, and purchasing still feels unfinished."
+   ]
+  },
+  "needs": 24,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 1,
+  "improved": [
+   {
+    "region": "r_orders",
+    "what": "Make the register useful before selection: show order IDs and full dates, prioritize open orders, and replace the hollow detail pane with an actionable order summary."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 40,
+  "controls_not_working": 0,
+  "plan_seconds": 66.0,
+  "build_seconds": 124.0,
+  "seconds": 257
+ },
+ "size": {
+  "files": 0,
+  "bytes": 102220,
+  "lines": 0,
+  "entities": 487
+ },
+ "seconds": 258.9,
+ "timed_out": false,
+ "peak_memory_mb": 575,
+ "mean_cpu_percent": 3,
+ "tokens": {
+  "calls": 13,
+  "input": 175496,
+  "cached": 22272,
+  "output": 23193
+ },
+ "dollars": 0.92,
+ "brief": "stock"
+}

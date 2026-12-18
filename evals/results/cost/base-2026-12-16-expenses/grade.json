@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "Rows show employee, amount, date and status, but department and category require opening the detail panel."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Submitted Maya Chen\u2019s $900 Equipment expense dated December 16 with a description, creating expense EXP-S21."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "The new expense started Submitted and reached Approved; another Submitted expense was successfully rejected."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Rejecting without a reason did nothing; entering 'Duplicate purchase QA' allowed rejection and persisted after reopening."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Manager approval put $900 into Awaiting finance; only Noah\u2019s finance approval increased approved spending by $900."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Finance marked the approved $900 expense Reimbursed, while unapproved expenses offered no reimbursement control."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "The $900 Equipment submission warned it exceeded the $800 limit by $100, and its detail retained the warning."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Submission, manager approval, finance approval, reimbursement and rejection histories showed actions, actors and dates."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Four monthly budgets showed correct balances, including Sales $2,000 minus $86 equals $1,914 remaining."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Engineering showed Over budget and $1,112 excess after spending reached $2,612 against $1,500."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "The $900 counted only after finance approval, remained spent after reimbursement, and rejecting $249 left spending unchanged."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Selecting Rejected returned exactly the three rejected expenses."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Adding Engineering to the Rejected filter narrowed three results to Maya\u2019s rejected expense."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Searching 'Sofia' returned her three expenses, and 'QA engineering' returned the new expense alone."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Initial totals matched the expenses: $5,340 pending, $3,593 approved this month including reimbursements, and $2,423 unpaid."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "The dashboard displayed six category bars whose initial amounts summed correctly to $3,593."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "After approval, reimbursement and rejection, totals correctly became $5,091 pending, $4,493 monthly approved and $2,423 unpaid."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "The initial list contained 20 expenses, the identity menu eight employees, department filter four departments and category selector six categories."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent typography, restrained colors and clear status badges look professional, but small muted text and large empty panels reduce the polish.",
+ "worst": "Department and category are hidden from list rows, forcing repeated clicks to review expenses.",
+ "of": 18,
+ "score": 17.5
+}

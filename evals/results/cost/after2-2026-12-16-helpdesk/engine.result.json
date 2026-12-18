@@ -1,0 +1,95 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 13,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 13,
+   "stopped": 0,
+   "input": 173630,
+   "cached": 44544,
+   "output": 18421,
+   "dollars": 0.45,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6-astra": {
+   "calls": 2,
+   "stopped": 0,
+   "input": 29613,
+   "cached": 11136,
+   "output": 4657,
+   "dollars": 0.43,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "support_desk",
+  "title": "Relay Support",
+  "regions": 7,
+  "leaves": 8,
+  "screens": 3,
+  "workers": 1,
+  "agents": 14,
+  "builders": 10,
+  "built": 8,
+  "splits": 1,
+  "repairs": 1,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 9,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "The requested workflows appear covered and controls pass audits, but stretched dashboard rows and cramped ticket context undermine the commercial finish."
+   ]
+  },
+  "needs": 27,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "improved": [
+   {
+    "region": "r_queue",
+    "what": "Rebalance the queue width and filter layout so meaningful ticket subjects remain readable and more tickets fit above the fold."
+   },
+   {
+    "region": "r_conversation_composer",
+    "what": "Provide a taller, clearly labelled reply editor with mode-specific placeholder text so public replies and internal notes feel deliberate rather than incidental."
+   }
+  ],
+  "problems": 1,
+  "layout_problems": 0,
+  "controls": 37,
+  "controls_not_working": 0,
+  "plan_seconds": 91.0,
+  "build_seconds": 122.0,
+  "seconds": 263
+ },
+ "size": {
+  "files": 0,
+  "bytes": 108004,
+  "lines": 0,
+  "entities": 475
+ },
+ "seconds": 264.9,
+ "timed_out": false,
+ "peak_memory_mb": 589,
+ "mean_cpu_percent": 2,
+ "tokens": {
+  "calls": 15,
+  "input": 203243,
+  "cached": 55680,
+  "output": 23078
+ },
+ "dollars": 0.88,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "helpdesk"
+}

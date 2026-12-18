@@ -1,0 +1,159 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "All five original client rows showed names, contact emails, and statuses."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Saved Audit Client with its email; the directory increased from five to six."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Changed Audit Client through Paused, Past, and Active; its row updated each time."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Client project lists and project details showed client, name, budget, deadline, and status."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Created Audit Project under Audit Client with a $100 budget and Dec 16 deadline."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Pressed Mark done; Audit Project displayed Done and active projects decreased."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Visited all five original clients and saw their respective project lists."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Task rows showed project, title, owner, due date, and checked or unchecked controls."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Saved Audit Task for Alex Morgan, due Dec 16; it appeared under Audit Project."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Ticked Audit Task; its checkbox changed and open tasks dropped from one to zero."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Filtered by Ben Carter and saw only his four tasks, three open."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Owner and time-entry selectors listed Alex Morgan, Priya Shah, Ben Carter, and Zoe Park."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Logged two Alex Morgan hours dated Dec 16 with the note Audit hours."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Audit Project showed 2.00 hours and Investor deck showed 24.00 hours."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Two hours at Alex's $150 hourly rate produced $300 against the $100 budget."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Audit Project displayed $200 over budget; Investor deck displayed $600 over budget."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Created a $300 draft invoice from Audit Client's two unbilled hours."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Returned to the project after invoice creation and its time entry displayed Billed."
+  },
+  {
+   "n": 19,
+   "works": "yes",
+   "evidence": "Advanced the new invoice from Draft to Sent to Paid; its register status followed."
+  },
+  {
+   "n": 20,
+   "works": "yes",
+   "evidence": "Monthly invoiced revenue rose from $1,750 to $2,050 when the $300 invoice was sent."
+  },
+  {
+   "n": 21,
+   "works": "yes",
+   "evidence": "Unpaid invoices rose from $1,000 to $1,300 when sent and returned to $1,000 when paid."
+  },
+  {
+   "n": 22,
+   "works": "yes",
+   "evidence": "Four original active projects became five after creation and four after completion."
+  },
+  {
+   "n": 23,
+   "works": "yes",
+   "evidence": "The eight unfinished tasks due Dec 14\u201320 became nine with Audit Task and eight after ticking it."
+  },
+  {
+   "n": 24,
+   "works": "yes",
+   "evidence": "The closest unfinished deadlines were Dec 14, 18, and 19; the new Dec 16 project correctly displaced Dec 19."
+  },
+  {
+   "n": 25,
+   "works": "yes",
+   "evidence": "Unfinished tasks dated Dec 11, 14, and 15 displayed Overdue."
+  },
+  {
+   "n": 26,
+   "works": "yes",
+   "evidence": "Investor deck's Dec 14 deadline displayed Overdue on the dashboard, client list, and project detail."
+  },
+  {
+   "n": 27,
+   "works": "yes",
+   "evidence": "Searching Audit returned the client, project, and task; opening the task reached its project."
+  },
+  {
+   "n": 28,
+   "works": "yes",
+   "evidence": "Dashboard project, task, revenue, and unpaid totals followed the tested changes correctly."
+  },
+  {
+   "n": 29,
+   "works": "yes",
+   "evidence": "Created records, completion states, billed hours, and invoice changes persisted across separate app invocations."
+  },
+  {
+   "n": 30,
+   "works": "yes",
+   "evidence": "Observed five original clients, eight original projects, twenty original tasks, existing time entries, and three initial invoices."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent typography, restrained colors, and clear grouping feel professional, but heavy shadows, tiny secondary text, and large empty areas reduce polish.",
+ "worst": "Marking a project done removes the action without offering a visible way to reopen it or undo an accidental click.",
+ "of": 30,
+ "score": 30
+}

@@ -1,0 +1,25 @@
+#!/bin/sh
+# Opens the window onto this folder's world.
+here="$(cd "$(dirname "$0")" && pwd)"
+if [ "${1:-}" = "--pilot" ]; then
+    set -eu
+    shift
+    pilot="$here/.medium/local-pilot"
+    bin="$here/target/debug"
+    if [ ! -x "$bin/medium" ] || [ ! -x "$bin/medium-view" ]; then
+        echo "Run cargo build -j1 -p medium -p medium-view first." >&2
+        exit 1
+    fi
+    mkdir -p "$pilot/.medium"
+    cd "$pilot"
+    if [ ! -L medium ]; then ln -s ../../target/debug/medium medium; fi
+    if [ "$(readlink medium)" != "../../target/debug/medium" ]; then
+        echo "Unexpected engine link in $pilot" >&2
+        exit 1
+    fi
+    export MEDIUM_HOME="$pilot" MEDIUM_DB="$pilot/.medium/world.db" MEDIUM_SEED="$here/worlds/initial.json"
+    if [ "${1:-}" = "--check" ]; then exec ./medium company; fi
+    exec "$bin/medium-view" "$@"
+fi
+[ -x "$here/target/release/medium-view" ] || "$here/build" || exit 1
+MEDIUM_HOME="$here" MEDIUM_DB="${MEDIUM_DB:-$here/.medium/world.db}" MEDIUM_SEED="${MEDIUM_SEED:-$here/worlds/initial.json}" exec "$here/target/release/medium-view" "$@"

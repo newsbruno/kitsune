@@ -1,0 +1,1 @@
+[{"id":"toolbar_overlay","kind":"group","in":"toolbar_row","over":"toolbar_search","side":"below","show":["ne",["trim",["@","toolbar_draft","value"]],""],"layout":"column","w":["-",["@","r_toolbar","w"],126],"h":304,"pad":10,"gap":6,"radius":10,"fill":["surface"],"color":["line"],"width":1,"shadow":20}]

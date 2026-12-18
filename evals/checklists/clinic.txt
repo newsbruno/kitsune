@@ -1,0 +1,18 @@
+1 a week view shows appointments placed by day and time
+2 the week view can be moved to the next and the previous week
+3 the view can be narrowed to one practitioner
+4 an appointment can be booked with patient, practitioner, service, day and time
+5 the length and price of an appointment come from its service
+6 booking a practitioner at a time that overlaps another of their appointments is refused and says why
+7 two practitioners can be booked at the same time
+8 an appointment's status can be changed (Booked, Arrived, Completed, No-show, Cancelled)
+9 cancelling an appointment frees its time for another booking
+10 an appointment can be moved to another time
+11 patients list shows name, phone and last visit and can be searched
+12 a patient can be added
+13 a patient's page shows their past and coming appointments
+14 a note can be added to a patient
+15 a waiting list holds patients who want an earlier time and one can be booked from it
+16 today: appointments today, arrived now, and expected income today
+17 today's numbers follow the data after a change
+18 starts with three practitioners, five services, twelve patients and about twenty appointments

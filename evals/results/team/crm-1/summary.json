@@ -1,0 +1,27 @@
+{
+ "seconds": {
+  "codex": 432.5,
+  "claude": 865.0
+ },
+ "crm_built": true,
+ "crm_entities": 122,
+ "shaped_states": 35,
+ "board": {
+  "claim": 8,
+  "release": 8,
+  "need": 20,
+  "done": 8
+ },
+ "needs_met": 19,
+ "needs_open": 1,
+ "built": {
+  "codex": 9,
+  "claude": 12
+ },
+ "refused": {
+  "codex": [],
+  "claude": []
+ },
+ "audit_problems": 0,
+ "revision": 21
+}

@@ -1,0 +1,107 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 16,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6-astra": {
+   "calls": 5,
+   "stopped": 0,
+   "input": 161985,
+   "cached": 91648,
+   "output": 8809,
+   "dollars": 1.24,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6.2-sol": {
+   "calls": 13,
+   "stopped": 0,
+   "input": 488418,
+   "cached": 279936,
+   "output": 20972,
+   "dollars": 0.65,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "expense_approval",
+  "title": "Expense Flow",
+  "regions": 10,
+  "leaves": 8,
+  "screens": 3,
+  "workers": 1,
+  "agents": 17,
+  "builders": 10,
+  "built": 8,
+  "splits": 0,
+  "repairs": 2,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 7,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "The core ledger and reporting are present, but navigation, category selection and the missing decision workflow prevent this from being finished approval softwa"
+   ]
+  },
+  "needs": 30,
+  "needs_missing": [],
+  "needs_added": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13
+  ],
+  "finishers": 5,
+  "improved": [
+   {
+    "region": "r_detail",
+    "what": "Complete the review workspace with role-appropriate approval, rejection and reimbursement controls, a required saved rejection reason, and an audit trail for every transition."
+   },
+   {
+    "region": "r_submission",
+    "what": "Give the form a clear heading and compact layout, with a submission summary and confirmation instead of a full-height mostly empty panel."
+   },
+   {
+    "region": "r_spending",
+    "what": "Size the chart and briefing to their content, clarify the chart\u2019s scale, and give the review assistant a readable results area without the large unused lower panel."
+   }
+  ],
+  "problems": 1,
+  "layout_problems": 0,
+  "controls": 22,
+  "controls_not_working": 1,
+  "plan_seconds": 122.0,
+  "build_seconds": 198.0,
+  "seconds": 441
+ },
+ "size": {
+  "files": 0,
+  "bytes": 83138,
+  "lines": 0,
+  "entities": 361
+ },
+ "seconds": 443.1,
+ "timed_out": false,
+ "peak_memory_mb": 1123,
+ "mean_cpu_percent": 6,
+ "tokens": {
+  "calls": 18,
+  "input": 650403,
+  "cached": 371584,
+  "output": 29781
+ },
+ "dollars": 1.89,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "expenses"
+}

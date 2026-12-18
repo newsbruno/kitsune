@@ -1,0 +1,2 @@
+{"type":"object","additionalProperties":false,"required":["done","verdict","ops_json"],"properties":{
+ "done":{"type":"boolean"},"verdict":{"type":"string"},"ops_json":{"type":"string"}}}

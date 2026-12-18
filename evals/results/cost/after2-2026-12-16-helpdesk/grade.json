@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "Inbox rows show subject, customer, priority, status and assignee, but no age or due time."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Created a High-priority ticket for Maya with subject and description; it appeared as the sixteenth ticket."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "The selector offered four agents; assigning Taylor and then Sam updated the ticket."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Changed Open to Waiting and back, and solved an existing Open ticket; rows reflected each change."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Changed the new ticket from High to Low to Normal; its priority and deadline updated."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Opened the API ticket and saw chronological messages attributed to Maya and Alex."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Submitted a public reply and reopened the ticket to confirm it persisted under Alex's name."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Added a private note that persisted with an Internal note label; notes have distinct shading."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Observed Urgent 4h, High 8h, Normal 24h and Low 72h targets with correctly offset deadlines."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Overdue June tickets displayed Breached badges, while the new December ticket was on track."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Solving overdue T-1004 removed its Breached badge and reduced the dashboard breached total from 13 to 12."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Status filters returned the correct 9 Open, 4 Waiting and 3 Solved tickets after changes."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Filtering Sam's tickets returned three Open tickets and one Waiting ticket, matching the data."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Subject search returned the single test ticket; searching Maya Chen returned her three tickets."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Maya's panel showed Enterprise plan and two other tickets, and clicking one opened it."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Initial dashboard totals of 9 Open, 13 breached and 3 unassigned matched the fifteen-ticket list."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Initial agent Open counts were correctly Alex 2, Sam 2, Jamie 1 and Taylor 1, plus three unassigned."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Creation raised Open to 10 and Sam to 3; solving an unassigned overdue ticket yielded totals of 9, 12 and 2."
+  },
+  {
+   "n": 19,
+   "works": "yes",
+   "evidence": "Started with 15 tickets, eight named customers in the customer selector and four agents."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent typography, restrained colors and clear panels look professional, but tiny muted labels, a cramped inbox and excessive dashboard whitespace limit polish.",
+ "worst": "Inbox rows omit age and deadlines, forcing users to open tickets individually to compare urgency.",
+ "of": 19,
+ "score": 18.5
+}

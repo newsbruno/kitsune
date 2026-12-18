@@ -1,0 +1,5 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a2517b-ffaa-7eb3-9a88-456a8d07d1d2"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"[{\"id\":\"overview_project_list\",\"kind\":\"group\",\"in\":\"overview_deadlines\",\"layout\":\"column\",\"gap\":8,\"grow\":1,\"scroll\":true,\"value\":[\"slice\",[\"sort\",[\"filter\",[\"@\",\"projects\",\"value\"],\"p\",[\"ne\",[\"get\",[\"var\",\"p\"],5],\"Done\"]],\"p\",[\"get\",[\"var\",\"p\"],4]],0,3]}]"}}
+{"type":"turn.completed","usage":{"input_tokens":32708,"cached_input_tokens":19200,"cache_write_input_tokens":0,"output_tokens":90,"reasoning_output_tokens":0}}

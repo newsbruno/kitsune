@@ -1,0 +1,107 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 34,
+  "advise": 0
+ },
+ "stopped_calls": 3,
+ "stopped_dollars_estimate": 0.13,
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 18,
+   "stopped": 3,
+   "input": 1116435,
+   "cached": 758131,
+   "output": 33950,
+   "dollars": 1.13,
+   "stopped_dollars_estimate": 0.13
+  },
+  "gpt-6-astra": {
+   "calls": 14,
+   "stopped": 0,
+   "input": 482803,
+   "cached": 267264,
+   "output": 21399,
+   "dollars": 3.49,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "booking_system",
+  "title": "Physio Practice",
+  "regions": 8,
+  "leaves": 11,
+  "screens": 4,
+  "workers": 1,
+  "agents": 35,
+  "builders": 25,
+  "built": 9,
+  "splits": 2,
+  "repairs": 9,
+  "stalls": 1,
+  "unbuilt": [
+   "r_waiting_queue"
+  ],
+  "critic": {
+   "rounds": 2,
+   "operations": 38,
+   "refused": 0,
+   "problems_before": 21,
+   "verdicts": [
+    "Navigation and data summaries exist, but placeholder scaffolding, unreadable calendar entries and an empty waiting queue prevent a finished clinic workflow; boo",
+    "Not finished: the waiting queue is empty, calendar bookings are unreadable, and the sidebar wastes substantial space; the clean control audit does not establish"
+   ]
+  },
+  "needs": 32,
+  "needs_missing": [],
+  "needs_added": [
+   21,
+   22,
+   32
+  ],
+  "finishers": 7,
+  "improved": [
+   {
+    "region": "r_waiting_queue",
+    "what": "Build the missing persistent waiting queue with patient, requested service, practitioner preferences, current appointment, and a Book action that opens a populated booking form."
+   },
+   {
+    "region": "r_calendar",
+    "what": "Replace the narrow initial-only appointment slivers with readable cards showing patient, time and status; use each day's available width and divide space only for simultaneous appointments."
+   },
+   {
+    "region": "r_inspector_booking",
+    "what": "Replace the three widely separated idle actions with a compact Details landing state, then give the active booking or patient editor the available sidebar height."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 77,
+  "controls_not_working": 0,
+  "plan_seconds": 94.0,
+  "build_seconds": 483.0,
+  "seconds": 987
+ },
+ "size": {
+  "files": 0,
+  "bytes": 165280,
+  "lines": 0,
+  "entities": 741
+ },
+ "seconds": 988.9,
+ "timed_out": false,
+ "peak_memory_mb": 1692,
+ "mean_cpu_percent": 7,
+ "tokens": {
+  "calls": 32,
+  "input": 1599238,
+  "cached": 1025395,
+  "output": 55349
+ },
+ "dollars": 4.62,
+ "brief": "clinic"
+}

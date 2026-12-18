@@ -1,0 +1,10 @@
+{"scenario":"fanout","fields":1000,"index_build_ms":0.206,"full_ms":0.0290,"incremental_ms":0.0877,"recomputed":1000}
+{"scenario":"sparse","fields":1000,"index_build_ms":0.083,"full_ms":0.0113,"incremental_ms":0.0004,"recomputed":3}
+{"scenario":"chain","fields":1000,"index_build_ms":0.063,"full_ms":0.0085,"incremental_ms":0.0418,"recomputed":1000}
+{"scenario":"fanout","fields":10000,"index_build_ms":1.426,"full_ms":0.2686,"incremental_ms":0.8561,"recomputed":10000}
+{"scenario":"sparse","fields":10000,"index_build_ms":0.515,"full_ms":0.0717,"incremental_ms":0.0001,"recomputed":3}
+{"scenario":"chain","fields":10000,"index_build_ms":0.463,"full_ms":0.0762,"incremental_ms":0.2789,"recomputed":10000}
+{"scenario":"fanout","fields":100000,"index_build_ms":10.585,"full_ms":1.8174,"incremental_ms":7.3739,"recomputed":100000}
+{"scenario":"sparse","fields":100000,"index_build_ms":4.495,"full_ms":0.6206,"incremental_ms":0.0002,"recomputed":3}
+{"scenario":"chain","fields":100000,"index_build_ms":4.040,"full_ms":0.6398,"incremental_ms":2.4047,"recomputed":100000}
+{"policy_checks":"5 passed: static cycle report, fault as value, healing, lazy if, cutoff, order independence"}

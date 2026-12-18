@@ -1,0 +1,1 @@
+[{"id":"overview_project_list","kind":"group","in":"overview_deadlines","layout":"column","gap":8,"grow":1,"scroll":true,"value":["slice",["sort",["filter",["@","projects","value"],"p",["ne",["get",["var","p"],5],"Done"]],"p",["get",["var","p"],4]],0,3]}]

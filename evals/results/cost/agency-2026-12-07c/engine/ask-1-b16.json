@@ -1,0 +1,1 @@
+[{"id":"overview_deadlines","kind":"state","value":["slice",["sort",["filter",["@","projects","value"],"p",["ne",["get",["var","p"],5],"Done"]],"p",["get",["var","p"],4]],0,3]}]

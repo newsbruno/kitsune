@@ -1,0 +1,23 @@
+{
+ "brief": "dashboard",
+ "built": true,
+ "timed_out": false,
+ "seconds": 236.5,
+ "entities": 172,
+ "bytes": 22696,
+ "kinds": {
+  "ellipse": 3,
+  "group": 12,
+  "line": 10,
+  "path": 2,
+  "rect": 17,
+  "state": 43,
+  "text": 85
+ },
+ "clickable": 1,
+ "revisions": 5,
+ "tokens": {
+  "input": 441929,
+  "output": 14142
+ }
+}

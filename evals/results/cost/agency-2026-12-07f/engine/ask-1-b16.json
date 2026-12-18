@@ -1,0 +1,1 @@
+[{"id":"projects_task_due","kind":"text","in":"projects_task_rows","text":["cat",["if",["get",["item"],5],"● Done · ",["if",["lt",["get",["item"],4],["today"]],"● Overdue · ","Due "]],["date",["get",["item"],4]]],"size":11,"color":["if",["get",["item"],5],["good"],["if",["lt",["get",["item"],4],["today"]],["coral"],["ink2"]]]}]

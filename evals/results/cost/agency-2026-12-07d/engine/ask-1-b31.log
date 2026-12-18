@@ -1,0 +1,5 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a25173-d38b-7640-a1e1-ebb820f1ad47"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"[{\"id\":\"work_detail_activity_records_heading\",\"kind\":\"text\",\"in\":\"work_detail_activity_records_header\",\"grow\":1,\"size\":11,\"weight\":600,\"color\":[\"ink3\"],\"lines\":1,\"text\":[\"if\",[\"@\",\"work_detail_activity_records_is_time\",\"value\"],[\"cat\",[\"fmt\",[\"len\",[\"@\",\"work_detail_activity_records_entries\",\"value\"]]],\" time entries\",[\"if\",[\"gt\",[\"len\",[\"@\",\"work_detail_activity_records_tasks\",\"value\"]],0],\" · selected task pinned\",\"\"]],[\"cat\",[\"fmt\",[\"len\",[\"@\",\"work_detail_activity_records_tasks\",\"value\"]]],\" tasks visible\"]]}]"}}
+{"type":"turn.completed","usage":{"input_tokens":33601,"cached_input_tokens":19200,"cache_write_input_tokens":0,"output_tokens":142,"reasoning_output_tokens":0}}

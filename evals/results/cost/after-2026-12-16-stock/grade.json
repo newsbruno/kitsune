@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "Rows show name, SKU, quantity and reorder point; supplier and unit cost require selecting a product, and costs hide cents."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Products below their thresholds and products exactly at them, including 5 of 5 test brackets, showed Low."
+  },
+  {
+   "n": 3,
+   "works": "partly",
+   "evidence": "The form created TEST-001 with 10 units, but its detail panel was broken until I reselected the row."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Receiving 7 test brackets increased stock from 10 to 17."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Issuing 12 test brackets reduced stock from 17 to 5."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Issuing 6 with only 5 available showed 'Cannot issue that many. 5 available.' and stock stayed 5."
+  },
+  {
+   "n": 7,
+   "works": "partly",
+   "evidence": "Manual and purchase-order movements recorded their details, but the opening receipt identified its product as 'Unknown product'."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Created PO-1004 for Atlas Packaging with 20 shipping cartons."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "PO-1004 progressed from Draft to Sent to Received using its action button."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Receiving PO-1004 increased shipping cartons from 240 to 260."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Reopening the received order showed no receive control and stated that no further stock could be posted."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "All four supplier profiles showed contact name, email, phone, address and their supplied products."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Searching separately for TEST-001 and Test bracket returned the single matching product."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Low only reduced the list to the five products at or below their reorder points."
+  },
+  {
+   "n": 15,
+   "works": "no",
+   "evidence": "Visible initial quantities times displayed unit costs total $2,254, whereas the dashboard showed $2,309."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Initially the dashboard showed four low products and two open orders, matching the lists."
+  },
+  {
+   "n": 17,
+   "works": "partly",
+   "evidence": "Counts followed changes correctly, but receiving 20 cartons displayed at $1 each increased dashboard value by $24."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Initial screens showed twelve products, four suppliers, three purchase orders and six recent movements."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent typography, restrained colors and clear layouts feel professional, but tiny muted labels, heavy shadows and excess blank space reduce polish.",
+ "worst": "Unit costs hide cents, making stock values impossible to reconcile from the displayed numbers.",
+ "of": 18,
+ "score": 15.0
+}

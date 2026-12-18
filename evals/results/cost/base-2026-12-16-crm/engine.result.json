@@ -1,0 +1,96 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 15,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6-astra": {
+   "calls": 6,
+   "stopped": 0,
+   "input": 198682,
+   "cached": 121984,
+   "output": 4255,
+   "dollars": 1.1,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6.2-sol": {
+   "calls": 11,
+   "stopped": 0,
+   "input": 414300,
+   "cached": 197248,
+   "output": 13529,
+   "dollars": 0.59,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "crm_small",
+  "title": "Clientflow",
+  "regions": 7,
+  "leaves": 6,
+  "screens": 3,
+  "workers": 1,
+  "agents": 16,
+  "builders": 10,
+  "built": 6,
+  "splits": 0,
+  "repairs": 4,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 2,
+   "operations": 5,
+   "refused": 1,
+   "problems_before": 1,
+   "verdicts": [
+    "Core CRM workflows appear complete; fix the sideways pipeline heading, unreadable inspector labels, inconsistent stage colors, and heavy panel shadows.",
+    "The requested workflows appear complete; unreadable inspector headings, inconsistent stage colors, and awkward pipeline and form composition undermine the polis"
+   ]
+  },
+  "needs": 16,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 3,
+  "improved": [
+   {
+    "region": "r_pipeline",
+    "what": "Place the Pipeline heading above the board instead of in a wide left gutter, giving all four stages equal width beneath it."
+   },
+   {
+    "region": "r_create",
+    "what": "Give the form a compact, deliberate footprint with required-field guidance and a clearly emphasized save action instead of a mostly empty full-height panel."
+   }
+  ],
+  "problems": 1,
+  "layout_problems": 0,
+  "controls": 29,
+  "controls_not_working": 0,
+  "plan_seconds": 53.0,
+  "build_seconds": 183.0,
+  "seconds": 306
+ },
+ "size": {
+  "files": 0,
+  "bytes": 47429,
+  "lines": 0,
+  "entities": 240
+ },
+ "seconds": 307.2,
+ "timed_out": false,
+ "peak_memory_mb": 1202,
+ "mean_cpu_percent": 7,
+ "tokens": {
+  "calls": 17,
+  "input": 612982,
+  "cached": 319232,
+  "output": 17784
+ },
+ "dollars": 1.69,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "crm"
+}

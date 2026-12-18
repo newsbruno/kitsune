@@ -1,0 +1,255 @@
+{
+ "trained_on": 40000,
+ "from_this_person": 0,
+ "seconds": {
+  "writing_the_sentences": 0.031,
+  "training": 0.285
+ },
+ "own_sentences_not_trained_on": {
+  "sentences": 4000,
+  "edit_read_right": 97.7,
+  "acted_on": 64.2,
+  "right_when_acted_on": 99.3,
+  "wrong_edits_per_100_sentences": 0.4,
+  "simple_edits_left_to_the_agent": 11.2,
+  "other_requests_left_to_the_agent": 99.8,
+  "amount_right_when_edit_right": 99.6,
+  "colour_right_when_edit_right": 97.9,
+  "by_edit": {
+   "move_left": 94.4,
+   "move_right": 95.5,
+   "move_up": 93.9,
+   "move_down": 92.5,
+   "wider": 97.9,
+   "narrower": 94.6,
+   "taller": 92.6,
+   "shorter": 98.5,
+   "bigger": 99.5,
+   "smaller": 99.5,
+   "colour": 100.0,
+   "text": 98.1,
+   "bolder": 98.0,
+   "lighter": 98.1,
+   "rounder": 98.1,
+   "sharper": 93.8,
+   "fainter": 77.5,
+   "solider": 86.6,
+   "pad_more": 96.8,
+   "pad_less": 99.1,
+   "gap_more": 100.0,
+   "gap_less": 99.2,
+   "align_left": 100.0,
+   "align_center": 100.0,
+   "align_right": 100.0,
+   "hide": 97.4,
+   "delete": 100.0,
+   "other": 99.7
+  }
+ },
+ "microseconds_a_sentence": 4.0,
+ "test_file": {
+  "sentences": 448,
+  "edit_read_right": 84.4,
+  "acted_on": 58.3,
+  "right_when_acted_on": 95.4,
+  "wrong_edits_per_100_sentences": 2.7,
+  "simple_edits_left_to_the_agent": 31.0,
+  "other_requests_left_to_the_agent": 100.0,
+  "amount_right_when_edit_right": 98.7,
+  "colour_right_when_edit_right": 92.3,
+  "wrong": [
+   {
+    "sentence": "set its width to 120 px",
+    "is": "narrower",
+    "read": "wider",
+    "sure": 0.9399999976158142
+   },
+   {
+    "sentence": "set the height to 48 px",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.9200000166893005
+   },
+   {
+    "sentence": "this needs to be much shorter vertically",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.8899999856948853
+   },
+   {
+    "sentence": "deixa muito mais baixo em altura",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.8100000023841858
+   },
+   {
+    "sentence": "peso da fonte 800",
+    "is": "bolder",
+    "read": "lighter",
+    "sure": 0.7300000190734863
+   },
+   {
+    "sentence": "raio de borda de 2 px",
+    "is": "sharper",
+    "read": "rounder",
+    "sure": 0.7200000286102295
+   },
+   {
+    "sentence": "baixa um pouquinho a opacidade",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.699999988079071
+   },
+   {
+    "sentence": "deixa muito mais transparente",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.7099999785423279
+   },
+   {
+    "sentence": "deixa só um pouco mais apagado",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.7400000095367432
+   },
+   {
+    "sentence": "set opacity to 100%",
+    "is": "solider",
+    "read": "fainter",
+    "sure": 0.7300000190734863
+   },
+   {
+    "sentence": "sobe bastante a opacidade",
+    "is": "solider",
+    "read": "fainter",
+    "sure": 0.7300000190734863
+   },
+   {
+    "sentence": "too much empty space around the text inside this button",
+    "is": "pad_less",
+    "read": "pad_more",
+    "sure": 0.7900000214576721
+   }
+  ]
+ },
+ "test_file_same_edit": {
+  "sentences": 448,
+  "edit_read_right": 86.8,
+  "acted_on": 58.3,
+  "right_when_acted_on": 97.3,
+  "wrong_edits_per_100_sentences": 1.6,
+  "simple_edits_left_to_the_agent": 31.0,
+  "other_requests_left_to_the_agent": 100.0,
+  "amount_right_when_edit_right": 98.8,
+  "colour_right_when_edit_right": 92.3,
+  "wrong": [
+   {
+    "sentence": "this needs to be much shorter vertically",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.8899999856948853
+   },
+   {
+    "sentence": "deixa muito mais baixo em altura",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.8100000023841858
+   },
+   {
+    "sentence": "baixa um pouquinho a opacidade",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.699999988079071
+   },
+   {
+    "sentence": "deixa muito mais transparente",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.7099999785423279
+   },
+   {
+    "sentence": "deixa só um pouco mais apagado",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.7400000095367432
+   },
+   {
+    "sentence": "sobe bastante a opacidade",
+    "is": "solider",
+    "read": "fainter",
+    "sure": 0.7300000190734863
+   },
+   {
+    "sentence": "too much empty space around the text inside this button",
+    "is": "pad_less",
+    "read": "pad_more",
+    "sure": 0.7900000214576721
+   }
+  ]
+ },
+ "by_threshold": [
+  {
+   "sure": 0.30000001192092896,
+   "acted_on": 74.8,
+   "right_when_acted_on": 95.2,
+   "wrong_edits_per_100_sentences": 3.6,
+   "simple_edits_left_to_the_agent": 11.6
+  },
+  {
+   "sure": 0.4000000059604645,
+   "acted_on": 73.7,
+   "right_when_acted_on": 95.2,
+   "wrong_edits_per_100_sentences": 3.6,
+   "simple_edits_left_to_the_agent": 13.0
+  },
+  {
+   "sure": 0.5,
+   "acted_on": 70.8,
+   "right_when_acted_on": 96.2,
+   "wrong_edits_per_100_sentences": 2.7,
+   "simple_edits_left_to_the_agent": 16.1
+  },
+  {
+   "sure": 0.550000011920929,
+   "acted_on": 67.2,
+   "right_when_acted_on": 96.7,
+   "wrong_edits_per_100_sentences": 2.2,
+   "simple_edits_left_to_the_agent": 20.4
+  },
+  {
+   "sure": 0.6000000238418579,
+   "acted_on": 63.6,
+   "right_when_acted_on": 96.8,
+   "wrong_edits_per_100_sentences": 2.0,
+   "simple_edits_left_to_the_agent": 24.6
+  },
+  {
+   "sure": 0.699999988079071,
+   "acted_on": 58.3,
+   "right_when_acted_on": 97.3,
+   "wrong_edits_per_100_sentences": 1.6,
+   "simple_edits_left_to_the_agent": 31.0
+  },
+  {
+   "sure": 0.800000011920929,
+   "acted_on": 49.8,
+   "right_when_acted_on": 99.1,
+   "wrong_edits_per_100_sentences": 0.4,
+   "simple_edits_left_to_the_agent": 41.0
+  },
+  {
+   "sure": 0.8999999761581421,
+   "acted_on": 35.0,
+   "right_when_acted_on": 100.0,
+   "wrong_edits_per_100_sentences": 0.0,
+   "simple_edits_left_to_the_agent": 58.5
+  }
+ ],
+ "while_typing": {
+  "letters": 10609,
+  "preview_right": 23.8,
+  "preview_wrong": 9.9,
+  "no_preview": 66.2,
+  "right_preview_first_appears_at_share_of_sentence_median": 0.67
+ }
+}

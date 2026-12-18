@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "Contact rows showed all six requested fields."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "The initial list contained ten realistic people with companies, emails, values, and dates."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Typing \u201csof\u201d showed only Sofia; an unmatched query showed zero contacts, and clearing restored ten."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Opened Pipeline and saw Lead, Qualified, Proposal, and Won."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "After changes, stage counts were 3/3/0/5 and totals correctly matched $13,000/$35,000/$0/$100,000."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Moved Maya and Amara from Proposal to Won using Next stage; both lists and totals updated."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Clicked Sofia in the list and pipeline; her company, email, stage, value, and date appeared."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Maya\u2019s details displayed two dated notes with their full text."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Saved a note for Sofia and saw it dated Dec 16 with Notes increasing to 1."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Submitted Daniel Costa\u2019s contact form successfully after entering the date in the required YYYY-MM-DD format."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Daniel appeared as the eleventh contact and as a $2,500 Lead in Pipeline."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Open value correctly changed from $95,500 to $77,500, then $80,000, then $48,000."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Winning Maya and Amara increased this month\u2019s wins from 2 to 3 to 4, including Amara\u2019s older last-contact date."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "The initial four stale contacts became five after adding Daniel with a Nov 1 last-contact date."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Subsequent command launches retained Daniel, both Won stage changes, and Sofia\u2019s saved note."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent typography, restrained colors, and clear hierarchy look professional, but heavy shadows, tiny controls, and excessive empty space reduce polish.",
+ "worst": "Existing contacts have no visible way to update their last-contact date, making daily follow-up tracking frustrating.",
+ "of": 15,
+ "score": 15
+}

@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "Ledger rows showed employee, department, category, amount, date and status."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Submitted Maya Chen\u2019s $1,300 Travel expense dated December 16 with description \u201cAudit approval flight.\u201d"
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "The new expense started Submitted and reached Approved; a separate Submitted expense was successfully rejected."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Empty rejection was blocked, and \u201cMissing itemized receipt\u201d remained visible after reopening the rejected expense."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Manager approval moved $1,300 to Awaiting finance; only finance approval increased approved spending."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Finance marked the approved $1,300 expense Reimbursed, while Submitted expenses offered no reimbursement action."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "The $1,300 Travel submission showed \u201cOver limit\u201d and its detail displayed the $1,000 category limit."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Submission, manager approval, finance approval, reimbursement and rejection histories showed actor, action and date."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "All four departments showed monthly budgets, spending and correct remainders; switching to November showed Engineering\u2019s $76 spent and $1,424 left."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Approving $1,300 raised Engineering spending to $1,540 against $1,500, showing \u2212$40 and \u201cOver budget.\u201d"
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Pending finance left spending unchanged, approval added $1,300, reimbursement preserved it, and rejection added nothing."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Selecting Rejected displayed exactly the three rejected expenses."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Selecting Sales displayed exactly five expenses, all belonging to Sales."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Searching \u201cMaya\u201d returned five matching expenses; \u201cAudit approval flight\u201d returned the single matching description."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Initial dashboard totals reconciled to $4,869 awaiting approval, $3,035 approved this month and $2,195 awaiting reimbursement."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "The category bar chart showed six categories totaling $3,035, with Travel increasing from $840 to $2,140 after approval."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Approval increased the monthly total to $4,335, reimbursement restored unpaid approvals to $2,195, and rejecting $320 reduced pending approvals to $4,549."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Initially counted eight identity choices, four departments, six category choices and 20 expenses."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent typography, restrained colors and clear charts feel professional, but small low-contrast text, misaligned ledger headings and excess empty space reduce polish.",
+ "worst": "Filtering or searching leaves the detail panel showing an expense excluded from the results, making it easy to review the wrong record.",
+ "of": 18,
+ "score": 18
+}

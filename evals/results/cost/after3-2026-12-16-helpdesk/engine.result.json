@@ -1,0 +1,91 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 13,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 12,
+   "stopped": 0,
+   "input": 155435,
+   "cached": 25984,
+   "output": 17897,
+   "dollars": 0.44,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6-astra": {
+   "calls": 3,
+   "stopped": 0,
+   "input": 46900,
+   "cached": 10752,
+   "output": 5078,
+   "dollars": 0.63,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "support_desk",
+  "title": "Relay Support",
+  "regions": 10,
+  "leaves": 8,
+  "screens": 3,
+  "workers": 1,
+  "agents": 14,
+  "builders": 10,
+  "built": 8,
+  "splits": 0,
+  "repairs": 2,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 17,
+   "refused": 0,
+   "problems_before": 0,
+   "verdicts": [
+    "The requested workflows are present and audited as working; clipped ticket controls and heavy panel shadows undermine polish, while the dashboard needs actionab"
+   ]
+  },
+  "needs": 30,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "improved": [
+   {
+    "region": "r_dashboard",
+    "what": "Use the empty lower area for actionable breached and unassigned ticket lists with customer, owner, response target, and links into conversations."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 41,
+  "controls_not_working": 0,
+  "plan_seconds": 94.0,
+  "build_seconds": 104.0,
+  "seconds": 273
+ },
+ "size": {
+  "files": 0,
+  "bytes": 104238,
+  "lines": 0,
+  "entities": 491
+ },
+ "seconds": 274.9,
+ "timed_out": false,
+ "peak_memory_mb": 579,
+ "mean_cpu_percent": 2,
+ "tokens": {
+  "calls": 15,
+  "input": 202335,
+  "cached": 36736,
+  "output": 22975
+ },
+ "dollars": 1.07,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "helpdesk"
+}

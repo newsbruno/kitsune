@@ -1,0 +1,95 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 12,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6-astra": {
+   "calls": 3,
+   "stopped": 0,
+   "input": 91726,
+   "cached": 25088,
+   "output": 4577,
+   "dollars": 0.92,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6.2-sol": {
+   "calls": 11,
+   "stopped": 0,
+   "input": 407797,
+   "cached": 178304,
+   "output": 18734,
+   "dollars": 0.66,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "support_desk",
+  "title": "Relay Support",
+  "regions": 7,
+  "leaves": 8,
+  "screens": 3,
+  "workers": 1,
+  "agents": 13,
+  "builders": 9,
+  "built": 8,
+  "splits": 1,
+  "repairs": 0,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 6,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "The requested workflows appear covered and controls pass audit; heavy panel shadows and an underdeveloped dashboard keep it from feeling finished."
+   ]
+  },
+  "needs": 28,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "improved": [
+   {
+    "region": "r_dashboard",
+    "what": "Use the empty lower area for an actionable queue of breached and unassigned tickets, and show the handoff assistant\u2019s live status, latest activity and failure state beside Refresh."
+   },
+   {
+    "region": "r_create",
+    "what": "Constrain the form to a comfortable reading width and size its enclosing surface to the content instead of leaving most of the screen as an empty card."
+   }
+  ],
+  "problems": 1,
+  "layout_problems": 0,
+  "controls": 43,
+  "controls_not_working": 0,
+  "plan_seconds": 80.0,
+  "build_seconds": 216.0,
+  "seconds": 356
+ },
+ "size": {
+  "files": 0,
+  "bytes": 99819,
+  "lines": 0,
+  "entities": 445
+ },
+ "seconds": 358.0,
+ "timed_out": false,
+ "peak_memory_mb": 980,
+ "mean_cpu_percent": 6,
+ "tokens": {
+  "calls": 14,
+  "input": 499523,
+  "cached": 203392,
+  "output": 23311
+ },
+ "dollars": 1.58,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "helpdesk"
+}

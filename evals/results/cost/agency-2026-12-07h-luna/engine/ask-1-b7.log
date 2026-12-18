@@ -1,0 +1,5 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a251fb-8254-70d2-b722-054d1b217b5a"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"[]"}}
+{"type":"turn.completed","usage":{"input_tokens":29253,"cached_input_tokens":18560,"cache_write_input_tokens":0,"output_tokens":5,"reasoning_output_tokens":0}}

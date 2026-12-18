@@ -1,0 +1,99 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 16,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 15,
+   "stopped": 0,
+   "input": 200177,
+   "cached": 22272,
+   "output": 22044,
+   "dollars": 0.58,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6-astra": {
+   "calls": 3,
+   "stopped": 0,
+   "input": 46173,
+   "cached": 10752,
+   "output": 6504,
+   "dollars": 0.69,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "expense_approval",
+  "title": "ExpenseFlow",
+  "regions": 11,
+  "leaves": 9,
+  "screens": 3,
+  "workers": 1,
+  "agents": 17,
+  "builders": 12,
+  "built": 9,
+  "splits": 0,
+  "repairs": 3,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 7,
+   "refused": 0,
+   "problems_before": 0,
+   "verdicts": [
+    "The audited workflows meet the checklist, but the ledger alignment, sparse detail panel and compressed analytics still fall short of commercial polish."
+   ]
+  },
+  "needs": 21,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 3,
+  "improved": [
+   {
+    "region": "r_ledger",
+    "what": "Make the columns share the available width with their headers, giving descriptions and department/category labels enough room instead of truncating them beside unused space."
+   },
+   {
+    "region": "r_detail",
+    "what": "Group the employee, department, category and expense date directly beneath the description; strengthen selected-record context and replace the isolated employee name at the bottom."
+   },
+   {
+    "region": "r_category_chart",
+    "what": "Use the panel height deliberately with readable, generously spaced category bars and a labelled dollar scale, rather than compressing the entire chart into its top quarter."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 27,
+  "controls_not_working": 0,
+  "plan_seconds": 115.0,
+  "build_seconds": 113.0,
+  "seconds": 295
+ },
+ "size": {
+  "files": 0,
+  "bytes": 94547,
+  "lines": 0,
+  "entities": 426
+ },
+ "seconds": 297.1,
+ "timed_out": false,
+ "peak_memory_mb": 587,
+ "mean_cpu_percent": 5,
+ "tokens": {
+  "calls": 18,
+  "input": 246350,
+  "cached": 33024,
+  "output": 28548
+ },
+ "dollars": 1.27,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "expenses"
+}

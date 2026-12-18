@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "The inventory list showed all six required fields for all twelve starting products."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Four starting products were marked Low, including tape exactly at its reorder point of 96."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Submitted Audit widget with SKU AUD-001, supplier, quantity, reorder point and cost; inventory increased to thirteen products."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Receiving 7 Audit widgets increased stock from 10 to 17."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Issuing 12 Audit widgets decreased stock from 17 to 5."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Issuing 6 with 5 available showed 'Only 5 available; requested 6.' and left stock unchanged."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "History recorded receipt +7, issue \u221212 and purchase-order receipt +8 with the correct product, dates and reasons."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Created PO-1044 for Atlas Packaging with 8 Audit widgets."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "PO-1044 progressed from Draft to Sent to Received using its action button."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Receiving PO-1044 increased Audit widget stock from 5 to 13."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Reopening received orders showed Stock posted with no receive action; Audit widget stock remained 13."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Opened all four suppliers and saw contact names, phones, emails, addresses and their supplied products."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Searching 'carton' returned two products, and 'GLV-NM100' returned only the gloves."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Low only reduced the starting inventory to the four qualifying products; switching it off restored twelve."
+  },
+  {
+   "n": 15,
+   "works": "no",
+   "evidence": "Starting quantities multiplied by displayed unit costs total $3,127, but the dashboard showed $3,028."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Starting dashboard counts correctly showed four low products and two open orders among three orders."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Changes moved low products 4\u21925\u21924, open orders 2\u21923\u21922, and value $3,028\u2192$3,043\u2192$3,067 with correct incremental amounts."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Before changes, I saw twelve products, four suppliers, three purchase orders and six recent movements."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent navigation and restrained colors look professional, but cramped inventory columns, truncated labels, heavy shadows and excessive blank space limit polish.",
+ "worst": "The stock value cannot be reconciled with the displayed unit costs, making routine inventory valuation difficult to trust.",
+ "of": 18,
+ "score": 17
+}

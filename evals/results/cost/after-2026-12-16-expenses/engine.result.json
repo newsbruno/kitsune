@@ -1,0 +1,95 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 13,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 13,
+   "stopped": 0,
+   "input": 171840,
+   "cached": 25984,
+   "output": 19412,
+   "dollars": 0.49,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6-astra": {
+   "calls": 2,
+   "stopped": 0,
+   "input": 29302,
+   "cached": 2560,
+   "output": 6212,
+   "dollars": 0.58,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "expense_approval",
+  "title": "ExpenseFlow",
+  "regions": 10,
+  "leaves": 8,
+  "screens": 3,
+  "workers": 1,
+  "agents": 14,
+  "builders": 10,
+  "built": 8,
+  "splits": 0,
+  "repairs": 2,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 10,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "Core workflows appear present, but broken dashboard navigation and the overlapping search field prevent a finished-product experience."
+   ]
+  },
+  "needs": 21,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "improved": [
+   {
+    "region": "r_detail",
+    "what": "Explain who can take the next action when approval controls are unavailable, including a clear finance-review handoff."
+   },
+   {
+    "region": "r_submission",
+    "what": "Use a compact, content-sized form with a live category-limit warning rather than a mostly empty full-height panel."
+   }
+  ],
+  "problems": 1,
+  "layout_problems": 0,
+  "controls": 32,
+  "controls_not_working": 1,
+  "plan_seconds": 118.0,
+  "build_seconds": 117.0,
+  "seconds": 281
+ },
+ "size": {
+  "files": 0,
+  "bytes": 87611,
+  "lines": 0,
+  "entities": 397
+ },
+ "seconds": 282.4,
+ "timed_out": false,
+ "peak_memory_mb": 578,
+ "mean_cpu_percent": 2,
+ "tokens": {
+  "calls": 15,
+  "input": 201142,
+  "cached": 28544,
+  "output": 25624
+ },
+ "dollars": 1.07,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "expenses"
+}

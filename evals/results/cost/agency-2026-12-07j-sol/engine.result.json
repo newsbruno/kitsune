@@ -1,0 +1,98 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 17,
+  "advise": 1
+ },
+ "stopped_calls": 1,
+ "stopped_dollars_estimate": 0.05,
+ "by_model": {
+  "gpt-6-astra": {
+   "calls": 6,
+   "stopped": 0,
+   "input": 205359,
+   "cached": 91904,
+   "output": 7365,
+   "dollars": 1.59,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6.2-sol": {
+   "calls": 12,
+   "stopped": 1,
+   "input": 440001,
+   "cached": 175104,
+   "output": 28316,
+   "dollars": 0.83,
+   "stopped_dollars_estimate": 0.05
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "system_small",
+  "title": "Agency Desk",
+  "regions": 13,
+  "leaves": 9,
+  "screens": 4,
+  "workers": 1,
+  "agents": 18,
+  "builders": 12,
+  "built": 9,
+  "splits": 0,
+  "repairs": 2,
+  "stalls": 1,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 3,
+   "operations": 13,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "The core workflows appear present, but Billing navigation is unreachable and the clipped, mismatched sidebar undermines an otherwise coherent interface.",
+    "The core workflows appear present, but Billing navigation fails its audit and the overview and client account screens lack useful operational depth.",
+    "The core workflows appear present and the screens are clean, but Billing navigation needs repair and the overview lacks actionable detail."
+   ]
+  },
+  "needs": 36,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "improved": [
+   {
+    "region": "r_overview",
+    "what": "Use the empty lower area for actionable overdue tasks and unpaid invoices, with owners, amounts, dates and links to their records."
+   },
+   {
+    "region": "r_client_detail",
+    "what": "Add a compact account summary showing outstanding invoices, unbilled time and project budget usage so the client workspace supports daily decisions."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 66,
+  "controls_not_working": 0,
+  "plan_seconds": 100.0,
+  "build_seconds": 155.0,
+  "seconds": 422
+ },
+ "size": {
+  "files": 0,
+  "bytes": 142319,
+  "lines": 0,
+  "entities": 642
+ },
+ "seconds": 423.0,
+ "timed_out": false,
+ "peak_memory_mb": 2067,
+ "mean_cpu_percent": 13,
+ "tokens": {
+  "calls": 18,
+  "input": 645360,
+  "cached": 267008,
+  "output": 35681
+ },
+ "dollars": 2.42,
+ "brief": "agency"
+}

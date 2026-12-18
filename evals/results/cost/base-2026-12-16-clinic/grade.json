@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "The week grid placed appointments under their days and times, including my new Thursday 14:00 booking."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Next showed Dec 21\u201327 with two appointments; Previous restored Dec 14\u201320 with 18."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Applying Dr Maya Patel reduced the original week from 18 appointments to six."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "I saved Amelia with Maya for an initial assessment today at 13:00, and it appeared in Today."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Service selection supplied durations and prices, including 60 minutes/\u00a3110 and 30 minutes/\u00a365; the saved assessment occupied one hour."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "A 09:30 Maya booking was refused because she already had Freya at 09:00."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "I booked Sofia at 09:00 while Maya and James already had appointments then."
+  },
+  {
+   "n": 8,
+   "works": "partly",
+   "evidence": "All five statuses saved, but reopening showed stale selections and changing back to Booked also changed practitioner, service and time."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "After cancelling Maya\u2019s 13:00 appointment, another booking at the same time succeeded."
+  },
+  {
+   "n": 10,
+   "works": "partly",
+   "evidence": "Moving my booking from 13:00 to 12:00 worked, but other reopened bookings displayed stale details that could overwrite unrelated fields."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "The directory showed names, phones and last visits; name and phone searches returned the matching patient."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Taylor Test saved with a phone number, increased patients from 12 to 13 and appeared in search."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Amelia\u2019s page listed her Dec 14 completed visit and upcoming bookings, including newly created appointments."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "I added a dated note to Amelia and confirmed it remained after closing and reopening her page."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "I added an earlier-time request, booked Thursday at 14:00 from it, and saw the queue empty and appointment appear."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Initial Today showed six appointments, one arrived and \u00a3425, correctly totaling \u00a3110+\u00a385+\u00a365+\u00a3100+\u00a365."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "A \u00a3110 booking raised income to \u00a3535; Arrived raised its count to two, and No-show removed \u00a3110."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Initially I found three practitioners, five services, 12 patients and 20 appointments across this week and next."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent typography and restrained colors look tidy, but tiny initial-only calendar blocks, faint labels and wasted space limit commercial polish.",
+ "worst": "Reopening appointments retains stale form values, so a simple status change can silently overwrite the practitioner, service and time.",
+ "of": 18,
+ "score": 17.0
+}

@@ -1,0 +1,69 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 29,
+  "advise": 1
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "system_small",
+  "title": "Agency Desk",
+  "regions": 9,
+  "leaves": 10,
+  "screens": 4,
+  "workers": 1,
+  "agents": 30,
+  "builders": 25,
+  "built": 10,
+  "splits": 2,
+  "repairs": 4,
+  "stalls": 9,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 2,
+   "operations": 16,
+   "refused": 0,
+   "problems_before": 2,
+   "verdicts": [
+    "Core workflows are implemented; fixes address invoice navigation, the clipped composer, and client status selection.",
+    "All checklist capabilities are present; resize the task/time composer to eliminate clipping while preserving the scrolling activity list."
+   ]
+  },
+  "needs": 39,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "filled": [
+   "r_invoice_list",
+   "r_client_detail"
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 60,
+  "controls_not_working": 0,
+  "plan_seconds": 96.0,
+  "build_seconds": 163.0,
+  "seconds": 444
+ },
+ "size": {
+  "files": 0,
+  "bytes": 168788,
+  "lines": 0,
+  "entities": 683
+ },
+ "seconds": 446.7,
+ "timed_out": false,
+ "peak_memory_mb": 3114,
+ "mean_cpu_percent": 12,
+ "tokens": {
+  "calls": 22,
+  "input": 1279730,
+  "cached": 938752,
+  "output": 38123
+ },
+ "dollars": 6.25,
+ "brief": "agency"
+}

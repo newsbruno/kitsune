@@ -1,0 +1,15 @@
+1 contact list shows name, company, email, stage, deal value, last contact date
+2 about ten realistic contacts
+3 search filters the list as I type
+4 pipeline with four stages: Lead, Qualified, Proposal, Won
+5 each stage shows its count and total value
+6 a deal can be moved to the next stage
+7 clicking a contact shows its details
+8 the contact's notes are shown
+9 a note can be added
+10 a form adds a new contact
+11 the new contact appears in the list and the pipeline
+12 headline: open pipeline value, follows the data
+13 headline: deals won this month, follows the data
+14 headline: contacts with no contact in 30 days, follows the data
+15 changes are still there after closing and reopening

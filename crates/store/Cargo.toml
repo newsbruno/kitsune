@@ -1,0 +1,23 @@
+[package]
+name = "medium-store"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "SQLite persistence for a Computational Medium world: operation log, snapshots, history."
+
+[dependencies]
+medium-kernel = { path = "../kernel" }
+serde_json.workspace = true
+rusqlite = { version = "0.43.0", features = ["bundled"] }
+libc = "0.2"
+csv = "1.4"
+calamine = { version = "0.38.0", default-features = false }
+zip = { version = "9.8.1", default-features = false }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.5.3"
+objc2-foundation = { version = "0.2.2", features = ["NSString","NSURL"] }
+
+[dev-dependencies]
+medium-render = { path = "../render" }

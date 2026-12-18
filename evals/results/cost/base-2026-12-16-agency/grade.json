@@ -1,0 +1,159 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "The five original clients showed names, contact emails and statuses."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Added QA Client with qa@example.com and saw it listed as Active."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Changed Northline Coffee to Paused, Past and back to Active; its list status followed."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "The project list showed client, name, budget, deadline and status for all eight original projects."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Created QA Project for QA Client with a $100 budget and December 16 deadline."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Marked QA Project done and saw Done in both project and client views."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Northline showed its two projects, while QA Client showed only QA Project."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "The Tasks view displayed project, title, owner, due date and completion boxes."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Saved QA Task for Alex Morgan due December 16 and saw it in the task list."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Ticked QA Task and its box changed to checked, including after reopening."
+  },
+  {
+   "n": 11,
+   "works": "partly",
+   "evidence": "Selecting Priya left all tasks visible until an additional press on the Owner control applied the filter."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "The owner selector contained Alex Morgan, Priya Shah, Jamie Chen and Sofia Reyes."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Logged two hours for Alex on December 16 with the note QA time note."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Project rows showed logged hours, and QA Project updated from zero to two hours."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Two hours at Alex\u2019s $100 hourly rate correctly showed $200 against the $100 budget."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "QA Project displayed Over budget by $100 and appeared among dashboard budget risks."
+  },
+  {
+   "n": 17,
+   "works": "partly",
+   "evidence": "Created a $200 invoice from QA Client\u2019s hours, but its detail incorrectly showed zero linked entries."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "The time entry became Billed and another invoice attempt showed no unbilled hours."
+  },
+  {
+   "n": 19,
+   "works": "yes",
+   "evidence": "Moved the new $200 invoice from Draft to Sent to Paid."
+  },
+  {
+   "n": 20,
+   "works": "yes",
+   "evidence": "Monthly invoiced revenue was $2,100 and correctly rose to $2,300 after sending the $200 invoice."
+  },
+  {
+   "n": 21,
+   "works": "yes",
+   "evidence": "Unpaid invoices rose from $900 to $1,100 on sending and returned to $900 on payment."
+  },
+  {
+   "n": 22,
+   "works": "yes",
+   "evidence": "Active projects rose from four to five when QA Project became Active and returned to four when done."
+  },
+  {
+   "n": 23,
+   "works": "yes",
+   "evidence": "Nine unfinished tasks fell within December 14\u201320; adding and completing QA Task changed the count to ten and back."
+  },
+  {
+   "n": 24,
+   "works": "yes",
+   "evidence": "Deadlines showed December 15, 17 and 18, correctly inserting QA Project\u2019s December 16 deadline while active."
+  },
+  {
+   "n": 25,
+   "works": "yes",
+   "evidence": "Three unfinished tasks dated December 14\u201315 were marked Overdue in the dashboard and task list."
+  },
+  {
+   "n": 26,
+   "works": "yes",
+   "evidence": "Portfolio launch, due December 15, was marked Overdue on December 16."
+  },
+  {
+   "n": 27,
+   "works": "yes",
+   "evidence": "Searching QA found the new client, project and task, and each result opened its corresponding view."
+  },
+  {
+   "n": 28,
+   "works": "yes",
+   "evidence": "Dashboard revenue, unpaid amounts, active projects, weekly tasks and budget risks followed the tested changes."
+  },
+  {
+   "n": 29,
+   "works": "yes",
+   "evidence": "Created records, completion states and billed time persisted across separate app commands and navigation."
+  },
+  {
+   "n": 30,
+   "works": "yes",
+   "evidence": "Observed five original clients, eight original projects, twenty original tasks, existing time entries and three original invoices."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent typography and restrained colors look tidy, but tiny secondary text, heavy shadows and excessive empty space reduce commercial polish.",
+ "worst": "New invoices consume billable hours but show no linked time entries, making billing details impossible to verify.",
+ "of": 30,
+ "score": 29.0
+}

@@ -1,0 +1,15 @@
+Write a test set of short instructions that a person types to change ONE selected part of a user interface (a button, a title, a card, an image). Do not run commands or read files; just answer with the data.
+
+Each line: LABEL<TAB>AMOUNT<TAB>COLOUR<TAB>SENTENCE
+
+LABEL is one of:
+move_left move_right move_up move_down wider narrower taller shorter bigger smaller colour text bolder lighter rounder sharper fainter solider pad_more pad_less gap_more gap_less align_left align_center align_right hide delete other
+
+Meaning: wider/narrower = width; taller/shorter = height; bigger/smaller = overall size or font size; colour = change its colour; text = change the words it shows (put the new words in double quotes); bolder/lighter = font weight; rounder/sharper = corner radius; fainter/solider = more or less transparent; pad_more/pad_less = inner padding; gap_more/gap_less = space between the things inside it; align_* = text alignment; hide = make it not show; delete = remove this part; other = anything else: behaviour (what happens on click), data, adding new parts, AI features, questions, anything that is not one of the simple edits above.
+
+AMOUNT is none, little or lot: whether the sentence asks for a small change ("a bit", "slightly"), a large one ("much", "a lot"), or does not say. Sentences with an explicit number ("by 20", "to 200 px", "50%") are welcome; use none for those.
+COLOUR is none except for label colour, where it is one of: coral (any red), good (any green), blue, accent (orange), warn (yellow or amber), ink3 (grey), white, black.
+
+Write 14 sentences for each of the 27 simple labels and 70 for other. Half in English, half in Brazilian Portuguese. Write them the way real people type into a small box: many terse ("wider", "mais pra esquerda"), some polite, some indirect ("this feels cramped", "não dá pra ler, tá pequeno"), some with typos or missing accents, different verbs and word orders. For other, include some that look close to a simple edit but are not (for example deleting records from a list, hiding something only when a condition holds, colouring by status).
+
+Output only the lines, no header, no commentary, no code fence.

@@ -1,0 +1,97 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 16,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 14,
+   "stopped": 0,
+   "input": 203772,
+   "cached": 38815,
+   "output": 19526,
+   "dollars": 0.53,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6-astra": {
+   "calls": 4,
+   "stopped": 0,
+   "input": 63196,
+   "cached": 10752,
+   "output": 5995,
+   "dollars": 0.83,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "expense_approval",
+  "title": "Expense Desk",
+  "regions": 10,
+  "leaves": 8,
+  "screens": 3,
+  "workers": 1,
+  "agents": 17,
+  "builders": 12,
+  "built": 8,
+  "splits": 0,
+  "repairs": 4,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 0,
+   "refused": 1,
+   "problems_before": 0,
+   "verdicts": [
+    "The core workflow is present, but the malformed ledger header and incomplete decision history prevent a finished-product verdict."
+   ]
+  },
+  "needs": 21,
+  "needs_missing": [],
+  "needs_added": [
+   9
+  ],
+  "finishers": 3,
+  "improved": [
+   {
+    "region": "r_detail",
+    "what": "Repair the decision timeline: show each decision\u2019s reviewer, action, timestamp and retained rejection reason instead of \u201cUnknown reviewer \u00b7\u201d."
+   },
+   {
+    "region": "r_ledger",
+    "what": "Make the ledger columns share the available width, align headers with their cells, and clearly highlight the selected expense."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 30,
+  "controls_not_working": 0,
+  "plan_seconds": 99.0,
+  "build_seconds": 115.0,
+  "seconds": 282
+ },
+ "size": {
+  "files": 0,
+  "bytes": 89035,
+  "lines": 0,
+  "entities": 401
+ },
+ "seconds": 283.1,
+ "timed_out": false,
+ "peak_memory_mb": 581,
+ "mean_cpu_percent": 3,
+ "tokens": {
+  "calls": 18,
+  "input": 266968,
+  "cached": 49567,
+  "output": 25521
+ },
+ "dollars": 1.36,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "expenses"
+}

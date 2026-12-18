@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "The contact list displayed all six requested fields for every contact."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Initially saw 10 realistic contacts with distinct companies, emails, values, and dates."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Typing a name, company, or email immediately filtered to the matching contact."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Opened Pipeline and saw Lead, Qualified, Proposal, and Won."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "After changes, stage counts and totals correctly showed 3/$22,000, 3/$44,000, 1/$16,000, and 4/$86,000."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Pressed Maya\u2019s Next stage button and her $18,000 deal moved from Proposal to Won."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Clicked Grace in the list and pipeline; both opened her matching details."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Maya\u2019s existing dated proposal note appeared in her details."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Added a note to Grace and saw its text, December 16 date, and note count of 1."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Submitted Priya Shah\u2019s completed form and the contact count increased to 11."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Priya appeared in Contacts and as a $7,500 Lead in Pipeline."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Open value correctly changed from $92,500 to $74,500 after Maya\u2019s win, then $82,000 after adding Priya."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Moving Maya to Won increased December\u2019s headline count from 2 to 3."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Adding Priya with November 1 last contact correctly increased overdue contacts from 3 to 4."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Subsequent command launches retained Priya, Maya\u2019s Won stage, Grace\u2019s note, and updated totals."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent typography and muted colors feel cohesive, but cramped rows, awkward email wrapping, heavy shadows, and excessive empty space reduce polish.",
+ "worst": "There is no visible way to update an existing contact\u2019s last-contact date, so recording a call in a note leaves that contact flagged as overdue.",
+ "of": 15,
+ "score": 15
+}

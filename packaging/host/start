@@ -1,0 +1,12 @@
+#!/bin/sh
+# What the container runs. Each app file in /app is opened once, the first time it is seen; after that the
+# app and its records live in /data and the file is not read again.
+set -e
+for f in /app/*.medium.json; do
+  [ -f "$f" ] || continue
+  mark="/data/.opened-$(basename "$f")"
+  if [ ! -f "$mark" ]; then
+    medium open "$f" && touch "$mark"
+  fi
+done
+exec medium start "$KITSUNE_OWNER" --lan --port "$PORT"

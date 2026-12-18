@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "List rows show subject, customer, priority, status and assignee, but no age or due time."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Created a High-priority ticket for Priya with subject and description; the list increased from 15 to 16."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "The selector offered four agents, and saving Casey Brooks updated the ticket row."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Changed an existing ticket from Open to Waiting to Solved and back to Open; each saved correctly."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Changed the created ticket from High to Low, Normal and Urgent; the list reflected each saved priority."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Opened the API ticket and saw attributed messages ordered at 06:00, 06:15, 06:25 and 06:45."
+  },
+  {
+   "n": 7,
+   "works": "no",
+   "evidence": "Typing public replies failed on both new and existing tickets with a missing-value error; Send added nothing."
+  },
+  {
+   "n": 8,
+   "works": "partly",
+   "evidence": "Existing notes are labeled INTERNAL NOTE and note mode says team-only, but typing a new note failed."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Saved all four priorities and verified response targets of 4, 8, 24 and 72 hours from creation."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Four initial tickets displayed Breached, and the API ticket showed its 10:00 target as two hours overdue."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Solving the overdue API ticket removed its breach marker and reduced dashboard breaches from four to three."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Selecting Waiting returned exactly the four Waiting tickets; the Open workload filter also returned matching tickets."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Filtering by Jordan Lee returned exactly his three tickets."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Searching QA response returned one matching subject, while Priya returned her three tickets."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Priya's ticket showed her Enterprise plan and other tickets, including the newly created ticket."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Initial dashboard totals of nine Open, four breached and three unassigned matched the ticket list."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Agent Open counts matched the list: Alex one, Sam two, Jordan one and Casey two."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Creation changed totals to 10/4/4, assignment to 10/4/3, and solving an overdue ticket to 9/3/3."
+  },
+  {
+   "n": 19,
+   "works": "yes",
+   "evidence": "Started with 15 tickets, eight named customers in the customer selector and four agents."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent typography and restrained colors look professional, but heavy shadows, cramped truncated rows and excessive empty space reduce polish.",
+ "worst": "Reply and internal-note text entry fails, blocking everyday customer support.",
+ "of": 19,
+ "score": 17.0
+}

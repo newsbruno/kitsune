@@ -1,0 +1,448 @@
+move_left	none	none	move left
+move_left	little	none	a bit to the left please
+move_left	lot	none	move this much further left
+move_left	little	none	tiny nudge left
+move_left	none	none	shift it left by 20 px
+move_left	none	none	this belongs further left
+move_left	none	none	mov it left pls
+move_left	none	none	mais pra esquerda
+move_left	little	none	puxa um pouquinho pra esquerda
+move_left	lot	none	move bem mais pra esquerda
+move_left	none	none	desloca 12 px pra esquerda
+move_left	none	none	pode levar isso pra esquerda
+move_left	little	none	só um tiquinho pra esquerda
+move_left	none	none	joga pra esqurda
+move_right	none	none	move right
+move_right	little	none	slightly to the right
+move_right	lot	none	push it a lot further right
+move_right	none	none	shift this right by 16 px
+move_right	none	none	could you move the button right
+move_right	little	none	nudge right a touch
+move_right	none	none	this should sit further right
+move_right	none	none	mais pra direita
+move_right	little	none	um pouco mais à direita por favor
+move_right	lot	none	leva muito mais pra direita
+move_right	none	none	move 30 px pra direita
+move_right	none	none	puxa esse titulo pra direita
+move_right	little	none	dá uma mexidinha pra direita
+move_right	none	none	direita pfv
+move_up	none	none	move up
+move_up	little	none	a little higher
+move_up	lot	none	move this much higher
+move_up	none	none	raise it by 24 px
+move_up	none	none	this needs to sit higher
+move_up	little	none	nudge the image up a bit
+move_up	none	none	up pls
+move_up	none	none	sobe isso
+move_up	little	none	um pouquinho mais pra cima
+move_up	lot	none	coloca bem mais pra cima
+move_up	none	none	sobe 10 px
+move_up	none	none	esse botão devia ficar mais acima
+move_up	little	none	dá uma subidinha
+move_up	none	none	mais pra cima pfv
+move_down	none	none	move down
+move_down	little	none	lower it slightly
+move_down	lot	none	put this much further down
+move_down	none	none	move down by 18 px
+move_down	none	none	the card should sit lower
+move_down	little	none	down a tiny bit please
+move_down	none	none	mov this down
+move_down	none	none	desce
+move_down	little	none	abaixa um pouco
+move_down	lot	none	leva bem mais pra baixo
+move_down	none	none	desce 25 px
+move_down	none	none	queria esse título mais abaixo
+move_down	little	none	só uma descidinha por favor
+move_down	none	none	mais pra baxo
+wider	none	none	wider
+wider	little	none	make it a bit wider
+wider	lot	none	this needs to be much wider
+wider	none	none	increase the width to 320 px
+wider	none	none	the card feels too narrow
+wider	little	none	stretch it sideways a little
+wider	none	none	widen this pls
+wider	none	none	mais largo
+wider	little	none	alarga um pouquinho
+wider	lot	none	deixa muito mais largo
+wider	none	none	aumenta a largura em 40 px
+wider	none	none	tá estreito, abre mais pros lados
+wider	little	none	podia ser um pouco mais largo
+wider	none	none	aumnta a largura
+narrower	none	none	narrower
+narrower	little	none	make this slightly narrower
+narrower	lot	none	reduce the width a lot
+narrower	none	none	shrink the width to 180 px
+narrower	none	none	this takes up too much horizontal space
+narrower	little	none	bring the sides in a little
+narrower	none	none	less wide pls
+narrower	none	none	mais estreito
+narrower	little	none	reduz um pouco a largura
+narrower	lot	none	deixa bem mais estreito
+narrower	none	none	diminui a largura em 20 px
+narrower	none	none	esse botão tá largo demais
+narrower	little	none	fecha um tiquinho dos lados
+narrower	none	none	menos largura pfv
+taller	none	none	taller
+taller	little	none	make it a little taller
+taller	lot	none	increase the height a lot
+taller	none	none	raise the height to 240 px
+taller	none	none	this card needs more height
+taller	little	none	stretch it vertically a bit
+taller	none	none	more height plz
+taller	none	none	mais alto
+taller	little	none	aumenta um pouco a altura
+taller	lot	none	deixa muito mais alto
+taller	none	none	aumenta a altura em 50 px
+taller	none	none	esse card tá baixo, falta altura
+taller	little	none	estica um pouquinho na vertical
+taller	none	none	mais altura pfv
+shorter	none	none	shorter
+shorter	little	none	make this a bit shorter
+shorter	lot	none	reduce the height a lot
+shorter	none	none	decrease its height to 80 px
+shorter	none	none	the card is too tall
+shorter	little	none	trim the height slightly
+shorter	none	none	less height please
+shorter	none	none	menos altura
+shorter	little	none	deixa um pouco mais baixo
+shorter	lot	none	reduz bastante a altura
+shorter	none	none	diminui a altura em 15 px
+shorter	none	none	esse botão tá alto demais
+shorter	little	none	encurta só um tiquinho na vertical
+shorter	none	none	abaixa a altura disso
+bigger	none	none	bigger
+bigger	little	none	make it slightly bigger
+bigger	lot	none	make the whole thing much bigger
+bigger	none	none	increase the font size to 24 px
+bigger	none	none	I can't read this, it's too small
+bigger	little	none	scale the image up a bit
+bigger	none	none	biger pls
+bigger	none	none	maior
+bigger	little	none	aumenta um pouquinho
+bigger	lot	none	deixa bem maior
+bigger	none	none	aumenta o tamanho em 50%
+bigger	none	none	não dá pra ler, tá pequeno
+bigger	little	none	a fonte podia ser um pouco maior
+bigger	none	none	aumnta esse botão
+smaller	none	none	smaller
+smaller	little	none	shrink it a little
+smaller	lot	none	make this much smaller
+smaller	none	none	reduce the font size to 12 px
+smaller	none	none	this image is too big
+smaller	little	none	scale the whole card down slightly
+smaller	none	none	smaler please
+smaller	none	none	menor
+smaller	little	none	diminui um pouquinho
+smaller	lot	none	deixa muito menor
+smaller	none	none	reduz o tamanho em 30%
+smaller	none	none	esse título tá grande demais
+smaller	little	none	encolhe só um pouco
+smaller	none	none	diminue isso pfv
+colour	none	coral	make it red
+colour	none	blue	blue please
+colour	lot	good	use a much greener shade
+colour	none	accent	turn this orange
+colour	none	warn	yellow would work better
+colour	little	ink3	make it slightly greyer
+colour	none	white	set the colour to white
+colour	none	black	deixa preto
+colour	none	blue	azul pfv
+colour	none	coral	coloca um vermelho coral
+colour	none	good	muda pra verde
+colour	none	accent	queria isso laranja
+colour	none	warn	pinta de âmbar
+colour	none	ink3	bota cinza nisso
+text	none	none	change it to "Continue"
+text	none	none	say "Get started"
+text	none	none	replace the title with "Your projects"
+text	none	none	can the label read "Save changes"
+text	none	none	use "Try again" here
+text	none	none	this should say "Welcome back"
+text	none	none	chage the words to "View details"
+text	none	none	troca pra "Continuar"
+text	none	none	escreve "Começar agora"
+text	none	none	muda o título para "Meus projetos"
+text	none	none	coloca "Salvar alterações" por favor
+text	none	none	queria o texto "Tentar novamente"
+text	none	none	aqui devia estar escrito "Bem-vindo"
+text	none	none	troca o txt pra "Ver detalhes"
+bolder	none	none	bolder
+bolder	little	none	make the font a little heavier
+bolder	lot	none	make this text much bolder
+bolder	none	none	increase the font weight to 700
+bolder	none	none	the lettering looks too thin
+bolder	little	none	add a touch more font weight
+bolder	none	none	bold this title please
+bolder	none	none	mais negrito
+bolder	little	none	engrossa um pouquinho a fonte
+bolder	lot	none	deixa as letras bem mais grossas
+bolder	none	none	aumenta o peso da fonte pra 800
+bolder	none	none	essa letra tá fina demais
+bolder	little	none	um pouco mais de peso no texto
+bolder	none	none	bota em negrito pfv
+lighter	none	none	lighter font weight
+lighter	little	none	make the lettering slightly thinner
+lighter	lot	none	reduce the font weight a lot
+lighter	none	none	lower the font weight to 300
+lighter	none	none	this text looks too heavy
+lighter	little	none	a little less bold please
+lighter	none	none	unbold this
+lighter	none	none	fonte mais fina
+lighter	little	none	tira um pouco do peso da letra
+lighter	lot	none	deixa o texto muito menos negrito
+lighter	none	none	reduz o peso da fonte pra 400
+lighter	none	none	essas letras estão grossas demais
+lighter	little	none	afina só um tiquinho a fonte
+lighter	none	none	tira o negrito pfv
+rounder	none	none	rounder corners
+rounder	little	none	round the edges a little
+rounder	lot	none	make the corners much rounder
+rounder	none	none	increase the corner radius to 24 px
+rounder	none	none	this button feels too boxy
+rounder	little	none	soften the corners slightly
+rounder	none	none	make it pill shaped
+rounder	none	none	cantos mais redondos
+rounder	little	none	arredonda um pouquinho
+rounder	lot	none	deixa os cantos bem mais arredondados
+rounder	none	none	aumenta o raio dos cantos pra 16 px
+rounder	none	none	esse card tá muito quadrado
+rounder	little	none	suaviza só um pouco os cantos
+rounder	none	none	arrendonda esse botão
+sharper	none	none	sharper corners
+sharper	little	none	make the corners a bit less rounded
+sharper	lot	none	reduce the corner radius a lot
+sharper	none	none	set the corner radius to 0 px
+sharper	none	none	this card looks too rounded
+sharper	little	none	square the corners off slightly
+sharper	none	none	remove the rounded corners
+sharper	none	none	cantos mais retos
+sharper	little	none	deixa um pouco menos arredondado
+sharper	lot	none	reduz bastante o raio dos cantos
+sharper	none	none	diminui o raio pra 4 px
+sharper	none	none	esse botão tá redondo demais
+sharper	little	none	endireita um tiquinho os cantos
+sharper	none	none	tira o arredondamento
+fainter	none	none	more transparent
+fainter	little	none	make it slightly see-through
+fainter	lot	none	make this much more transparent
+fainter	none	none	lower the opacity to 40%
+fainter	none	none	this overlay is too opaque
+fainter	little	none	reduce the opacity a little
+fainter	none	none	let more of the background show through
+fainter	none	none	mais transparente
+fainter	little	none	deixa um pouco mais transparente
+fainter	lot	none	diminui bastante a opacidade
+fainter	none	none	reduz a opacidade pra 30%
+fainter	none	none	esse fundo tá opaco demais
+fainter	little	none	deixa só um tiquinho mais translúcido
+fainter	none	none	mais trasparente pfv
+solider	none	none	less transparent
+solider	little	none	make it a little more opaque
+solider	lot	none	make this much less see-through
+solider	none	none	increase the opacity to 100%
+solider	none	none	too much background is showing through this
+solider	little	none	raise the opacity slightly
+solider	none	none	make it fully opaque
+solider	none	none	menos transparente
+solider	little	none	aumenta um pouquinho a opacidade
+solider	lot	none	deixa muito mais opaco
+solider	none	none	sobe a opacidade pra 90%
+solider	none	none	tá transparente demais
+solider	little	none	um pouco menos translúcido por favor
+solider	none	none	tira a transparência
+pad_more	none	none	more padding
+pad_more	little	none	add a little inner padding
+pad_more	lot	none	increase the padding a lot
+pad_more	none	none	increase the inner padding to 24 px
+pad_more	none	none	the text is cramped against the edges
+pad_more	little	none	give the contents a bit more room from the border
+pad_more	none	none	more space inside the button please
+pad_more	none	none	mais espaço interno
+pad_more	little	none	aumenta um pouquinho o padding
+pad_more	lot	none	coloca bem mais espaço entre o conteúdo e a borda
+pad_more	none	none	aumenta o padding interno pra 20 px
+pad_more	none	none	o texto tá colado nas bordas
+pad_more	little	none	dá uma folguinha por dentro
+pad_more	none	none	mais espaco dentro desse botão
+pad_less	none	none	less padding
+pad_less	little	none	reduce the inner padding slightly
+pad_less	lot	none	cut the padding down a lot
+pad_less	none	none	reduce the padding to 8 px
+pad_less	none	none	there's too much empty space around the text inside
+pad_less	little	none	bring the content a bit closer to the edges
+pad_less	none	none	remove the inner padding
+pad_less	none	none	menos espaço interno
+pad_less	little	none	tira um pouco do padding
+pad_less	lot	none	reduz bastante o espaço entre o conteúdo e a borda
+pad_less	none	none	diminui o padding pra 6 px
+pad_less	none	none	tem espaço sobrando entre o texto e as bordas
+pad_less	little	none	aperta um pouquinho o espaço interno
+pad_less	none	none	menos padding pfv
+gap_more	none	none	more space between the items inside
+gap_more	little	none	spread this card's contents apart a little
+gap_more	lot	none	increase the gaps inside this group a lot
+gap_more	none	none	increase the gap between its items to 20 px
+gap_more	none	none	the icon and text inside this button are cramped together
+gap_more	little	none	a slightly bigger gap between the title and subtitle inside
+gap_more	none	none	space out the things in this card
+gap_more	none	none	mais espaço entre os itens daqui
+gap_more	little	none	separa um pouquinho os elementos dentro do card
+gap_more	lot	none	aumenta bastante o espaço entre os itens internos
+gap_more	none	none	aumenta o gap entre os elementos pra 16 px
+gap_more	none	none	o ícone tá grudado no texto desse botão
+gap_more	little	none	um pouco mais de distância entre os textos dentro
+gap_more	none	none	afasta os itens desse grupo entre si
+gap_less	none	none	less space between the items inside
+gap_less	little	none	bring this card's contents a bit closer together
+gap_less	lot	none	reduce the gaps inside this group a lot
+gap_less	none	none	decrease the gap between its items to 4 px
+gap_less	none	none	the icon and label in this button are too far apart
+gap_less	little	none	a slightly smaller gap between the title and subtitle inside
+gap_less	none	none	close up the spaces between this card's contents
+gap_less	none	none	menos espaço entre os itens daqui
+gap_less	little	none	aproxima um pouquinho os elementos dentro do card
+gap_less	lot	none	reduz bastante os espaços entre os itens internos
+gap_less	none	none	diminui o gap entre os elementos pra 6 px
+gap_less	none	none	o ícone ficou longe do texto dentro desse botão
+gap_less	little	none	um pouco menos de distância entre os textos daqui
+gap_less	none	none	junta mais os itens desse grupo
+align_left	none	none	align the text left
+align_left	none	none	left-align this title
+align_left	none	none	text flush left please
+align_left	none	none	the writing should line up on the left
+align_left	none	none	could you left-align the label
+align_left	none	none	use left alignment for the text
+align_left	none	none	algin text left
+align_left	none	none	alinha o texto à esquerda
+align_left	none	none	título alinhado na esquerda
+align_left	none	none	texto rente à esquerda por favor
+align_left	none	none	queria as linhas alinhadas pela esquerda
+align_left	none	none	põe o rótulo com alinhamento à esquerda
+align_left	none	none	alinhamento do texto pra esquerda
+align_left	none	none	alinha esse txt na esq
+align_center	none	none	center the text
+align_center	none	none	center-align this title
+align_center	none	none	label text centered please
+align_center	none	none	the writing should be centered
+align_center	none	none	could you use center alignment for this text
+align_center	none	none	align these lines of text in the middle
+align_center	none	none	centre the txt
+align_center	none	none	centraliza o texto
+align_center	none	none	título com alinhamento central
+align_center	none	none	texto do botão centralizado pfv
+align_center	none	none	queria as linhas centralizadas
+align_center	none	none	põe alinhamento central nesse rótulo
+align_center	none	none	alinha o texto no meio
+align_center	none	none	centarliza essas letras
+align_right	none	none	align the text right
+align_right	none	none	right-align this title
+align_right	none	none	text flush right please
+align_right	none	none	the writing should line up on the right
+align_right	none	none	could you right-align the label
+align_right	none	none	use right alignment for the text
+align_right	none	none	algin txt right
+align_right	none	none	alinha o texto à direita
+align_right	none	none	título alinhado na direita
+align_right	none	none	texto rente à direita por favor
+align_right	none	none	queria as linhas alinhadas pela direita
+align_right	none	none	põe o rótulo com alinhamento à direita
+align_right	none	none	alinhamento do texto pra direita
+align_right	none	none	alinha esse txt na dir
+hide	none	none	hide this
+hide	none	none	don't show this button
+hide	none	none	make the selected card invisible
+hide	none	none	keep this image out of view
+hide	none	none	could you hide the title please
+hide	none	none	this doesn't need to be visible
+hide	none	none	hdie this for now
+hide	none	none	esconde isso
+hide	none	none	não mostra esse botão
+hide	none	none	deixa esse card invisível
+hide	none	none	oculta a imagem selecionada
+hide	none	none	pode esconder o título por favor
+hide	none	none	isso não precisa aparecer
+hide	none	none	esocnde por enquanto
+delete	none	none	delete this
+delete	none	none	remove the selected button
+delete	none	none	get rid of this card
+delete	none	none	please delete this image element
+delete	none	none	take this title out of the layout
+delete	none	none	this component can go
+delete	none	none	del this part
+delete	none	none	apaga isso
+delete	none	none	remove esse botão
+delete	none	none	exclui o card selecionado
+delete	none	none	tira esse elemento de imagem da página
+delete	none	none	apaga o título por favor
+delete	none	none	pode remover esse componente
+delete	none	none	deleta essa parte
+other	none	none	open help when I click this
+other	none	none	make this button submit the form
+other	none	none	disable it until the required fields are filled
+other	none	none	hide this only when the cart is empty
+other	none	none	delete the completed records from this list
+other	none	none	colour this card by its status
+other	none	none	show the signed-in user's name in this title
+other	none	none	add a badge to the top right of this card
+other	none	none	use AI to generate this heading
+other	none	none	translate this text automatically
+other	none	none	why is this off-center?
+other	none	none	can this button be activated with the keyboard?
+other	none	none	sort the items in this card by date
+other	none	none	load this image from the user's profile
+other	none	none	round its corners only on hover
+other	none	none	resize this card with the viewport
+other	none	none	move this away when the pointer comes near
+other	none	none	expand this card when clicked
+other	none	none	make this button wider on hover
+other	none	none	fade this out after 5 seconds
+other	none	none	bold the words that match the search automatically
+other	none	none	use a lighter font weight only while this is disabled
+other	none	none	add inner padding when the keyboard opens
+other	none	none	increase the gaps inside this card on mobile screens
+other	none	none	center the title text after the image loads
+other	none	none	delete database records older than 30 days from this list
+other	none	none	keep this hidden until the user logs in
+other	none	none	how wide is this button?
+other	none	none	suggest better wording for this label
+other	little	none	make this animation a bit faster
+other	lot	none	slow this spinner down a lot
+other	none	none	rotate this image by 90 degrees
+other	none	none	add a shadow to this card
+other	none	none	show the unread count in this badge
+other	none	none	undo the last change to this
+other	none	none	ao clicar aqui abre o carrinho
+other	none	none	faz esse botão enviar o formulário
+other	none	none	desativa isso se o usuário não tiver permissão
+other	none	none	esconde esse card só quando o saldo for zero
+other	none	none	apaga os registros cancelados dessa lista
+other	none	none	pinta de vermelho no erro e verde no sucesso
+other	none	none	puxa os dados desse card da API
+other	none	none	coloca outro botão ao lado deste
+other	none	none	usa IA pra resumir o texto desse card
+other	none	none	traduz esse título conforme o idioma do navegador
+other	none	none	por que esse botão tá tão pequeno?
+other	none	none	esse botão salva mesmo?
+other	none	none	ordena os produtos desse card pelo preço
+other	none	none	carrega aqui a foto enviada pelo usuário
+other	none	none	deixa os cantos arredondados quando estiver selecionado
+other	none	none	ajusta o tamanho desse card automaticamente ao conteúdo
+other	none	none	move isso pro lado quando eu arrastar
+other	none	none	diminui esse título ao rolar a página
+other	none	none	alarga esse botão só em tela grande
+other	none	none	faz esse aviso sumir depois de 3 segundos
+other	none	none	destaca em negrito as palavras da busca nesse texto
+other	none	none	deixa a fonte mais fina quando perder o foco
+other	none	none	aumenta o padding quando esse botão tiver ícone
+other	none	none	ajusta os espaços internos conforme a quantidade de itens
+other	none	none	alinha esse texto à direita quando estiver em árabe
+other	none	none	apague dessa lista os registros com mais de 30 dias
+other	none	none	oculta esse card apenas no celular
+other	none	none	qual é a cor desse fundo?
+other	none	none	sugere um rótulo mais claro pra esse botão
+other	little	none	acelera um pouco a animação disso
+other	lot	none	deixa a transição desse card muito mais lenta
+other	none	none	gira essa imagem 180 graus
+other	none	none	faz essa imagem abrir o site ao clicar
+other	none	none	exibe nesse card a quantidade em estoque em tempo real
+other	none	none	duplica esse card

@@ -1,0 +1,5 @@
+Reading additional input from stdin...
+{"type":"thread.started","thread_id":"01a251f3-986c-7853-9529-cdac51515052"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"[{\"id\":\"nav_brand_sub\",\"kind\":\"text\",\"in\":\"r_nav\",\"x\":16,\"y\":55,\"text\":\"STUDIO OPERATIONS\",\"size\":10,\"weight\":600,\"spacing\":1,\"color\":[\"ink3\"],\"w\":116,\"lines\":1},{\"id\":\"nav_rule\",\"remove\":true},{\"id\":\"nav_footer\",\"kind\":\"group\",\"in\":\"r_nav\",\"x\":8,\"y\":274,\"w\":132,\"layout\":\"column\",\"gap\":6,\"pad\":8,\"align\":\"start\"},{\"id\":\"nav_footer_icon\",\"kind\":\"icon\",\"in\":\"nav_footer\",\"name\":\"sparkles\",\"size\":16,\"color\":[\"accent\"]},{\"id\":\"nav_footer_text\",\"kind\":\"text\",\"in\":\"nav_footer\",\"text\":\"A calmer way to run work\",\"size\":11,\"color\":[\"ink2\"],\"w\":116,\"lines\":2}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":30485,"cached_input_tokens":18560,"cache_write_input_tokens":0,"output_tokens":185,"reasoning_output_tokens":0}}

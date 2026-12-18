@@ -1,0 +1,17 @@
+[package]
+name = "exp_a_render"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+libc = "0.2.191"
+png = "0.18.1"
+pollster = "1.0.3"
+skrifa = "0.49"
+tiny-skia = "0.12.0"
+vello = "0.12.0"
+vello_cpu = "0.4.0"
+
+[profile.release]
+opt-level = 3
+debug = false

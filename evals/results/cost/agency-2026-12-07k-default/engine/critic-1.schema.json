@@ -1,0 +1,2 @@
+{"type":"object","additionalProperties":false,"required":["done","verdict","missing","improve","ops_json"],"properties":{
+ "done":{"type":"boolean"},"missing":{"type":"array","items":{"type":"integer"}},"improve":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["region","what"],"properties":{"region":{"type":"string"},"what":{"type":"string"}}}},"verdict":{"type":"string"},"ops_json":{"type":"string"}}}

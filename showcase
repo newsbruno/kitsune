@@ -1,0 +1,12 @@
+#!/bin/sh
+# A scripted performance on a fresh world: three participants build at once. No agent quota is used.
+here="$(cd "$(dirname "$0")" && pwd)"
+[ -x "$here/target/release/medium-view" ] || "$here/build" || exit 1
+export MEDIUM_HOME="$here" MEDIUM_DB="$here/.medium/showcase.db" MEDIUM_SEED="$here/worlds/initial.json"
+rm -f "$MEDIUM_DB" "$MEDIUM_DB-journal"
+"$here/target/release/medium" history 1 >/dev/null || exit 1
+python3 "$here/demo/showcase.py" &
+script=$!
+"$here/target/release/medium-view"
+kill $script 2>/dev/null
+exit 0

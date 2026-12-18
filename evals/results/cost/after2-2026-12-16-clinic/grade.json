@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "The populated week grid placed appointments under their days and at their scheduled times."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Next moved Dec 14\u201320 to Dec 21\u201327, and Previous returned correctly."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Selecting James Wilson reduced 21 appointments to his seven; All practitioners restored 21."
+  },
+  {
+   "n": 4,
+   "works": "partly",
+   "evidence": "Bookings saved with the selected details, but the editor then displayed a different time from the saved appointment."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Initial assessment supplied 60 minutes and \u00a395, while follow-up supplied 30 minutes and \u00a355."
+  },
+  {
+   "n": 6,
+   "works": "partly",
+   "evidence": "A 09:15 overlap was refused naming Freya's 09:00 booking, but initial tab navigation introduced an overlap with my first booking."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Today's agenda showed Maya and James booked at 09:00, and my overlapping Sofia booking also saved."
+  },
+  {
+   "n": 8,
+   "works": "partly",
+   "evidence": "All five statuses saved after reselecting the appointment, but status-only saves also changed its time."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Amelia's Sofia booking saved at 09:55 alongside Grace's cancelled Sofia appointment at 09:55."
+  },
+  {
+   "n": 10,
+   "works": "partly",
+   "evidence": "Moving Noah to 12:00 updated the agenda correctly, but the editor subsequently displayed 11:55."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "The register showed names, phones and last visits, and searches by Olivia and phone digits returned matching patients."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Adding Jamie Test increased the register from 12 to 13 and made the new phone number searchable."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Olivia's profile showed her completed Dec 14 visit and upcoming Dec 16 and Dec 17 appointments."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Adding a note appended the entered text with Dec 16, 2026 beneath Olivia's existing note."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Moving Olivia's waiting-list booking to today at 10:00 populated the agenda and reduced requests from six to five."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Today's final agenda contained nine appointments, one Arrived, and eligible fees totaling the displayed \u00a3485."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Arrived increased from one to two, and marking a \u00a355 appointment No-show reduced income from \u00a3435 to \u00a3380."
+  },
+  {
+   "n": 18,
+   "works": "partly",
+   "evidence": "I found three practitioners, five services and twelve patients, but the twenty seeded appointments appeared only after switching tabs."
+  }
+ ],
+ "look": 6,
+ "look_why": "Consistent typography and restrained colors look professional, but heavy panel shadows, small low-contrast labels and cramped calendar events limit polish.",
+ "worst": "Appointment edits retain stale form values and can silently change the scheduled time when saving only a status change.",
+ "of": 18,
+ "score": 15.5
+}

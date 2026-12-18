@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "Rows show employee, amount, date and status, but department and category require selecting an expense."
+  },
+  {
+   "n": 2,
+   "works": "partly",
+   "evidence": "Submitted $1,100 with employee, date and description, but selecting Travel saved it as Meals."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "The new expense started Submitted, reached Approved through review, and another Submitted expense was rejected."
+  },
+  {
+   "n": 4,
+   "works": "partly",
+   "evidence": "Blank rejection was blocked and my reason persisted, but another expense accepted its automatically prefilled ID as the reason."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "The $1,100 expense stayed Awaiting finance after manager approval and counted as spent only after finance approval."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Finance reimbursed the approved expense; Submitted and Rejected expenses offered no reimbursement action."
+  },
+  {
+   "n": 7,
+   "works": "partly",
+   "evidence": "Over-limit warnings appeared, but the selected Travel category incorrectly used the $100 Meals limit."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Activity retained submission, manager review, finance approval, reimbursement and rejection with actor names and dates."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Four monthly budgets showed correct balances, including Engineering at $2,990 spent and \u2212$1,490 left against $1,500."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Engineering and Marketing displayed Over budget badges with negative remaining amounts."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "The $1,100 increased spending only after finance approval and remained included after reimbursement."
+  },
+  {
+   "n": 12,
+   "works": "partly",
+   "evidence": "Rejected filtering returned three correct rows after an extra control press, but selection alone did nothing and clearing left a stale label."
+  },
+  {
+   "n": 13,
+   "works": "partly",
+   "evidence": "Engineering filtering returned six correct rows after an extra control press, but clearing retained the Engineering label."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Searching QA conference returned one expense, and Maya returned her three expenses."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Initial totals matched $4,282 pending, $5,007 approved in July and $2,760 awaiting reimbursement."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "The six category bars showed amounts summing correctly to the initial $5,007 spending total."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Approval added $1,100 to spending and unpaid totals, reimbursement removed it from unpaid, and rejecting $620 reduced pending to $3,662."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Initially counted eight selectable employees, four departments, six categories and twenty expenses."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent typography, restrained colors and clear status badges look professional, but small muted text, heavy shadows and large empty panels reduce polish.",
+ "worst": "Selecting Travel silently saves Meals, making expense categorization and limit checks unreliable.",
+ "of": 18,
+ "score": 15.0
+}

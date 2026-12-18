@@ -1,0 +1,29 @@
+{
+  "request_id": "studio.seed.v1",
+  "at": 0,
+  "ops": [
+    {"op":"define","type":"contact","fields":{"name":"text"}},
+    {"op":"define","type":"deal","fields":{"title":"text","contact":{"ref":"contact"},"stage":["one","proposal","negotiating","won"],"open":"bool","cents":"number"}},
+    {"op":"define","type":"task","fields":{"title":"text","contact":{"ref":"contact"},"deal":{"ref":"deal","optional":true},"done":"bool"}},
+    {"op":"put","type":"contact","id":"C1","version":0,"fields":{"name":"Alex"}},
+    {"op":"put","type":"contact","id":"C2","version":0,"fields":{"name":"Morgan"}},
+    {"op":"put","type":"contact","id":"C3","version":0,"fields":{"name":"Ari"}},
+    {"op":"put","type":"deal","id":"D1","version":0,"fields":{"title":"Packaging","contact":"C1","stage":"negotiating","open":true,"cents":950000}},
+    {"op":"put","type":"deal","id":"D2","version":0,"fields":{"title":"Website","contact":"C2","stage":"proposal","open":true,"cents":1400000}},
+    {"op":"put","type":"deal","id":"D3","version":0,"fields":{"title":"Hosting","contact":"C2","stage":"negotiating","open":true,"cents":200000}},
+    {"op":"put","type":"deal","id":"D4","version":0,"fields":{"title":"Identity","contact":"C3","stage":"won","open":false,"cents":700000}},
+    {"op":"put","type":"task","id":"T1","version":0,"fields":{"title":"Share samples","contact":"C1","deal":"D1","done":true}},
+    {"op":"put","type":"task","id":"T2","version":0,"fields":{"title":"Book discovery call","contact":"C2","deal":null,"done":false}},
+    {"op":"put","type":"task","id":"T3","version":0,"fields":{"title":"Confirm hosting plan","contact":"C2","deal":"D3","done":false}},
+    {
+      "op":"view","name":"next_steps","description":"Open deals with direct task IDs and separate contact-only hints.",
+      "query":{
+        "type":"deal","select":["title","cents"],"where":{"open":true},
+        "include":{
+          "confirmed":{"type":"task","field":"deal","where":{"done":false}},
+          "hints":{"type":"task","field":"contact","on":"contact","where":{"deal":null,"done":false}}
+        }
+      }
+    }
+  ]
+}

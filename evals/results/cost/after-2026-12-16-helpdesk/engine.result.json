@@ -1,0 +1,91 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 14,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 12,
+   "stopped": 0,
+   "input": 161158,
+   "cached": 11136,
+   "output": 17105,
+   "dollars": 0.47,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6-astra": {
+   "calls": 4,
+   "stopped": 0,
+   "input": 61988,
+   "cached": 7168,
+   "output": 6512,
+   "dollars": 0.88,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "support_desk",
+  "title": "Relay Support",
+  "regions": 8,
+  "leaves": 7,
+  "screens": 3,
+  "workers": 1,
+  "agents": 15,
+  "builders": 10,
+  "built": 7,
+  "splits": 0,
+  "repairs": 3,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 2,
+   "operations": 5,
+   "refused": 1,
+   "problems_before": 16,
+   "verdicts": [
+    "Core workflows are present, but the reply-mode controls and clipped conversation need repair before this feels finished."
+   ]
+  },
+  "needs": 27,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 2,
+  "improved": [
+   {
+    "region": "r_dashboard",
+    "what": "Use the empty lower area for actionable breached and unassigned ticket lists showing customer, owner and target, with links to open each ticket."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 54,
+  "controls_not_working": 0,
+  "plan_seconds": 85.0,
+  "build_seconds": 97.0,
+  "seconds": 304
+ },
+ "size": {
+  "files": 0,
+  "bytes": 85955,
+  "lines": 0,
+  "entities": 406
+ },
+ "seconds": 305.8,
+ "timed_out": false,
+ "peak_memory_mb": 582,
+ "mean_cpu_percent": 2,
+ "tokens": {
+  "calls": 16,
+  "input": 223146,
+  "cached": 18304,
+  "output": 23617
+ },
+ "dollars": 1.35,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "helpdesk"
+}

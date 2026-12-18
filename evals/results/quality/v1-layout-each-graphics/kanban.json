@@ -1,0 +1,21 @@
+{
+ "brief": "kanban",
+ "built": true,
+ "timed_out": false,
+ "seconds": 257.1,
+ "entities": 64,
+ "bytes": 10829,
+ "kinds": {
+  "ellipse": 3,
+  "group": 22,
+  "rect": 2,
+  "state": 11,
+  "text": 26
+ },
+ "clickable": 4,
+ "revisions": 12,
+ "tokens": {
+  "input": 658683,
+  "output": 14136
+ }
+}

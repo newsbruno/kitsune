@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "Rows show name, SKU, quantity, reorder point and cost, but supplier appears only in the selected product\u2019s details."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Products below their threshold and products exactly at it displayed Low badges."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Saved TEST-001 through the form and saw it listed with 10 units, reorder point 5 and $2.50 cost."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Receiving 7 units increased TEST-001 from 10 to 17."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Issuing 12 units reduced TEST-001 from 17 to 5."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Issuing 6 with only 5 available was refused with \u201cOnly 5 units are available to issue,\u201d leaving stock unchanged."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Opening stock, receipt, issue and purchase-order receipt appeared with product, signed quantity, date and reason."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Created PO-2026-1004 for Atlas Packaging with 8 units of TEST-001."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "The new draft\u2019s Send action became Receive, which completed the order as Received."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Receiving the 8-unit purchase order increased TEST-001 from 5 to 13."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "After reopening Purchase orders, the received order had no Receive action."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "All four suppliers displayed contact name, email, telephone, address and their supplied products."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Searching \u201ctape\u201d returned packing tape; searching \u201cPPE-0100\u201d returned nitrile gloves."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Low only reduced the initial list to the five products at or below reorder point."
+  },
+  {
+   "n": 15,
+   "works": "partly",
+   "evidence": "Initial quantities times costs total $3,542.30, but the dashboard shows $3,542, omitting cents."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Initial dashboard counts correctly showed 5 low products and 2 open purchase orders."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Changes updated low products 5\u21926\u21925, open orders 2\u21923\u21922, and rounded stock value $3,542\u2192$3,555\u2192$3,575."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Before changes, I counted 12 products, 4 suppliers, 3 purchase orders and 6 recent movements."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent spacing, restrained colors and clear navigation look professional, but small muted text and large empty panels reduce polish.",
+ "worst": "An outdated \u201cOnly 5 units are available\u201d error remained visible after purchase-order receipt raised stock to 13.",
+ "of": 18,
+ "score": 17.0
+}

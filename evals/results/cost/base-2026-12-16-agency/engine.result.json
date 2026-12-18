@@ -1,0 +1,100 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 26,
+  "advise": 1
+ },
+ "stopped_calls": 9,
+ "stopped_dollars_estimate": 0.75,
+ "by_model": {
+  "gpt-6-astra": {
+   "calls": 8,
+   "stopped": 2,
+   "input": 264687,
+   "cached": 118144,
+   "output": 12721,
+   "dollars": 2.22,
+   "stopped_dollars_estimate": 0.4
+  },
+  "gpt-6.2-sol": {
+   "calls": 11,
+   "stopped": 7,
+   "input": 424530,
+   "cached": 157696,
+   "output": 22520,
+   "dollars": 0.77,
+   "stopped_dollars_estimate": 0.35
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "system_small",
+  "title": "Agency Ledger",
+  "regions": 6,
+  "leaves": 7,
+  "screens": 4,
+  "workers": 1,
+  "agents": 27,
+  "builders": 21,
+  "built": 7,
+  "splits": 2,
+  "repairs": 4,
+  "stalls": 2,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 3,
+   "refused": 0,
+   "problems_before": 2,
+   "verdicts": [
+    "The core interface is promising, but two unreachable screens need navigation repairs and the sparse dashboard and billing layouts fall short of commercial polis"
+   ]
+  },
+  "needs": 39,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 4,
+  "improved": [
+   {
+    "region": "r_overview",
+    "what": "Turn the sparse briefing into an actionable dashboard with overdue tasks, budget risks and unpaid invoice summaries linked to their records."
+   },
+   {
+    "region": "r_projects_project_detail_summary",
+    "what": "Group status controls together and give budget consumption a properly sized meter with remaining budget and an explicit over-budget warning."
+   },
+   {
+    "region": "r_invoices",
+    "what": "Make the register informative with client names, and bring the invoice progression action beside its status and total instead of isolating it at the bottom."
+   }
+  ],
+  "problems": 1,
+  "layout_problems": 0,
+  "controls": 56,
+  "controls_not_working": 1,
+  "plan_seconds": 94.0,
+  "build_seconds": 680.0,
+  "seconds": 915
+ },
+ "size": {
+  "files": 0,
+  "bytes": 142053,
+  "lines": 0,
+  "entities": 582
+ },
+ "seconds": 916.0,
+ "timed_out": false,
+ "peak_memory_mb": 1546,
+ "mean_cpu_percent": 6,
+ "tokens": {
+  "calls": 19,
+  "input": 689217,
+  "cached": 275840,
+  "output": 35241
+ },
+ "dollars": 2.99,
+ "brief": "agency"
+}

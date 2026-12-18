@@ -1,0 +1,1 @@
+[{"id":"billing_list_selected_client","kind":"state","value":["get",["@","billing_list_client_ids","value"],["max",0,["min",["-",["len",["@","billing_list_client_ids","value"]],1],["@","billing_list_client.selected","value"]]]]}]

@@ -1,0 +1,21 @@
+{
+ "target": "html",
+ "setup_seconds": 0.0,
+ "size": {
+  "files": 1,
+  "bytes": 60021,
+  "lines": 152
+ },
+ "seconds": 452.2,
+ "timed_out": false,
+ "peak_memory_mb": 953,
+ "mean_cpu_percent": 2,
+ "tokens": {
+  "calls": 1,
+  "input": 576671,
+  "cached": 552320,
+  "output": 27832
+ },
+ "dollars": 2.19,
+ "brief": "crm"
+}

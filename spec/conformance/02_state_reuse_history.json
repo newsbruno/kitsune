@@ -1,0 +1,43 @@
+[
+ {"name":"tool: toggled state persists and feeds a summary",
+  "steps":[
+   {"expect":{"space":"studio","id":"summary","field":"text"},"equals":"0 / 3 complete"},
+   {"apply":[{"op":"activate","space":"studio","id":"step0_label"}]},
+   {"expect":{"space":"studio","id":"summary","field":"text"},"equals":"1 / 3 complete"},
+   {"expect":{"space":"studio","id":"step0_label","field":"text"},"equals":"●   Define the question"},
+   {"apply":[{"op":"activate","space":"studio","id":"step0_label"}]},
+   {"expect":{"space":"studio","id":"summary","field":"text"},"equals":"0 / 3 complete"}]},
+ {"name":"self-extension: register, discover, instantiate, and stay independent",
+  "steps":[
+   {"apply":[{"op":"activate","space":"studio","id":"step0_label"}]},
+   {"apply":[{"op":"register","space":"studio","name":"checkpoints","description":"Three editable checkpoint states with progress"}]},
+   {"expect_library":{"checkpoints":1}},
+   {"apply":[{"op":"use","space":"release","name":"checkpoints"}]},
+   {"expect_spaces":{"has":["release","studio"]}},
+   {"apply":[{"op":"activate","space":"release","id":"step1_label"}]},
+   {"expect":{"space":"release","id":"summary","field":"text"},"equals":"2 / 3 complete"},
+   {"expect":{"space":"studio","id":"summary","field":"text"},"equals":"1 / 3 complete"},
+   {"apply":[{"op":"register","space":"release","name":"checkpoints","description":"Second version"}]},
+   {"expect_library":{"checkpoints":2}},
+   {"apply":[{"op":"use","space":"release","name":"checkpoints"}],"fails":true},
+   {"apply":[{"op":"use","space":"other","name":"missing"}],"fails":true}]},
+ {"name":"interface: the home space is edited with ordinary operations and rolled back",
+  "steps":[
+   {"apply":[{"op":"space","space":"release"}]},
+   {"mark":"before"},
+   {"apply":[{"op":"create","space":"origin","id":"release_link","node":{"kind":"text","x":500,"y":480,"text":"Release review","action":["go","release"]}}]},
+   {"expect":{"space":"origin","id":"release_link","field":"action"},"equals":["go","release"]},
+   {"expect_ids":"origin","has":["release_link"]},
+   {"apply":[{"op":"restore","revision":"$before"}]},
+   {"expect_ids":"origin","lacks":["release_link"],"has":["title","plan"]},
+   {"expect_spaces":{"has":["release"]}}]},
+ {"name":"unknown domain: an exposure calculator built from nothing",
+  "steps":[
+   {"apply":[{"op":"space","space":"exposure"},
+     {"op":"create","space":"exposure","id":"factor","node":{"kind":"state","value":64}},
+     {"op":"create","space":"exposure","id":"seconds","node":{"kind":"text","text":["*",0.25,["@","factor","value"]]}}]},
+   {"expect":{"space":"exposure","id":"seconds","field":"text"},"equals":16},
+   {"export":"exposure","contains":"<text"},
+   {"apply":[{"op":"patch","space":"exposure","id":"factor","fields":{"value":8}}]},
+   {"expect":{"space":"exposure","id":"seconds","field":"text"},"equals":2}]}
+]

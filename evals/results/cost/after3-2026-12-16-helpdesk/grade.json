@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "Queue rows show subject, customer, priority and status, but omit assignee and actual age or due time."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Created QA response check with Maya Chen, High priority and a description; the queue increased from 15 to 16."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Created a ticket assigned to Taylor Reed and reassigned it to Sam Rivera; all four agents were available."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Changed Open to Waiting and back, then solved another ticket; queue statuses updated correctly."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Changed the created ticket through Urgent, Normal and Low; its priority updated in the queue."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Opened conversations showing messages chronologically with author names and timestamps."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Submitted a public reply and saw it appended under Alex Morgan, increasing the message count."
+  },
+  {
+   "n": 8,
+   "works": "partly",
+   "evidence": "Existing internal notes look distinct, but attempts to add internal notes on two tickets saved them as Public."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Changing priority produced correct deadlines of 4, 8, 24 and 72 hours after creation."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Four initial overdue tickets displayed red SLA breached labels, including the checkout ticket due December 15."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Solving the overdue checkout ticket removed its breach label and reduced dashboard breaches from 4 to 3."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Status filters returned 10 Open, 3 Waiting and 3 Solved tickets, totaling 16."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Combined Open with each assignee filter and obtained counts of 1, 3, 1, 2 and 3 unassigned."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Searching QA response returned one ticket; searching Maya returned her three tickets."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Maya's panel showed Business plan and her other tickets, and clicking one opened its conversation."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "Initial dashboard totals correctly showed 10 Open, 4 breached and 3 unassigned tickets."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "Dashboard agent counts of 1, 3, 1 and 2 matched filtered Open tickets, plus 3 unassigned equaled 10."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Creation raised Open to 11 and Taylor to 3; reassignment and solving correctly updated agent counts, Open and breaches."
+  },
+  {
+   "n": 19,
+   "works": "yes",
+   "evidence": "The initial queue contained 15 tickets, the customer selector listed eight customers, and assignment offered four agents."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent typography, restrained colors and clear panels feel polished, but cramped truncated ticket rows and large empty areas weaken the layout.",
+ "worst": "Selecting Internal note silently saves the message as Public, making private staff communication unreliable.",
+ "of": 19,
+ "score": 18.0
+}

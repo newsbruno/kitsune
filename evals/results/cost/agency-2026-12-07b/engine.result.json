@@ -1,0 +1,64 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 26,
+  "advise": 1
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "system_small",
+  "title": "Agency Desk",
+  "regions": 9,
+  "leaves": 10,
+  "screens": 4,
+  "workers": 1,
+  "agents": 27,
+  "builders": 25,
+  "built": 10,
+  "splits": 3,
+  "repairs": 1,
+  "stalls": 9,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 10,
+   "refused": 0,
+   "problems_before": 0,
+   "verdicts": [
+    "Core workflows are present; targeted fixes repair owner filtering and live search, improve client-status selection, and tighten the empty review panel."
+   ]
+  },
+  "needs": 36,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 0,
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 65,
+  "controls_not_working": 0,
+  "plan_seconds": 104.0,
+  "build_seconds": 474.0,
+  "seconds": 671
+ },
+ "size": {
+  "files": 0,
+  "bytes": 143795,
+  "lines": 0,
+  "entities": 564
+ },
+ "seconds": 672.9,
+ "timed_out": false,
+ "peak_memory_mb": 2291,
+ "mean_cpu_percent": 7,
+ "tokens": {
+  "calls": 16,
+  "input": 770612,
+  "cached": 577280,
+  "output": 33981
+ },
+ "dollars": 4.21,
+ "brief": "agency"
+}

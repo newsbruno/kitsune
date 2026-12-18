@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "yes",
+   "evidence": "The product list displayed all six required fields for all twelve initial products."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Four products showed Low, including the vest with quantity 12 equal to its reorder point of 12."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "Created Test carton through the form and verified its SKU, supplier, reorder point and $2.50 cost in the list."
+  },
+  {
+   "n": 4,
+   "works": "yes",
+   "evidence": "Received 30 cartons and stock increased from 80 to 110."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "Issued 5 cartons and stock decreased from 110 to 105."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Issuing 106 was refused with only 105 available, and stock remained 105."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "Both manual movements and the purchase-order receipt showed the correct product, amount, December 16 date and reason."
+  },
+  {
+   "n": 8,
+   "works": "yes",
+   "evidence": "Created PO-1004 for Atlas Packaging with 10 units of Test carton."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "Advanced PO-1004 from Draft to Sent to Received using its controls."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Confirming PO-1004 increased Test carton stock from 0 to 10."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "Reopened both received orders and neither offered a receive control; Test carton remained at 10."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Selected all four suppliers and saw contact names, emails, phones, addresses and their supplied products."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Searching Carton returned two products, and BOX-4530 returned exactly its matching product."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Low only reduced the initial list to the four products at or below their reorder points."
+  },
+  {
+   "n": 15,
+   "works": "yes",
+   "evidence": "Summing quantity times unit cost for all twelve initial products yielded the displayed $2,856.90."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "The initial dashboard correctly showed four low products and two open orders, excluding the received order."
+  },
+  {
+   "n": 17,
+   "works": "yes",
+   "evidence": "After changes, the dashboard correctly showed $2,918.15, three low products and two open orders."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Before changes, I verified twelve products, four suppliers, three purchase orders and six recent movements."
+  }
+ ],
+ "look": 7,
+ "look_why": "Consistent typography, restrained colors and clear navigation look professional, but tiny secondary text, heavy shadows and excessive empty space reduce polish.",
+ "worst": "Switching products retains the previous issue mode, quantity and reason\u2014even after a rejected issue\u2014forcing users to clear stale transaction details.",
+ "of": 18,
+ "score": 18
+}

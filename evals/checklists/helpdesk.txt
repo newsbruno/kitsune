@@ -1,0 +1,19 @@
+1 ticket list shows subject, customer, priority, status, assignee and age or due time
+2 a ticket can be created with subject, customer, priority and description
+3 a ticket can be assigned to one of four agents
+4 a ticket's status can be changed between Open, Waiting and Solved
+5 a ticket's priority can be changed
+6 opening a ticket shows its conversation in order with who wrote each message
+7 a public reply can be added to the conversation
+8 an internal note can be added and looks different from a public reply
+9 each ticket has a response target set by its priority (Urgent 4 hours, High 8, Normal 24, Low 72)
+10 tickets past their target are visibly marked as breached
+11 a solved ticket no longer counts as breached
+12 the list can be filtered by status
+13 the list can be filtered by assignee
+14 the list can be searched by subject or customer
+15 the customer of a ticket is shown with their plan and their other tickets
+16 dashboard: open tickets, breached tickets and unassigned tickets
+17 dashboard: number of open tickets for each agent
+18 dashboard numbers follow the data after a change
+19 starts with about fifteen tickets, eight customers and four agents

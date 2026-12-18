@@ -1,0 +1,18 @@
+1 expense list shows employee, department, category, amount, date and status
+2 an expense can be submitted with employee, category, amount, date and description
+3 an expense starts as Submitted and can be approved or rejected
+4 rejecting requires a reason, and the reason is kept and shown
+5 an expense above 500 needs a second approval from finance before it counts as approved
+6 an approved expense can be marked as reimbursed, and one that is not approved cannot
+7 an expense over its category's limit is visibly flagged when submitted or listed
+8 every decision is recorded on the expense with who, what and when
+9 each department has a monthly budget and shows how much is spent and left
+10 a department over its budget is visibly marked
+11 only approved and reimbursed expenses count as spent
+12 the list can be filtered by status
+13 the list can be filtered by department
+14 the list can be searched by employee or description
+15 dashboard: amount waiting for approval, approved this month and waiting for reimbursement
+16 dashboard: spending by category, as a chart
+17 dashboard numbers follow the data after a change
+18 starts with eight employees, four departments, six categories and about twenty expenses

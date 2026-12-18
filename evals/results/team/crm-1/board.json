@@ -1,0 +1,398 @@
+[
+ {
+  "id": 1,
+  "author": "codex",
+  "verb": "claim",
+  "subject": "crm",
+  "entity": "data",
+  "shape": null,
+  "status": "released"
+ },
+ {
+  "id": 2,
+  "author": "codex",
+  "verb": "claim",
+  "subject": "crm",
+  "entity": "metrics",
+  "shape": null,
+  "status": "released"
+ },
+ {
+  "id": 3,
+  "author": "codex",
+  "verb": "done",
+  "subject": "crm",
+  "entity": "page",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 4,
+  "author": "codex",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "customers",
+  "shape": "[\"list\",[\"row\",[\"id\",\"text\"],[\"name\",\"text\"],[\"contact\",\"text\"],[\"email\",\"text\"],[\"plan\",[\"one\",\"Starter\",\"Growth\",\"Enterprise\"]],[\"mrr\",\"number\"],[\"health\",[\"one\",\"Healthy\",\"At risk\",\"Onboarding\"]]]]",
+  "status": "met"
+ },
+ {
+  "id": 5,
+  "author": "codex",
+  "verb": "done",
+  "subject": "crm",
+  "entity": "customers",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 6,
+  "author": "codex",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "deals",
+  "shape": "[\"list\",[\"row\",[\"id\",\"text\"],[\"customerId\",\"text\"],[\"name\",\"text\"],[\"value\",\"number\"],[\"stage\",[\"one\",\"Lead\",\"Qualified\",\"Proposal\",\"Negotiation\",\"Won\",\"Lost\"]],[\"owner\",\"text\"],[\"closeDate\",\"text\"],[\"probability\",\"number\"]]]",
+  "status": "met"
+ },
+ {
+  "id": 7,
+  "author": "codex",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "tickets",
+  "shape": "[\"list\",[\"row\",[\"id\",\"text\"],[\"customerId\",\"text\"],[\"subject\",\"text\"],[\"priority\",[\"one\",\"Urgent\",\"High\",\"Normal\",\"Low\"]],[\"status\",[\"one\",\"Open\",\"In progress\",\"Waiting\",\"Resolved\"]],[\"assignee\",\"text\"],[\"ageHours\",\"number\"]]]",
+  "status": "met"
+ },
+ {
+  "id": 8,
+  "author": "codex",
+  "verb": "done",
+  "subject": "crm",
+  "entity": "deals",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 9,
+  "author": "codex",
+  "verb": "done",
+  "subject": "crm",
+  "entity": "tickets",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 10,
+  "author": "claude",
+  "verb": "claim",
+  "subject": "crm",
+  "entity": "head",
+  "shape": null,
+  "status": "released"
+ },
+ {
+  "id": 11,
+  "author": "claude",
+  "verb": "claim",
+  "subject": "crm",
+  "entity": "kpis",
+  "shape": null,
+  "status": "released"
+ },
+ {
+  "id": 12,
+  "author": "claude",
+  "verb": "claim",
+  "subject": "crm",
+  "entity": "pipeline",
+  "shape": null,
+  "status": "released"
+ },
+ {
+  "id": 13,
+  "author": "claude",
+  "verb": "claim",
+  "subject": "crm",
+  "entity": "tix",
+  "shape": null,
+  "status": "released"
+ },
+ {
+  "id": 14,
+  "author": "claude",
+  "verb": "claim",
+  "subject": "crm",
+  "entity": "custs",
+  "shape": null,
+  "status": "released"
+ },
+ {
+  "id": 15,
+  "author": "claude",
+  "verb": "claim",
+  "subject": "origin",
+  "entity": "crm_card",
+  "shape": null,
+  "status": "released"
+ },
+ {
+  "id": 16,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "deals",
+  "shape": "[\"list\",[\"row\",[\"name\",\"text\"],[\"customer\",\"text\"],[\"value\",\"number\"],[\"stage\",[\"one\",\"lead\",\"qualified\",\"proposal\",\"negotiation\",\"won\"]],[\"owner\",\"text\"],[\"close\",\"text\"]]]",
+  "status": "met"
+ },
+ {
+  "id": 17,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "tickets",
+  "shape": "[\"list\",[\"row\",[\"ref\",\"text\"],[\"subject\",\"text\"],[\"customer\",\"text\"],[\"priority\",[\"one\",\"urgent\",\"high\",\"normal\",\"low\"]],[\"status\",[\"one\",\"new\",\"open\",\"pending\",\"escalated\"]],[\"age\",\"number\"],[\"owner\",\"text\"]]]",
+  "status": "met"
+ },
+ {
+  "id": 18,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "customers",
+  "shape": "[\"list\",[\"row\",[\"name\",\"text\"],[\"industry\",\"text\"],[\"tier\",[\"one\",\"enterprise\",\"mid-market\",\"startup\"]],[\"arr\",\"number\"],[\"health\",[\"one\",\"good\",\"watch\",\"risk\"]],[\"since\",\"text\"]]]",
+  "status": "met"
+ },
+ {
+  "id": 19,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_trend",
+  "shape": "[\"list\",\"number\"]",
+  "status": "met"
+ },
+ {
+  "id": 20,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_pipeline",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 21,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_weighted",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 22,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_won_qtr",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 23,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_win_rate",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 24,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_open_tickets",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 25,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_urgent",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 26,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_first_response",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 27,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "m_arr",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 28,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "win_rate",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 29,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "won_trend",
+  "shape": "[\"list\",\"number\"]",
+  "status": "met"
+ },
+ {
+  "id": 30,
+  "author": "codex",
+  "verb": "done",
+  "subject": "crm",
+  "entity": "metrics",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 31,
+  "author": "codex",
+  "verb": "done",
+  "subject": "crm",
+  "entity": "data",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 32,
+  "author": "codex",
+  "verb": "done",
+  "subject": "crm",
+  "entity": "logic_verified",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 33,
+  "author": "codex",
+  "verb": "release",
+  "subject": "crm",
+  "entity": "data",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 34,
+  "author": "codex",
+  "verb": "release",
+  "subject": "crm",
+  "entity": "metrics",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 35,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "won_trend",
+  "shape": "[\"list\",\"number\"]",
+  "status": "met"
+ },
+ {
+  "id": 36,
+  "author": "claude",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "win_rate",
+  "shape": "\"number\"",
+  "status": "met"
+ },
+ {
+  "id": 37,
+  "author": "codex",
+  "verb": "need",
+  "subject": "crm",
+  "entity": "ui_ready",
+  "shape": "[\"one\",\"ready\"]",
+  "status": "open"
+ },
+ {
+  "id": 38,
+  "author": "claude",
+  "verb": "done",
+  "subject": "crm",
+  "entity": "screens",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 39,
+  "author": "claude",
+  "verb": "release",
+  "subject": "crm",
+  "entity": "head",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 40,
+  "author": "claude",
+  "verb": "release",
+  "subject": "crm",
+  "entity": "kpis",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 41,
+  "author": "claude",
+  "verb": "release",
+  "subject": "crm",
+  "entity": "pipeline",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 42,
+  "author": "claude",
+  "verb": "release",
+  "subject": "crm",
+  "entity": "tix",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 43,
+  "author": "claude",
+  "verb": "release",
+  "subject": "crm",
+  "entity": "custs",
+  "shape": null,
+  "status": "posted"
+ },
+ {
+  "id": 44,
+  "author": "claude",
+  "verb": "release",
+  "subject": "origin",
+  "entity": "crm_card",
+  "shape": null,
+  "status": "posted"
+ }
+]

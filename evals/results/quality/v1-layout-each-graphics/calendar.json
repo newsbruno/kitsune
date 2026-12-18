@@ -1,0 +1,21 @@
+{
+ "brief": "calendar",
+ "built": true,
+ "timed_out": false,
+ "seconds": 235.4,
+ "entities": 56,
+ "bytes": 10011,
+ "kinds": {
+  "ellipse": 1,
+  "group": 25,
+  "line": 1,
+  "state": 6,
+  "text": 23
+ },
+ "clickable": 3,
+ "revisions": 10,
+ "tokens": {
+  "input": 752853,
+  "output": 14247
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 22,
+  "advise": 0
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "system_small",
+  "title": "Agency",
+  "regions": 10,
+  "leaves": 10,
+  "screens": 4,
+  "workers": 1,
+  "agents": 23,
+  "builders": 21,
+  "built": 9,
+  "splits": 2,
+  "repairs": 3,
+  "stalls": 6,
+  "unbuilt": [
+   "r_project_detail_project_activity_activity_body"
+  ],
+  "critic": {
+   "rounds": 1,
+   "operations": 0,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": []
+  },
+  "needs": 35,
+  "needs_missing": [],
+  "problems": 1,
+  "layout_problems": 0,
+  "controls": 55,
+  "controls_not_working": 0,
+  "plan_seconds": 91.0,
+  "build_seconds": 234.0,
+  "seconds": 403
+ },
+ "size": {
+  "files": 0,
+  "bytes": 109022,
+  "lines": 0,
+  "entities": 471
+ },
+ "seconds": 404.5,
+ "timed_out": false,
+ "peak_memory_mb": 2328,
+ "mean_cpu_percent": 4,
+ "tokens": {
+  "calls": 16,
+  "input": 486839,
+  "cached": 286080,
+  "output": 33349
+ },
+ "dollars": 3.96,
+ "brief": "agency"
+}

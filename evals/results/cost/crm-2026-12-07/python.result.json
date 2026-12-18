@@ -1,0 +1,21 @@
+{
+ "target": "python",
+ "setup_seconds": 0.0,
+ "size": {
+  "files": 11,
+  "bytes": 132476,
+  "lines": 937
+ },
+ "seconds": 628.8,
+ "timed_out": false,
+ "peak_memory_mb": 791,
+ "mean_cpu_percent": 1,
+ "tokens": {
+  "calls": 1,
+  "input": 895246,
+  "cached": 872960,
+  "output": 38870
+ },
+ "dollars": 3.04,
+ "brief": "crm"
+}

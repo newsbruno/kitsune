@@ -1,0 +1,23 @@
+{
+ "brief": "flow",
+ "built": true,
+ "timed_out": false,
+ "seconds": 179.9,
+ "entities": 81,
+ "bytes": 14860,
+ "kinds": {
+  "ellipse": 4,
+  "group": 30,
+  "line": 1,
+  "path": 3,
+  "rect": 2,
+  "state": 13,
+  "text": 28
+ },
+ "clickable": 2,
+ "revisions": 8,
+ "tokens": {
+  "input": 441726,
+  "output": 10449
+ }
+}

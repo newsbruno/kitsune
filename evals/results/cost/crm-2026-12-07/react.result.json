@@ -1,0 +1,21 @@
+{
+ "target": "react",
+ "setup_seconds": 1.5,
+ "size": {
+  "files": 12,
+  "bytes": 120592,
+  "lines": 711
+ },
+ "seconds": 987.2,
+ "timed_out": false,
+ "peak_memory_mb": 984,
+ "mean_cpu_percent": 0,
+ "tokens": {
+  "calls": 1,
+  "input": 1119248,
+  "cached": 1097856,
+  "output": 64954
+ },
+ "dollars": 4.56,
+ "brief": "crm"
+}

@@ -1,0 +1,11 @@
+[package]
+name = "medium-quick"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Quick edits: a small learned reader turns a short sentence about one part into a typed edit; the kernel applies and checks it."
+
+[dependencies]
+medium-kernel = { path = "../kernel" }
+serde_json.workspace = true

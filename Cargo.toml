@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = ["crates/kernel", "crates/store", "crates/render", "crates/quick", "crates/medium", "crates/viewer"]
+exclude = ["experiments", "legacy"]
+
+[workspace.package]
+edition = "2024"
+version = "0.2.0"
+license = "Apache-2.0"
+# These are parts of one application, not libraries for crates.io.
+publish = false
+
+[workspace.dependencies]
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }

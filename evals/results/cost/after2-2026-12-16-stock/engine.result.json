@@ -1,0 +1,91 @@
+{
+ "target": "engine",
+ "setup_seconds": 0.0,
+ "calls_by_step": {
+  "plan": 1,
+  "ask": 10,
+  "advise": 1
+ },
+ "by_model": {
+  "gpt-6.2-sol": {
+   "calls": 10,
+   "stopped": 0,
+   "input": 136278,
+   "cached": 22272,
+   "output": 18172,
+   "dollars": 0.41,
+   "stopped_dollars_estimate": 0.0
+  },
+  "gpt-6-astra": {
+   "calls": 2,
+   "stopped": 0,
+   "input": 30684,
+   "cached": 7552,
+   "output": 3785,
+   "dollars": 0.43,
+   "stopped_dollars_estimate": 0.0
+  }
+ },
+ "engine": {
+  "ask": 1,
+  "mode": "crew",
+  "space": "inventory_system",
+  "title": "Stockroom",
+  "regions": 7,
+  "leaves": 6,
+  "screens": 4,
+  "workers": 1,
+  "agents": 11,
+  "builders": 8,
+  "built": 6,
+  "splits": 0,
+  "repairs": 2,
+  "stalls": 0,
+  "unbuilt": [],
+  "critic": {
+   "rounds": 1,
+   "operations": 5,
+   "refused": 0,
+   "problems_before": 1,
+   "verdicts": [
+    "Core workflows are present, but the low-stock switch is broken, inventory columns are misaligned, and purchasing needs a clearer layout."
+   ]
+  },
+  "needs": 25,
+  "needs_missing": [],
+  "needs_added": [],
+  "finishers": 1,
+  "improved": [
+   {
+    "region": "r_orders",
+    "what": "Place the page heading and New order button above a two-column register and editor; show supplier, product and quantity in each order row rather than only its ID, date and status."
+   }
+  ],
+  "problems": 0,
+  "layout_problems": 0,
+  "controls": 41,
+  "controls_not_working": 0,
+  "plan_seconds": 72.0,
+  "build_seconds": 119.0,
+  "seconds": 235
+ },
+ "size": {
+  "files": 0,
+  "bytes": 101140,
+  "lines": 0,
+  "entities": 488
+ },
+ "seconds": 236.4,
+ "timed_out": false,
+ "peak_memory_mb": 572,
+ "mean_cpu_percent": 3,
+ "tokens": {
+  "calls": 12,
+  "input": 166962,
+  "cached": 29824,
+  "output": 21957
+ },
+ "dollars": 0.84,
+ "stopped_dollars_estimate": 0.0,
+ "brief": "stock"
+}

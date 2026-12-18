@@ -1,0 +1,1 @@
+[{"id":"client_detail_record","kind":"state","value":["if",["ge",["@","client_detail_index","value"],0],["get",["@","client_detail_clients","value"],["@","client_detail_index","value"]],["list","","","","Active"]]}]

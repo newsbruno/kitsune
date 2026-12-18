@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "n": 1,
+   "works": "partly",
+   "evidence": "Rows show employee, department, amount, date and status, but category requires selecting the expense."
+  },
+  {
+   "n": 2,
+   "works": "yes",
+   "evidence": "Submitted a $600 Lodging expense as Grace Kim with a date and description; it appeared in the ledger."
+  },
+  {
+   "n": 3,
+   "works": "yes",
+   "evidence": "The new expense started as Submitted, and I successfully approved and rejected submitted expenses."
+  },
+  {
+   "n": 4,
+   "works": "partly",
+   "evidence": "Empty rejection was blocked, but the entered reason was absent after rejection and reopening."
+  },
+  {
+   "n": 5,
+   "works": "yes",
+   "evidence": "The $600 expense became Pending finance after manager approval and Approved only after finance approval."
+  },
+  {
+   "n": 6,
+   "works": "yes",
+   "evidence": "Finance reimbursed the approved $600 expense; unapproved expenses offered no reimbursement control."
+  },
+  {
+   "n": 7,
+   "works": "yes",
+   "evidence": "The $780 Travel expense showed Over limit in its row and Over $750 limit in its details."
+  },
+  {
+   "n": 8,
+   "works": "no",
+   "evidence": "Approvals, rejection and reimbursement produced generic Decision recorded entries without action, reviewer or date."
+  },
+  {
+   "n": 9,
+   "works": "yes",
+   "evidence": "All four departments showed July budgets, with Operations correctly showing $810 spent and $390 left from $1,200."
+  },
+  {
+   "n": 10,
+   "works": "yes",
+   "evidence": "Marketing visibly showed Over budget with $769 spent against $600 and \u2212$169 left."
+  },
+  {
+   "n": 11,
+   "works": "yes",
+   "evidence": "The pending $600 added no spending, finance approval added $600, and reimbursement left spending unchanged."
+  },
+  {
+   "n": 12,
+   "works": "yes",
+   "evidence": "Selecting Rejected filtered the ledger to exactly the two rejected expenses."
+  },
+  {
+   "n": 13,
+   "works": "yes",
+   "evidence": "Selecting Engineering displayed only its five expenses."
+  },
+  {
+   "n": 14,
+   "works": "yes",
+   "evidence": "Applying searches returned five Leo Martinez expenses and one matching Audit test travel description."
+  },
+  {
+   "n": 15,
+   "works": "partly",
+   "evidence": "Waiting approval and reimbursement totals updated correctly, but Approved this month remained $1,643 after $665 in new approvals."
+  },
+  {
+   "n": 16,
+   "works": "yes",
+   "evidence": "The category bar chart showed amounts totaling $2,308: $1,760 lodging, $65 meals, $338 software and $145 supplies."
+  },
+  {
+   "n": 17,
+   "works": "partly",
+   "evidence": "Spending, budgets and queue totals followed changes, but Approved this month stayed frozen at $1,643."
+  },
+  {
+   "n": 18,
+   "works": "yes",
+   "evidence": "Initially counted eight actor choices, four departments, six categories and 20 expenses."
+  }
+ ],
+ "look": 5,
+ "look_why": "Consistent typography and restrained colors look pleasant, but stacked table headings, heavy shadows and excessive empty space undermine commercial polish.",
+ "worst": "Decision history omits who did what and when, and rejection reasons disappear from view.",
+ "of": 18,
+ "score": 15.0
+}

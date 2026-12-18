@@ -1,0 +1,225 @@
+{
+ "trained_on": 40000,
+ "from_this_person": 0,
+ "seconds": {
+  "writing_the_sentences": 0.052,
+  "training": 0.284
+ },
+ "own_sentences_not_trained_on": {
+  "sentences": 4000,
+  "edit_read_right": 97.7,
+  "acted_on": 64.2,
+  "right_when_acted_on": 99.3,
+  "wrong_edits_per_100_sentences": 0.4,
+  "simple_edits_left_to_the_agent": 11.2,
+  "other_requests_left_to_the_agent": 99.8,
+  "amount_right_when_edit_right": 99.6,
+  "colour_right_when_edit_right": 97.9,
+  "by_edit": {
+   "move_left": 94.4,
+   "move_right": 95.5,
+   "move_up": 93.9,
+   "move_down": 92.5,
+   "wider": 97.9,
+   "narrower": 94.6,
+   "taller": 92.6,
+   "shorter": 98.5,
+   "bigger": 99.5,
+   "smaller": 99.5,
+   "colour": 100.0,
+   "text": 98.1,
+   "bolder": 98.0,
+   "lighter": 98.1,
+   "rounder": 98.1,
+   "sharper": 93.8,
+   "fainter": 77.5,
+   "solider": 86.6,
+   "pad_more": 96.8,
+   "pad_less": 99.1,
+   "gap_more": 100.0,
+   "gap_less": 99.2,
+   "align_left": 100.0,
+   "align_center": 100.0,
+   "align_right": 100.0,
+   "hide": 97.4,
+   "delete": 100.0,
+   "other": 99.7
+  }
+ },
+ "microseconds_a_sentence": 4.0,
+ "test_file": {
+  "sentences": 448,
+  "edit_read_right": 87.7,
+  "acted_on": 62.3,
+  "right_when_acted_on": 97.5,
+  "wrong_edits_per_100_sentences": 1.6,
+  "simple_edits_left_to_the_agent": 26.2,
+  "other_requests_left_to_the_agent": 100.0,
+  "amount_right_when_edit_right": 98.8,
+  "colour_right_when_edit_right": 84.6,
+  "wrong": [
+   {
+    "sentence": "leva bem mais pra baixo",
+    "is": "move_down",
+    "read": "move_up",
+    "sure": 0.699999988079071
+   },
+   {
+    "sentence": "encurta só um tiquinho na vertical",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.9700000286102295
+   },
+   {
+    "sentence": "deixa só um tiquinho mais translúcido",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.8899999856948853
+   },
+   {
+    "sentence": "make it a little more opaque",
+    "is": "solider",
+    "read": "fainter",
+    "sure": 0.7799999713897705
+   },
+   {
+    "sentence": "there's too much empty space around the text inside",
+    "is": "pad_less",
+    "read": "pad_more",
+    "sure": 0.8100000023841858
+   },
+   {
+    "sentence": "the icon and text inside this button are cramped together",
+    "is": "gap_more",
+    "read": "pad_more",
+    "sure": 0.8600000143051147
+   },
+   {
+    "sentence": "close up the spaces between this card's contents",
+    "is": "gap_less",
+    "read": "gap_more",
+    "sure": 0.9599999785423279
+   }
+  ]
+ },
+ "test_file_same_edit": {
+  "sentences": 448,
+  "edit_read_right": 88.4,
+  "acted_on": 62.3,
+  "right_when_acted_on": 97.5,
+  "wrong_edits_per_100_sentences": 1.6,
+  "simple_edits_left_to_the_agent": 26.2,
+  "other_requests_left_to_the_agent": 100.0,
+  "amount_right_when_edit_right": 98.8,
+  "colour_right_when_edit_right": 84.6,
+  "wrong": [
+   {
+    "sentence": "leva bem mais pra baixo",
+    "is": "move_down",
+    "read": "move_up",
+    "sure": 0.699999988079071
+   },
+   {
+    "sentence": "encurta só um tiquinho na vertical",
+    "is": "shorter",
+    "read": "taller",
+    "sure": 0.9700000286102295
+   },
+   {
+    "sentence": "deixa só um tiquinho mais translúcido",
+    "is": "fainter",
+    "read": "solider",
+    "sure": 0.8899999856948853
+   },
+   {
+    "sentence": "make it a little more opaque",
+    "is": "solider",
+    "read": "fainter",
+    "sure": 0.7799999713897705
+   },
+   {
+    "sentence": "there's too much empty space around the text inside",
+    "is": "pad_less",
+    "read": "pad_more",
+    "sure": 0.8100000023841858
+   },
+   {
+    "sentence": "the icon and text inside this button are cramped together",
+    "is": "gap_more",
+    "read": "pad_more",
+    "sure": 0.8600000143051147
+   },
+   {
+    "sentence": "close up the spaces between this card's contents",
+    "is": "gap_less",
+    "read": "gap_more",
+    "sure": 0.9599999785423279
+   }
+  ]
+ },
+ "by_threshold": [
+  {
+   "sure": 0.30000001192092896,
+   "acted_on": 77.0,
+   "right_when_acted_on": 94.2,
+   "wrong_edits_per_100_sentences": 4.5,
+   "simple_edits_left_to_the_agent": 8.7
+  },
+  {
+   "sure": 0.4000000059604645,
+   "acted_on": 76.1,
+   "right_when_acted_on": 95.0,
+   "wrong_edits_per_100_sentences": 3.8,
+   "simple_edits_left_to_the_agent": 9.8
+  },
+  {
+   "sure": 0.5,
+   "acted_on": 74.1,
+   "right_when_acted_on": 95.8,
+   "wrong_edits_per_100_sentences": 3.1,
+   "simple_edits_left_to_the_agent": 12.2
+  },
+  {
+   "sure": 0.550000011920929,
+   "acted_on": 71.0,
+   "right_when_acted_on": 96.5,
+   "wrong_edits_per_100_sentences": 2.5,
+   "simple_edits_left_to_the_agent": 15.9
+  },
+  {
+   "sure": 0.6000000238418579,
+   "acted_on": 67.6,
+   "right_when_acted_on": 97.4,
+   "wrong_edits_per_100_sentences": 1.8,
+   "simple_edits_left_to_the_agent": 19.8
+  },
+  {
+   "sure": 0.699999988079071,
+   "acted_on": 62.3,
+   "right_when_acted_on": 97.5,
+   "wrong_edits_per_100_sentences": 1.6,
+   "simple_edits_left_to_the_agent": 26.2
+  },
+  {
+   "sure": 0.800000011920929,
+   "acted_on": 56.0,
+   "right_when_acted_on": 98.0,
+   "wrong_edits_per_100_sentences": 1.1,
+   "simple_edits_left_to_the_agent": 33.6
+  },
+  {
+   "sure": 0.8999999761581421,
+   "acted_on": 42.6,
+   "right_when_acted_on": 99.0,
+   "wrong_edits_per_100_sentences": 0.4,
+   "simple_edits_left_to_the_agent": 49.5
+  }
+ ],
+ "while_typing": {
+  "letters": 9687,
+  "preview_right": 28.4,
+  "preview_wrong": 10.1,
+  "no_preview": 61.6,
+  "right_preview_first_appears_at_share_of_sentence_median": 0.61
+ }
+}

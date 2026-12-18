@@ -1,0 +1,30 @@
+1 clients list shows name, contact email and status
+2 a client can be added
+3 a client's status can be changed (Active, Paused, Past)
+4 projects show client, name, budget, deadline and status
+5 a project can be added for a client
+6 a project can be marked done
+7 a client shows its own projects
+8 tasks show project, title, owner, due date and a done box
+9 a task can be added
+10 a task can be ticked done
+11 tasks can be filtered by owner
+12 the team has four people
+13 hours can be logged against a project with a date and a note
+14 each project shows hours logged
+15 each project shows cost at the person's hourly rate against its budget
+16 a project over budget shows a warning
+17 an invoice can be created for a client from its unbilled hours
+18 creating the invoice marks those hours billed
+19 an invoice is Draft, Sent or Paid and can be moved forward
+20 dashboard: revenue invoiced this month
+21 dashboard: unpaid invoices total
+22 dashboard: active projects
+23 dashboard: tasks due this week
+24 dashboard: the three projects closest to their deadline
+25 overdue tasks are marked
+26 projects past their deadline are marked
+27 a search finds clients, projects and tasks by name
+28 dashboard numbers follow the data after a change
+29 changes are still there after closing and reopening
+30 starts with five clients, eight projects, about twenty tasks, time entries and three invoices

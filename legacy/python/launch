@@ -1,0 +1,9 @@
+#!/bin/sh
+cd "$(dirname "$0")" || exit 1
+for runtime in /opt/homebrew/bin/python3.12 python3; do
+    if "$runtime" -c 'import tkinter; assert tkinter.TkVersion >= 8.6' >/dev/null 2>&1; then
+        exec "$runtime" ./medium open "$@"
+    fi
+done
+echo 'The viewer needs Python with Tk 8.6 or newer. The CLI works without Tk.' >&2
+exit 1
